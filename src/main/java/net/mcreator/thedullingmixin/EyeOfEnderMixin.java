@@ -19,7 +19,7 @@ public abstract class EyeOfEnderMixin {
       at = {@At("HEAD")}
    )
    private void thedulling$forceDropForCustomEyes(CallbackInfo ci) {
-      EyeOfEnder self = (EyeOfEnder)this;
+      EyeOfEnder self = (EyeOfEnder)(Object)this;
       ItemStack stack = self.getItem();
       if (!stack.isEmpty()
          && (
