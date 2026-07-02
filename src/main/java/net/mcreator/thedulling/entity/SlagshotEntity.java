@@ -169,7 +169,7 @@ public class SlagshotEntity extends ThrowableItemProjectile {
          entity.getX(),
          entity.getY(),
          entity.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.blaze.shoot")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.blaze.shoot")),
          SoundSource.PLAYERS,
          1.0F,
          1.0F / (random.nextFloat() * 0.5F + 1.0F) + power / 2.0F
@@ -194,7 +194,7 @@ public class SlagshotEntity extends ThrowableItemProjectile {
             entity.getX(),
             entity.getY(),
             entity.getZ(),
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.blaze.shoot")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.blaze.shoot")),
             SoundSource.PLAYERS,
             1.0F,
             1.0F / (RandomSource.create().nextFloat() * 0.5F + 1.0F)
