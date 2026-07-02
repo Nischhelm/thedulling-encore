@@ -141,7 +141,7 @@ public class StargazerAnchoriteEntity extends Monster implements GeoEntity {
       });
       this.targetSelector
          .addGoal(
-            2, new NearestAttackableTargetGoal(this, LivingEntity.class, 10, true, false, entity -> entity != null && this.isValidStargazerTarget(entity))
+            2, new NearestAttackableTargetGoal<>(this, LivingEntity.class, 10, true, false, entity -> entity != null && this.isValidStargazerTarget(entity))
          );
    }
 

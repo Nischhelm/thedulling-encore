@@ -97,11 +97,11 @@ public class ShadowTentacleEntity extends Monster implements GeoEntity {
             return (double)(this.mob.getBbWidth() * this.mob.getBbWidth() + entity.getBbWidth());
          }
       });
-      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, Player.class, false, false));
+      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, Player.class, false, false));
       this.targetSelector
          .addGoal(
             3,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

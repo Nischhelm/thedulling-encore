@@ -151,7 +151,8 @@ public class UmbralBlackHoleEntity extends Entity {
    }
 
    private void spawnPulledBlockDisplay(ServerLevel sl, BlockPos pos, BlockState state) {
-      if (EntityType.BLOCK_DISPLAY.create(sl) instanceof BlockDisplay bd) {
+      BlockDisplay bd = EntityType.BLOCK_DISPLAY.create(sl);
+      if (bd instanceof BlockDisplay) {
          initPulledBlockDisplay(bd, state);
          double sx = (double)pos.getX() + 0.5;
          double sy = (double)pos.getY() + 0.5;

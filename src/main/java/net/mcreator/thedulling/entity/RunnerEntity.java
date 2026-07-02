@@ -127,7 +127,7 @@ public class RunnerEntity extends Monster implements GeoEntity, IMergeSizeEntity
       this.targetSelector
          .addGoal(
             5,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

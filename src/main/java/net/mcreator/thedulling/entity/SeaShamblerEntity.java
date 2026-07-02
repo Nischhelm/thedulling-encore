@@ -134,7 +134,7 @@ public class SeaShamblerEntity extends Monster implements GeoEntity {
          }
       });
       this.goalSelector.addGoal(2, new RandomSwimmingGoal(this, 1.0, 40));
-      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false));
+      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, LivingEntity.class, false, false));
       this.targetSelector.addGoal(4, new HurtByTargetGoal(this, new Class[0]).setAlertOthers(new Class[0]));
       this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
    }

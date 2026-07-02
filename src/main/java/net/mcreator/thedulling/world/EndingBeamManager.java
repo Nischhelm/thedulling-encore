@@ -55,7 +55,7 @@ public class EndingBeamManager {
    }
 
    private static void clearPositiveEffects(LivingEntity target) {
-      for (MobEffectInstance instance : new ArrayList(target.getActiveEffects())) {
+      for (MobEffectInstance instance : new ArrayList<>(target.getActiveEffects())) {
          if (instance.getEffect().getCategory() == MobEffectCategory.BENEFICIAL) {
             target.removeEffect(instance.getEffect());
          }

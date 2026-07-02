@@ -125,7 +125,7 @@ public class GulperEntity extends Monster implements GeoEntity {
 
    protected void registerGoals() {
       super.registerGoals();
-      this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false));
+      this.targetSelector.addGoal(1, new NearestAttackableTargetGoal<>(this, LivingEntity.class, false, false));
       this.targetSelector.addGoal(2, new HurtByTargetGoal(this, new Class[0]));
    }
 

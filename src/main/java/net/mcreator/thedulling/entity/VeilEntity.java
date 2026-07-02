@@ -303,8 +303,9 @@ public class VeilEntity extends Monster implements GeoEntity {
                      if (!(dir.lengthSqr() < 1.0E-6)) {
                         dir = dir.normalize();
                         Vec3 muzzle = computeMuzzleOutsideHost(host, origin, dir);
-                        EntityType<DullshotEntity> type = (EntityType<DullshotEntity>)ThedullingModEntities.DULLSHOT.get();
-                        if (type.create(sl) instanceof Projectile proj) {
+                        EntityType<DullshotEntity> type = ThedullingModEntities.DULLSHOT.get();
+                        Projectile proj = type.create(sl);
+                        if (proj != null) {
                            proj.setOwner(this);
                            proj.setPos(muzzle.x, muzzle.y, muzzle.z);
                            float velocity = 1.7F;

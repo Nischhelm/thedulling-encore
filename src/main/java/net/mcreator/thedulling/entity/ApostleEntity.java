@@ -131,7 +131,7 @@ public class ApostleEntity extends Monster implements GeoEntity, IMergeSizeEntit
       this.targetSelector
          .addGoal(
             5,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

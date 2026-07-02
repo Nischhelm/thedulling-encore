@@ -127,7 +127,7 @@ public class ShamblerEntity extends Monster implements GeoEntity, IMergeSizeEnti
       this.targetSelector
          .addGoal(
             5,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

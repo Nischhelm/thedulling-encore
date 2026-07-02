@@ -131,7 +131,7 @@ public class DullwyrmHeadEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             1,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                32,
@@ -309,7 +309,7 @@ public class DullwyrmHeadEntity extends Monster implements GeoEntity {
 
    private void spawnSegments() {
       if (this.level() instanceof ServerLevel serverLevel) {
-         Object var13 = this;
+         Entity var13 = this;
          byte segmentCount = 7;
          double spacing = 1.0;
          Vec3 look = this.getLookAngle().normalize();
@@ -318,7 +318,7 @@ public class DullwyrmHeadEntity extends Monster implements GeoEntity {
          }
 
          for (int i = 0; i < segmentCount; i++) {
-            Entity seg = ((EntityType)ThedullingModEntities.DULLWYRM_BODY.get()).create(serverLevel);
+            Entity seg = (ThedullingModEntities.DULLWYRM_BODY.get()).create(serverLevel);
             if (seg != null) {
                double backOffset = (double)(i + 1) * spacing;
                Vec3 spawnPos = this.position().subtract(look.scale(backOffset));
@@ -340,7 +340,7 @@ public class DullwyrmHeadEntity extends Monster implements GeoEntity {
       if (this.level() instanceof ServerLevel serverLevel) {
          int var11 = 0;
          int highestIndex = 0;
-         Object last = this;
+         Monster last = this;
 
          for (DullwyrmBodyEntity body : serverLevel.getEntitiesOfClass(DullwyrmBodyEntity.class, this.getBoundingBox().inflate(256.0))) {
             if (body.getHeadId() == this.getId()) {

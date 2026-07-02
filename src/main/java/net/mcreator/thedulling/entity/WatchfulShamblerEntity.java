@@ -127,7 +127,7 @@ public class WatchfulShamblerEntity extends Monster implements GeoEntity, IMerge
       this.targetSelector
          .addGoal(
             5,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

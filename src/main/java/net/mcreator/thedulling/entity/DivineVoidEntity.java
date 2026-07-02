@@ -479,7 +479,8 @@ public class DivineVoidEntity extends Monster implements GeoEntity {
             if (sl.hasChunkAt(pos)) {
                BlockState state = sl.getBlockState(pos);
                if (this.isPullableBlock(sl, pos, state)) {
-                  if (EntityType.BLOCK_DISPLAY.create(sl) instanceof BlockDisplay bd) {
+                  BlockDisplay bd = EntityType.BLOCK_DISPLAY.create(sl);
+                  if (bd instanceof BlockDisplay) {
                      this.initVoidBlockDisplay(bd, state);
                      bd.moveTo((double)pos.getX() + 0.5, (double)pos.getY() + 0.5, (double)pos.getZ() + 0.5, 0.0F, 0.0F);
                      bd.setNoGravity(true);

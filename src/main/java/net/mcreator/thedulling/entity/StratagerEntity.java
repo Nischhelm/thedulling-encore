@@ -103,7 +103,7 @@ public class StratagerEntity extends Raider {
       this.targetSelector
          .addGoal(
             2,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this, LivingEntity.class, 10, true, false, target -> target != null && target.isAlive() && target.getType().is(DULL_TAG)
             )
          );

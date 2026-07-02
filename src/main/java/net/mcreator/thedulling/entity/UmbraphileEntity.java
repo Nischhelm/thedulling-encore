@@ -177,7 +177,7 @@ public class UmbraphileEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             3,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

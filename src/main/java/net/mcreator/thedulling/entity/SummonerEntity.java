@@ -141,7 +141,7 @@ public class SummonerEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             4,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,
@@ -420,7 +420,7 @@ public class SummonerEntity extends Monster implements GeoEntity {
       if (!list.isEmpty()) {
          LivingEntity victim = list.stream().min((a, b) -> Double.compare(this.distanceToSqr(a), this.distanceToSqr(b))).orElse(null);
          if (victim != null) {
-            for (MobEffectInstance eff : new ArrayList(victim.getActiveEffects())) {
+            for (MobEffectInstance eff : new ArrayList<>(victim.getActiveEffects())) {
                if (eff.getEffect().isBeneficial()) {
                   MobEffect effect = eff.getEffect();
                   int duration = Math.max(40, eff.getDuration());

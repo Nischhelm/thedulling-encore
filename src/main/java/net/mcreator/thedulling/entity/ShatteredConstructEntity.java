@@ -117,7 +117,7 @@ public class ShatteredConstructEntity extends Monster implements GeoEntity {
       this.goalSelector.addGoal(5, new RandomStrollGoal(this, 0.9));
       this.goalSelector.addGoal(6, new RandomLookAroundGoal(this));
       this.targetSelector.addGoal(1, new HurtByTargetGoal(this, new Class[0]).setAlertOthers(new Class[0]));
-      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, Player.class, false, false));
+      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, Player.class, false, false));
    }
 
    public MobType getMobType() {

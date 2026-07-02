@@ -136,7 +136,7 @@ public class BurgeoningEntity extends Monster implements GeoEntity {
       this.targetSelector.addGoal(4, new HurtByTargetGoal(this, new Class[0]).setAlertOthers(new Class[0]));
       this.targetSelector
          .addGoal(5, new NearestAttackableTargetGoal<>(this, LivingEntity.class, 10, false, false, target -> target != null && target.getType().is(DULL_TAG)));
-      this.targetSelector.addGoal(6, new NearestAttackableTargetGoal(this, LivingEntity.class, 10, false, false, this::isSecondaryHostileTarget));
+      this.targetSelector.addGoal(6, new NearestAttackableTargetGoal<>(this, LivingEntity.class, 10, false, false, this::isSecondaryHostileTarget));
       this.goalSelector.addGoal(6, new RandomLookAroundGoal(this));
       this.goalSelector.addGoal(7, new FloatGoal(this));
    }

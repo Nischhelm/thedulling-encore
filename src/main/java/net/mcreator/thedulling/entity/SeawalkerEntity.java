@@ -85,7 +85,7 @@ public class SeawalkerEntity extends Monster implements GeoEntity {
    protected void registerGoals() {
       super.registerGoals();
       this.goalSelector.addGoal(1, new RandomStrollGoal(this, 1.0));
-      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false));
+      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, LivingEntity.class, false, false));
       this.targetSelector.addGoal(3, new HurtByTargetGoal(this, new Class[0]).setAlertOthers(new Class[0]));
       this.goalSelector.addGoal(4, new RandomLookAroundGoal(this));
    }

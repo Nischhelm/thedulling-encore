@@ -32,7 +32,7 @@ public class DullingWorldMaintenanceEvents {
    public static void onExplosionDetonate(Detonate event) {
       if (event.getLevel() instanceof ServerLevel level) {
          DullingWorldData var7 = DullingWorldData.get(level);
-         HashSet uniqueChunks = new HashSet();
+         HashSet<Long> uniqueChunks = new HashSet<>();
 
          for (BlockPos pos : event.getAffectedBlocks()) {
             uniqueChunks.add(new ChunkPos(pos).toLong());

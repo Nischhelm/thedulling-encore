@@ -535,7 +535,7 @@ public class GrasperEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             3,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,
@@ -610,7 +610,7 @@ public class GrasperEntity extends Monster implements GeoEntity {
       } else {
          boolean did = super.doHurtTarget(target);
          if (did && !this.level().isClientSide && target instanceof LivingEntity victim) {
-            for (MobEffectInstance inst : new ArrayList(victim.getActiveEffects())) {
+            for (MobEffectInstance inst : new ArrayList<>(victim.getActiveEffects())) {
                MobEffect effect = inst.getEffect();
                MobEffectCategory category = effect.getCategory();
                if (category == MobEffectCategory.BENEFICIAL) {

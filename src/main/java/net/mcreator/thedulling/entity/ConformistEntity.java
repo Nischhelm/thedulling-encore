@@ -118,7 +118,7 @@ public class ConformistEntity extends Monster implements GeoEntity {
       this.goalSelector.addGoal(2, new GoliathBackRideGoal(this));
       this.goalSelector.addGoal(3, new ConformistEntity.ConformistFollowRampartWhenIdleGoal(this));
       this.goalSelector.addGoal(4, new RandomStrollGoal(this, 1.0));
-      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, Mob.class, 10, true, false, entity -> {
+      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, Mob.class, 10, true, false, entity -> {
          if (entity instanceof Mob m) {
             return m instanceof VeilEntity ? false : VeilMindControl.isVeiled(m);
          } else {
@@ -128,7 +128,7 @@ public class ConformistEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             4,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

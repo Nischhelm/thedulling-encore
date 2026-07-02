@@ -109,7 +109,7 @@ public abstract class PlagueProofTunicItem extends ArmorItem {
             Set<String> currentHarmful = new HashSet<>();
             boolean receivedNewHarmful = false;
 
-            for (MobEffectInstance inst : new HashSet(player.getActiveEffects())) {
+            for (MobEffectInstance inst : new HashSet<>(player.getActiveEffects())) {
                MobEffect effect = inst.getEffect();
                ResourceLocation id = ForgeRegistries.MOB_EFFECTS.getKey(effect);
                if (id != null) {

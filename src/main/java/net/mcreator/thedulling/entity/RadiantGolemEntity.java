@@ -147,7 +147,7 @@ public class RadiantGolemEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             1,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                20,
@@ -164,7 +164,7 @@ public class RadiantGolemEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             2,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                20,
@@ -183,7 +183,7 @@ public class RadiantGolemEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             3,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                20,
@@ -202,7 +202,7 @@ public class RadiantGolemEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             4,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                20,

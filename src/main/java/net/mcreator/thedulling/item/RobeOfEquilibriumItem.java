@@ -141,7 +141,7 @@ public abstract class RobeOfEquilibriumItem extends ArmorItem {
             Set<String> currentBeneficial = new HashSet<>();
             ArrayList<MobEffect> toRemove = new ArrayList<>();
 
-            for (MobEffectInstance instance : new ArrayList(player.getActiveEffects())) {
+            for (MobEffectInstance instance : new ArrayList<>(player.getActiveEffects())) {
                MobEffect effect = instance.getEffect();
                ResourceLocation id = ForgeRegistries.MOB_EFFECTS.getKey(effect);
                if (id != null) {

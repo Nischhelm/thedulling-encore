@@ -105,7 +105,7 @@ public abstract class EnlightenmentArmorItem extends ArmorItem {
             Set<String> previousBeneficial = EnlightenmentArmorItem.decodeEffectSet(data.getString("EnlightenmentSeenBeneficial"));
             Set<String> currentBeneficial = new HashSet<>();
 
-            for (MobEffectInstance inst : new HashSet(player.getActiveEffects())) {
+            for (MobEffectInstance inst : new HashSet<>(player.getActiveEffects())) {
                MobEffect effect = inst.getEffect();
                ResourceLocation id = ForgeRegistries.MOB_EFFECTS.getKey(effect);
                if (id != null) {

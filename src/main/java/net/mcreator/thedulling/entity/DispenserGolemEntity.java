@@ -178,7 +178,7 @@ public class DispenserGolemEntity extends AbstractGolem implements GeoEntity, Me
       });
       this.targetSelector
          .addGoal(
-            2, new NearestAttackableTargetGoal(this, LivingEntity.class, 10, true, false, e -> e instanceof Enemy && !(e instanceof Player) && e.isAlive())
+            2, new NearestAttackableTargetGoal<>(this, LivingEntity.class, 10, true, false, e -> e instanceof Enemy && !(e instanceof Player) && e.isAlive())
          );
       this.goalSelector.addGoal(1, new DispenserGolemEntity.DispenserShootGoal(this));
    }

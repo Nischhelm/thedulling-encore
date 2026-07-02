@@ -104,11 +104,11 @@ public class VillageEaterEntity extends Monster implements GeoEntity {
       this.goalSelector.addGoal(1, new VillageEaterFangGoal(this));
       this.goalSelector.addGoal(2, new DestroyerDelayedMeleeGoal(this, 0.6, false, 15, 5, 16));
       this.goalSelector.addGoal(3, new RandomStrollGoal(this, 1.0));
-      this.targetSelector.addGoal(5, new NearestAttackableTargetGoal(this, Villager.class, false, false));
+      this.targetSelector.addGoal(5, new NearestAttackableTargetGoal<>(this, Villager.class, false, false));
       this.targetSelector
          .addGoal(
             6,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

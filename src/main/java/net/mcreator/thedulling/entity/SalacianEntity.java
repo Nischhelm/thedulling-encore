@@ -269,7 +269,7 @@ public class SalacianEntity extends Monster implements GeoEntity {
          }
       });
       this.targetSelector
-         .addGoal(3, new NearestAttackableTargetGoal(this, LivingEntity.class, 10, true, false, entity -> isValidSalacianTarget(this, entity, false)));
+         .addGoal(3, new NearestAttackableTargetGoal<>(this, LivingEntity.class, 10, true, false, entity -> isValidSalacianTarget(this, entity, false)));
    }
 
    public MobType getMobType() {
