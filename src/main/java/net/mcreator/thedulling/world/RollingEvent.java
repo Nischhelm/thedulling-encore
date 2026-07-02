@@ -34,7 +34,7 @@ public class RollingEvent {
    private static final long COMING_TO_BEGIN_TICKS = 100L;
    private static final long EVENT_DURATION_TICKS = 6000L;
    private static final long LOONBOON_LOOP_PERIOD_TICKS = 3000L;
-   private static final ResourceLocation LOONBOON_ID = new ResourceLocation("thedulling", "loonboon");
+   private static final ResourceLocation LOONBOON_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "loonboon");
 
    @SubscribeEvent
    public static void onLevelTick(LevelTickEvent event) {

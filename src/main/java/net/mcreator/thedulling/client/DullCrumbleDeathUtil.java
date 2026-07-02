@@ -12,7 +12,7 @@ import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.cache.object.GeoBone;
 
 public final class DullCrumbleDeathUtil {
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "stony"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "stony"));
    private static final int STAGGER_TICKS = 10;
    private static final float FALL_DURATION_TICKS = 14.0F;
    private static final float MAX_DROP = 0.55F;

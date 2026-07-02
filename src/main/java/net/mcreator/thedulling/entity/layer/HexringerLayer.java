@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class HexringerLayer extends GeoRenderLayer<HexringerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/darkslateprotectorglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/darkslateprotectorglow.png");
 
    public HexringerLayer(GeoRenderer<HexringerEntity> entityRenderer) {
       super(entityRenderer);

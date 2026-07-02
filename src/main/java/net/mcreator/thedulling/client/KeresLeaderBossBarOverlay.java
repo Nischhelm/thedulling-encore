@@ -16,8 +16,8 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public final class KeresLeaderBossBarOverlay {
-   private static final ResourceLocation BACKGROUND = new ResourceLocation("thedulling", "textures/screens/keres_background.png");
-   private static final ResourceLocation PROGRESS = new ResourceLocation("thedulling", "textures/screens/keres_progress.png");
+   private static final ResourceLocation BACKGROUND = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/screens/keres_background.png");
+   private static final ResourceLocation PROGRESS = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/screens/keres_progress.png");
    private static final int BAR_WIDTH = 182;
    private static final int BAR_HEIGHT = 5;
 

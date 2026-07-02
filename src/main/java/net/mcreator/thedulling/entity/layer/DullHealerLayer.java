@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class DullHealerLayer extends GeoRenderLayer<DullHealerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/healerglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/healerglow.png");
 
    public DullHealerLayer(GeoRenderer<DullHealerEntity> entityRenderer) {
       super(entityRenderer);

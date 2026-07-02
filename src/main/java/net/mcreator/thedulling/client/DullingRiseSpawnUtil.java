@@ -13,7 +13,7 @@ import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.cache.object.GeoBone;
 
 public final class DullingRiseSpawnUtil {
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "stony"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "stony"));
    private static final String CLIENT_SPAWN_START_KEY = "thedulling_client_spawn_anim_start";
    private static final int TOTAL_TICKS = 20;
    private static final int STAGGER_TICKS = 4;

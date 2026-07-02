@@ -75,7 +75,7 @@ public class AbductorEntity extends Monster implements GeoEntity {
    private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
    public String animationprocedure = "empty";
    private String prevAnim = "empty";
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "dull"));
    private static final int MAX_VICTIMS = 4;
    private static final double PULL_STRENGTH_PER_TICK = 0.3;
    private static final double CAPTURE_RADIUS = 3.0;
@@ -152,15 +152,15 @@ public class AbductorEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullmoan"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullmoan"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean causeFallDamage(float l, float d, DamageSource src) {

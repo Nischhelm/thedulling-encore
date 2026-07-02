@@ -146,7 +146,7 @@ public class ApostasyItem extends Item {
                   int shellIdx = tag.getInt("apostasy_shell_idx");
                   int processedInSphere = 0;
                   int[] off = new int[3];
-                  Fluid dullgelFluid = (Fluid)ForgeRegistries.FLUIDS.getValue(new ResourceLocation("thedulling", "dullgel"));
+                  Fluid dullgelFluid = (Fluid)ForgeRegistries.FLUIDS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullgel"));
 
                   while (shell <= 128 && processedInSphere < 1200) {
                      int shellCount = shellPointCount(shell);

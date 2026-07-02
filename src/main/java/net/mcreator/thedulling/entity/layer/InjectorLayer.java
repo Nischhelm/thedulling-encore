@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class InjectorLayer extends GeoRenderLayer<InjectorEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/injectorglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/injectorglow.png");
 
    public InjectorLayer(GeoRenderer<InjectorEntity> entityRenderer) {
       super(entityRenderer);

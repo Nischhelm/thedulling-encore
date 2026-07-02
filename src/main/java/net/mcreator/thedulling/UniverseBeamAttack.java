@@ -52,7 +52,7 @@ public final class UniverseBeamAttack {
    private static final float BEAM_DAMAGE = 10.0F;
    private static final int DAMAGE_INTERVAL_TICKS = 4;
    private static final ResourceKey<DamageType> UNIVERSE_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "universe_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "universe_damage")
    );
    private static final List<UniverseBeamAttack.ActiveAttack> ACTIVE = new ArrayList<>();
 
@@ -100,7 +100,7 @@ public final class UniverseBeamAttack {
    }
 
    private static void playStartSound(ServerLevel level, Vec3 origin) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "universe_beam"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "universe_beam"));
       if (sound != null) {
          level.playSound(null, origin.x, origin.y, origin.z, sound, SoundSource.MASTER, 10.0F, 1.0F);
       }

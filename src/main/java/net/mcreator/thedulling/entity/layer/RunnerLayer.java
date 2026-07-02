@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class RunnerLayer extends GeoRenderLayer<RunnerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/runnerfinalglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/runnerfinalglow.png");
 
    public RunnerLayer(GeoRenderer<RunnerEntity> entityRenderer) {
       super(entityRenderer);

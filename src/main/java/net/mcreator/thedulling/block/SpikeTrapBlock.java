@@ -22,7 +22,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 import net.minecraft.world.phys.AABB;
 
 public class SpikeTrapBlock extends Block {
-   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "spikeable"));
+   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "spikeable"));
 
    public SpikeTrapBlock() {
       super(Properties.of().sound(SoundType.CHAIN).strength(2.0F).requiresCorrectToolForDrops());

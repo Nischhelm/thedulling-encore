@@ -36,8 +36,8 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public final class DullingVfxRenderer {
-   private static final TagKey<EntityType<?>> GLOWING_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "glowing"));
-   private static final TagKey<EntityType<?>> SHADOWY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "shadowy"));
+   private static final TagKey<EntityType<?>> GLOWING_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "glowing"));
+   private static final TagKey<EntityType<?>> SHADOWY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "shadowy"));
    private static final double AURA_RENDER_RANGE = 96.0;
    private static final List<DullingVfxRenderer.WaveInstance> ACTIVE_WAVES = new ArrayList<>();
    private static final List<DullingVfxRenderer.ColossusLaserInstance> ACTIVE_COLOSSUS_LASERS = new ArrayList<>();

@@ -130,7 +130,7 @@ public final class KerBeamSweepAttackManager {
             Vec3 orb = this.orbPos();
             if (this.tick == 1) {
                this.lockedTarget = target.position().add(0.0, (double)target.getBbHeight() * 0.5, 0.0);
-               SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:energycharge"));
+               SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "energycharge"));
                if (charge != null) {
                   this.level.playSound(null, orb.x, orb.y, orb.z, charge, this.ker.getSoundSource(), 1.35F, 0.9F + this.level.random.nextFloat() * 0.2F);
                }

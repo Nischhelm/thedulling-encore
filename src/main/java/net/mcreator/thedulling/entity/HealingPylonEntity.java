@@ -94,7 +94,7 @@ public class HealingPylonEntity extends Monster implements GeoEntity {
    private static final String ARMOR_LINK_COUNT_KEY = "DullingPylonArmorLinks";
    private static final String STRENGTH_LINK_COUNT_KEY = "DullingPylonStrengthLinks";
    private static final int SPECIAL_BASE_EFFECT_NETWORK_MIN_SIZE = 9;
-   private static final TagKey<EntityType<?>> BOSS_ENTITY_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "boss"));
+   private static final TagKey<EntityType<?>> BOSS_ENTITY_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "boss"));
    private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
    private boolean checkedNearbyPylonsOnSpawn = false;
    private boolean pylonTypeInitialized = false;
@@ -365,11 +365,11 @@ public class HealingPylonEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {

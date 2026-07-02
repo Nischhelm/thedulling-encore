@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class JudgementLayer extends GeoRenderLayer<JudgementEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/judgementglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/judgementglow.png");
 
    public JudgementLayer(GeoRenderer<JudgementEntity> entityRenderer) {
       super(entityRenderer);

@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class HexringerModel extends GeoModel<HexringerEntity> {
    public ResourceLocation getAnimationResource(HexringerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/hexringer1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/hexringer1.animation.json");
    }
 
    public ResourceLocation getModelResource(HexringerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/hexringer1.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/hexringer1.geo.json");
    }
 
    public ResourceLocation getTextureResource(HexringerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(HexringerEntity animatable, long instanceId, AnimationState animationState) {

@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class SepulchreAnchoriteModel extends GeoModel<SepulchreAnchoriteEntity> {
    public ResourceLocation getAnimationResource(SepulchreAnchoriteEntity entity) {
-      return new ResourceLocation("thedulling", "animations/sepulchre_anchorite.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/sepulchre_anchorite.animation.json");
    }
 
    public ResourceLocation getModelResource(SepulchreAnchoriteEntity entity) {
-      return new ResourceLocation("thedulling", "geo/sepulchre_anchorite.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/sepulchre_anchorite.geo.json");
    }
 
    public ResourceLocation getTextureResource(SepulchreAnchoriteEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(SepulchreAnchoriteEntity animatable, long instanceId, AnimationState animationState) {

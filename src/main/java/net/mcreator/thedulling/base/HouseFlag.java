@@ -7,7 +7,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 
 public final class HouseFlag {
-   private static final TagKey<Block> TAG = BlockTags.create(new ResourceLocation("thedulling", "house_flag_blocks"));
+   private static final TagKey<Block> TAG = BlockTags.create(ResourceLocation.fromNamespaceAndPath("thedulling", "house_flag_blocks"));
 
    public static boolean isHousey(BlockState state) {
       return state.is(TAG);

@@ -44,7 +44,7 @@ public final class NullifierCollapseAttackHelper {
    private static final int IMPLODE_TICKS = 3;
    private static final int EXPLOSION_TRIGGER_TICK = 33;
    private static final int TOTAL_TICKS = 50;
-   private static final ResourceKey<DamageType> NULL_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "null_damage"));
+   private static final ResourceKey<DamageType> NULL_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "null_damage"));
    private static final List<NullifierCollapseAttackHelper.Instance> ACTIVE = new LinkedList<>();
 
    private NullifierCollapseAttackHelper() {
@@ -77,7 +77,7 @@ public final class NullifierCollapseAttackHelper {
    }
 
    private static void playCharge(ServerLevel level, LivingEntity owner, Vec3 center) {
-      SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:shadowcharge"));
+      SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "shadowcharge"));
       if (charge != null) {
          float pitch = owner == null ? 1.0F : 0.92F + owner.getRandom().nextFloat() * 0.16F;
          level.playSound(null, center.x, center.y, center.z, charge, SoundSource.HOSTILE, 1.5F, pitch);
@@ -95,7 +95,7 @@ public final class NullifierCollapseAttackHelper {
    }
 
    private static void detonate(ServerLevel level, LivingEntity owner, Vec3 center) {
-      SoundEvent explosion = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:shadowexplosion"));
+      SoundEvent explosion = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "shadowexplosion"));
       if (explosion != null) {
          float pitch = owner == null ? 1.0F : 0.9F + owner.getRandom().nextFloat() * 0.2F;
          level.playSound(null, center.x, center.y, center.z, explosion, SoundSource.HOSTILE, 1.5F, pitch);
@@ -123,7 +123,7 @@ public final class NullifierCollapseAttackHelper {
                victim.discard();
             } else {
                victim.hurt(makeNullDamage(level, owner), 20.0F);
-               MobEffect curse = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("thedulling:tenebrous_curse"));
+               MobEffect curse = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "tenebrous_curse"));
                if (curse != null) {
                   victim.addEffect(new MobEffectInstance(curse, 200, 0));
                }

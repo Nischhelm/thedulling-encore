@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class CrusherModel extends GeoModel<CrusherEntity> {
    public ResourceLocation getAnimationResource(CrusherEntity entity) {
-      return new ResourceLocation("thedulling", "animations/crusherfixed.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/crusherfixed.animation.json");
    }
 
    public ResourceLocation getModelResource(CrusherEntity entity) {
-      return new ResourceLocation("thedulling", "geo/crusherfixed.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/crusherfixed.geo.json");
    }
 
    public ResourceLocation getTextureResource(CrusherEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

@@ -24,7 +24,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
 )
 public class StainCondemnationEvents {
    private static final String STAIN_BOLT_OWNER_NBT = "thedulling_stain_bolt_owner";
-   private static final TagKey<EntityType<?>> DULL_TAG_MC = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG_MC = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
 
    private static boolean isDull(LivingEntity e) {
       if (e == null) {

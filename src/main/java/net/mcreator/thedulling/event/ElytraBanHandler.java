@@ -23,7 +23,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class ElytraBanHandler {
-   private static final ResourceKey<Level> HEART_DIM = ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling:heart_of_the_dulling"));
+   private static final ResourceKey<Level> HEART_DIM = ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "heart_of_the_dulling"));
 
    @SubscribeEvent
    public static void onEquipChange(LivingEquipmentChangeEvent event) {

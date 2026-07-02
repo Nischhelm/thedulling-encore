@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class DullgunnerModel extends GeoModel<DullgunnerEntity> {
    public ResourceLocation getAnimationResource(DullgunnerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/perspicacian.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/perspicacian.animation.json");
    }
 
    public ResourceLocation getModelResource(DullgunnerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/perspicacian.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/perspicacian.geo.json");
    }
 
    public ResourceLocation getTextureResource(DullgunnerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class AbyssalSpiritLayer extends GeoRenderLayer<AbyssalSpiritEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/abyssalspirit.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/abyssalspirit.png");
 
    public AbyssalSpiritLayer(GeoRenderer<AbyssalSpiritEntity> entityRenderer) {
       super(entityRenderer);

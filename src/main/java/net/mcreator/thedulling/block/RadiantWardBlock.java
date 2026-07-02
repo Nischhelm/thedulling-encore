@@ -20,7 +20,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 
 public class RadiantWardBlock extends Block {
-   private static final ResourceLocation HEART_DIM = new ResourceLocation("thedulling", "heart_of_the_dulling");
+   private static final ResourceLocation HEART_DIM = ResourceLocation.fromNamespaceAndPath("thedulling", "heart_of_the_dulling");
 
    public RadiantWardBlock() {
       super(

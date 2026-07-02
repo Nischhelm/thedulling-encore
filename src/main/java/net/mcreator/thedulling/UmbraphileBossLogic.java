@@ -71,7 +71,7 @@ public final class UmbraphileBossLogic {
             player.sendSystemMessage(msg);
          }
 
-         SoundEvent judgementSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "judgement"));
+         SoundEvent judgementSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "judgement"));
          if (judgementSound != null) {
             serverLevel.playSound(null, self.getX(), self.getY(), self.getZ(), judgementSound, SoundSource.HOSTILE, 5.0F, 1.0F);
          }

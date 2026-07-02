@@ -27,7 +27,7 @@ public class ArmoredDeepwraithRenderer extends HumanoidMobRenderer<ArmoredDeepwr
    }
 
    public ResourceLocation getTextureLocation(ArmoredDeepwraithEntity entity) {
-      return new ResourceLocation("thedulling:textures/entities/7e041f80a4107e8d.png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/7e041f80a4107e8d.png");
    }
 
    protected boolean isBodyVisible(ArmoredDeepwraithEntity entity) {

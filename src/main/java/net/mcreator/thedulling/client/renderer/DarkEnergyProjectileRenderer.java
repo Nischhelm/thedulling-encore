@@ -150,7 +150,7 @@ public class DarkEnergyProjectileRenderer extends EntityRenderer<DarkEnergyProje
    }
 
    public ResourceLocation getTextureLocation(DarkEnergyProjectileEntity entity) {
-      return new ResourceLocation("thedulling", "textures/particle/empty.png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/particle/empty.png");
    }
 
    static {

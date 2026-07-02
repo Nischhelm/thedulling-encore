@@ -20,7 +20,7 @@ public class MoongrainsItem extends RecordItem {
    public MoongrainsItem() {
       super(
          10,
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:moongrains")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "moongrains")),
          new Properties().stacksTo(1).rarity(Rarity.RARE),
          180
       );

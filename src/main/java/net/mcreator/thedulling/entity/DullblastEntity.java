@@ -115,7 +115,7 @@ public class DullblastEntity extends AbstractArrow implements ItemSupplier {
          entity.getX(),
          entity.getY(),
          entity.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullshot")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullshot")),
          SoundSource.PLAYERS,
          1.0F,
          1.0F / (random.nextFloat() * 0.5F + 1.0F) + power / 2.0F
@@ -140,7 +140,7 @@ public class DullblastEntity extends AbstractArrow implements ItemSupplier {
             entity.getX(),
             entity.getY(),
             entity.getZ(),
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullshot")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullshot")),
             SoundSource.PLAYERS,
             1.0F,
             1.0F / (RandomSource.create().nextFloat() * 0.5F + 1.0F)

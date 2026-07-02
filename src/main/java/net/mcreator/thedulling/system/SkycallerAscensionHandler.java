@@ -69,8 +69,8 @@ public class SkycallerAscensionHandler {
    private static final String NBT_PENDING_TICKS = "thedulling_skycaller_pending_ticks";
    private static final String NBT_NEARBY_CD = "thedulling_skycaller_nearby_cd";
    private static final String NBT_NEARBY_PRESENT = "thedulling_skycaller_nearby_present";
-   private static final ResourceLocation DIM_HEART = new ResourceLocation("thedulling", "heart_of_the_dulling");
-   private static final ResourceLocation SND_RUMBLE = new ResourceLocation("thedulling", "rumble");
+   private static final ResourceLocation DIM_HEART = ResourceLocation.fromNamespaceAndPath("thedulling", "heart_of_the_dulling");
+   private static final ResourceLocation SND_RUMBLE = ResourceLocation.fromNamespaceAndPath("thedulling", "rumble");
    private static final Component MSG_WARN_OFF = Component.literal("A WISE CHOICE, HERETIC.");
    private static final Component MSG_PRE_SPAWN = Component.literal("HERETIC, YOU WILL NOT ENTER THE GARDEN");
    private static final String NBT_LEASH_CD = "thedulling_skycaller_leash_cd";

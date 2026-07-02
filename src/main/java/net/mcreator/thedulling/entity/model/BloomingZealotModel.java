@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class BloomingZealotModel extends GeoModel<BloomingZealotEntity> {
    public ResourceLocation getAnimationResource(BloomingZealotEntity entity) {
-      return new ResourceLocation("thedulling", "animations/zealot.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/zealot.animation.json");
    }
 
    public ResourceLocation getModelResource(BloomingZealotEntity entity) {
-      return new ResourceLocation("thedulling", "geo/zealot.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/zealot.geo.json");
    }
 
    public ResourceLocation getTextureResource(BloomingZealotEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(BloomingZealotEntity animatable, long instanceId, AnimationState animationState) {

@@ -8,11 +8,11 @@ import net.minecraft.world.damagesource.DamageType;
 import net.minecraft.world.level.Level;
 
 public final class ThedullingDamageTypes {
-   public static final ResourceKey<DamageType> RADIATION = ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "radiation"));
+   public static final ResourceKey<DamageType> RADIATION = ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "radiation"));
    public static final ResourceKey<DamageType> SWEEPING_STORM_RADIAL = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "sweeping_storm_radial")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "sweeping_storm_radial")
    );
-   public static final ResourceKey<DamageType> CONDEMNING = ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "condemning"));
+   public static final ResourceKey<DamageType> CONDEMNING = ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "condemning"));
 
    private ThedullingDamageTypes() {
    }

@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class SeaShamblerLayer extends GeoRenderLayer<SeaShamblerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/shufflerglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/shufflerglow.png");
 
    public SeaShamblerLayer(GeoRenderer<SeaShamblerEntity> entityRenderer) {
       super(entityRenderer);

@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class DrillerModel extends GeoModel<DrillerEntity> {
    public ResourceLocation getAnimationResource(DrillerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/driller1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/driller1.animation.json");
    }
 
    public ResourceLocation getModelResource(DrillerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/driller1.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/driller1.geo.json");
    }
 
    public ResourceLocation getTextureResource(DrillerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(DrillerEntity animatable, long instanceId, AnimationState animationState) {

@@ -118,15 +118,15 @@ public class DeepwraithEntity extends Monster {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.phantom.ambient"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.phantom.ambient"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.phantom.hurt"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.phantom.hurt"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.phantom.death"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.phantom.death"));
    }
 
    public boolean hurt(DamageSource src, float amount) {
@@ -262,7 +262,7 @@ public class DeepwraithEntity extends Monster {
    private void spawnTeleportEffects(ServerLevel serverLevel, Vec3 oldPos, Vec3 newPos) {
       serverLevel.sendParticles((SimpleParticleType)ThedullingModParticleTypes.EFFECT.get(), oldPos.x, oldPos.y, oldPos.z, 1, 0.0, 0.0, 0.0, 0.0);
       serverLevel.sendParticles((SimpleParticleType)ThedullingModParticleTypes.EFFECT.get(), newPos.x, newPos.y, newPos.z, 1, 0.0, 0.0, 0.0, 0.0);
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:wraithteleport"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "wraithteleport"));
       if (sound != null) {
          serverLevel.playSound(null, oldPos.x, oldPos.y, oldPos.z, sound, SoundSource.HOSTILE, 1.0F, 0.92F + this.getRandom().nextFloat() * 0.16F);
       }

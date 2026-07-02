@@ -7,6 +7,6 @@ import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 
 public class ThedullingConfiguredFeatures {
    public static final ResourceKey<ConfiguredFeature<?, ?>> ELDERWOOD_TREE = ResourceKey.create(
-      Registries.CONFIGURED_FEATURE, new ResourceLocation("thedulling", "elderwood_tree")
+      Registries.CONFIGURED_FEATURE, ResourceLocation.fromNamespaceAndPath("thedulling", "elderwood_tree")
    );
 }

@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class WarpmindLayer extends GeoRenderLayer<WarpmindEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/warpmindglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/warpmindglow.png");
 
    public WarpmindLayer(GeoRenderer<WarpmindEntity> entityRenderer) {
       super(entityRenderer);

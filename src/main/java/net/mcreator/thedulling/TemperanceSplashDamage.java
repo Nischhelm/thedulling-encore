@@ -34,7 +34,7 @@ public class TemperanceSplashDamage {
                if (attacker.getMainHandItem().getItem() == ThedullingModItems.TEMPERANCE.get()) {
                   if (!attacker.getPersistentData().getBoolean("thedulling_temperance_splash")) {
                      if (attacker.getRandom().nextInt(100) == 0) {
-                        SoundEvent bonk = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "bonk"));
+                        SoundEvent bonk = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "bonk"));
                         if (bonk != null) {
                            primaryTarget.level().playSound(null, primaryTarget.blockPosition(), bonk, SoundSource.PLAYERS, 1.0F, 1.0F);
                         }

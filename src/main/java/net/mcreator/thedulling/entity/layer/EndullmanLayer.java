@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class EndullmanLayer extends GeoRenderLayer<EndullmanEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/endullmanglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/endullmanglow.png");
 
    public EndullmanLayer(GeoRenderer<EndullmanEntity> entityRenderer) {
       super(entityRenderer);

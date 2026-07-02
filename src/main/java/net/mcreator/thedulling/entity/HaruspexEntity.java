@@ -79,7 +79,7 @@ public class HaruspexEntity extends Monster implements GeoEntity {
    private long nextDashAllowedGameTime = 0L;
    public static final String HARUSPEX_CARRIED_PASSENGER_TAG = "HaruspexCarriedPassenger";
    private static final TagKey<EntityType<?>> HARUSPEX_PASSENGER_TYPE_TAG = TagKey.create(
-      Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "haruspex_passenger")
+      Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "haruspex_passenger")
    );
    private static final double PASSENGER_SEARCH_RADIUS = 18.0;
    private static final double PASSENGER_PICKUP_HORIZONTAL_RADIUS = 2.25;
@@ -188,15 +188,15 @@ public class HaruspexEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:haruspex"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "haruspex"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean causeFallDamage(float l, float d, DamageSource source) {

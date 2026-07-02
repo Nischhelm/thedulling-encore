@@ -70,7 +70,7 @@ public class ProphetEntity extends Monster implements GeoEntity {
    private static final int MINION_RADIUS = 5;
    private static final String MINION_TAG = "thedulling_prophet_minion";
    private static final String MINION_OWNER_KEY = "thedulling_prophet_owner";
-   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private int minionCooldown = 0;
    private static final int CAST_DURATION_TICKS = 80;
    private static final int NORMAL_COOLDOWN_MIN_TICKS = 50;
@@ -163,15 +163,15 @@ public class ProphetEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dull_growl_guttural"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dull_growl_guttural"));
    }
 
    public SoundEvent getHurtSound(DamageSource damageSource) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -230,7 +230,7 @@ public class ProphetEntity extends Monster implements GeoEntity {
                this.attackCooldown--;
             } else {
                ProphetChantProcedure.execute(this);
-               SoundEvent spawnSfx = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "prophetspawn"));
+               SoundEvent spawnSfx = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "prophetspawn"));
                if (spawnSfx != null) {
                   this.level().playSound(null, this.blockPosition(), spawnSfx, SoundSource.HOSTILE, 2.0F, 1.0F);
                }

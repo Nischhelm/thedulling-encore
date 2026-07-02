@@ -23,7 +23,7 @@ public class OverloaderItemProperties {
          () -> {
             ItemProperties.register(
                (Item)ThedullingModItems.OVERLOADER.get(),
-               new ResourceLocation("pull"),
+               ResourceLocation.fromNamespaceAndPath("minecraft", "pull"),
                (stack, level, entity, seed) -> {
                   if (entity == null) {
                      return 0.0F;
@@ -34,7 +34,7 @@ public class OverloaderItemProperties {
                   }
                }
             );
-            ItemProperties.register((Item)ThedullingModItems.OVERLOADER.get(), new ResourceLocation("pulling"), (stack, level, entity, seed) -> {
+            ItemProperties.register((Item)ThedullingModItems.OVERLOADER.get(), ResourceLocation.fromNamespaceAndPath("minecraft", "pulling"), (stack, level, entity, seed) -> {
                if (entity == null) {
                   return 0.0F;
                } else if (entity.getUseItem() != stack) {
@@ -50,13 +50,13 @@ public class OverloaderItemProperties {
             });
             ItemProperties.register(
                (Item)ThedullingModItems.OVERLOADER.get(),
-               new ResourceLocation("charged"),
+               ResourceLocation.fromNamespaceAndPath("minecraft", "charged"),
                (stack, level, entity, seed) -> OverloaderItem.getLoadedCount(stack) > 0 ? 1.0F : 0.0F
             );
-            ItemProperties.register((Item)ThedullingModItems.OVERLOADER.get(), new ResourceLocation("firework"), (stack, level, entity, seed) -> 0.0F);
+            ItemProperties.register((Item)ThedullingModItems.OVERLOADER.get(), ResourceLocation.fromNamespaceAndPath("minecraft", "firework"), (stack, level, entity, seed) -> 0.0F);
             ItemProperties.register(
                (Item)ThedullingModItems.OVERLOADER.get(),
-               new ResourceLocation("thedulling", "overload"),
+               ResourceLocation.fromNamespaceAndPath("thedulling", "overload"),
                (stack, level, entity, seed) -> OverloaderItem.getOverloadRatio(stack)
             );
          }

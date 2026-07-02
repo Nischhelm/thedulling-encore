@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class GorelickHealerModel extends GeoModel<GorelickHealerEntity> {
    public ResourceLocation getAnimationResource(GorelickHealerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/gorelick1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/gorelick1.animation.json");
    }
 
    public ResourceLocation getModelResource(GorelickHealerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/gorelick.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/gorelick.geo.json");
    }
 
    public ResourceLocation getTextureResource(GorelickHealerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(GorelickHealerEntity animatable, long instanceId, AnimationState animationState) {

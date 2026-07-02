@@ -50,8 +50,8 @@ public class OmegaAltarBlockEntity extends BlockEntity {
    private ItemStack book2 = ItemStack.EMPTY;
    private static final String NBT_ACTIVATED = "Activated";
    private static final String NBT_ACTIVATION_PENDING = "ActivationPending";
-   private static final ResourceLocation SHADOW_KEY_ID = new ResourceLocation("thedulling", "shadow_key");
-   private static final ResourceLocation PRAEFECTUS_ID = new ResourceLocation("thedulling", "praefectus");
+   private static final ResourceLocation SHADOW_KEY_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "shadow_key");
+   private static final ResourceLocation PRAEFECTUS_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "praefectus");
    private boolean activated = false;
    private boolean activationPending = false;
    private ResourceLocation storedEnchantId = null;

@@ -65,9 +65,9 @@ public class LightningOrbEntity extends Entity {
    public static final EntityDataAccessor<Float> DATA_VZ = SynchedEntityData.defineId(LightningOrbEntity.class, EntityDataSerializers.FLOAT);
    public static final EntityDataAccessor<Boolean> DATA_EXPLODING = SynchedEntityData.defineId(LightningOrbEntity.class, EntityDataSerializers.BOOLEAN);
    public static final EntityDataAccessor<Integer> DATA_EXPLOSION_TICKS = SynchedEntityData.defineId(LightningOrbEntity.class, EntityDataSerializers.INT);
-   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "angelimmune"));
+   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "angelimmune"));
    private static final ResourceKey<DamageType> ELECTRON_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "electron_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "electron_damage")
    );
    private UUID ownerUuid = null;
    private int lifeTicks = 0;
@@ -298,7 +298,7 @@ public class LightningOrbEntity extends Entity {
    }
 
    private void playExplosionSound(ServerLevel level, Vec3 pos) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "electricity"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "electricity"));
       if (sound != null) {
          float pitch = 0.85F + level.getRandom().nextFloat() * 0.3F;
          level.playSound(null, pos.x, pos.y, pos.z, sound, SoundSource.HOSTILE, 2.0F, pitch);

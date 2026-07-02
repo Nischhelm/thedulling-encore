@@ -68,7 +68,7 @@ public class BurgeoningEntity extends Monster implements GeoEntity {
    public static final EntityDataAccessor<Float> SOLAR_BEAM_Y = SynchedEntityData.defineId(BurgeoningEntity.class, EntityDataSerializers.FLOAT);
    public static final EntityDataAccessor<Float> SOLAR_BEAM_Z = SynchedEntityData.defineId(BurgeoningEntity.class, EntityDataSerializers.FLOAT);
    public static final EntityDataAccessor<Boolean> WEAKENED_SOLAR = SynchedEntityData.defineId(BurgeoningEntity.class, EntityDataSerializers.BOOLEAN);
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private long lastDamageTakenGameTime = -100000L;
    private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
    private boolean swinging;
@@ -168,11 +168,11 @@ public class BurgeoningEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:burgeoninghit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "burgeoninghit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:burgeoningdeath"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "burgeoningdeath"));
    }
 
    public boolean hurt(DamageSource source, float amount) {

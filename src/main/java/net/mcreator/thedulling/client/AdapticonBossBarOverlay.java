@@ -19,9 +19,9 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public final class AdapticonBossBarOverlay {
-   private static final ResourceLocation FILL_TEXTURE = new ResourceLocation("thedulling", "textures/screens/adapticon_boss_bar_fill.png");
-   private static final ResourceLocation TINT_TEXTURE = new ResourceLocation("thedulling", "textures/screens/adapticon_boss_bar_tint.png");
-   private static final ResourceLocation FRAME_TEXTURE = new ResourceLocation("thedulling", "textures/screens/adapticon_boss_bar_frame.png");
+   private static final ResourceLocation FILL_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/screens/adapticon_boss_bar_fill.png");
+   private static final ResourceLocation TINT_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/screens/adapticon_boss_bar_tint.png");
+   private static final ResourceLocation FRAME_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/screens/adapticon_boss_bar_frame.png");
    private static final Component TITLE = Component.literal("The Adapticon");
    private static final int TITLE_COLOR = -8781824;
    private static final int BAR_WIDTH = 182;

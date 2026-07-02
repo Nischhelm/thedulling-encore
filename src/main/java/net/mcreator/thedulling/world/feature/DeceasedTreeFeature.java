@@ -22,7 +22,7 @@ import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 
 public class DeceasedTreeFeature extends Feature<NoneFeatureConfiguration> {
-   private static final TagKey<Block> ANCHOR_TAG = BlockTags.create(new ResourceLocation("thedulling", "deceased_tree_anchor"));
+   private static final TagKey<Block> ANCHOR_TAG = BlockTags.create(ResourceLocation.fromNamespaceAndPath("thedulling", "deceased_tree_anchor"));
    private static final Direction[] HORIZONTALS = new Direction[]{Direction.NORTH, Direction.SOUTH, Direction.WEST, Direction.EAST};
 
    public DeceasedTreeFeature(Codec<NoneFeatureConfiguration> codec) {

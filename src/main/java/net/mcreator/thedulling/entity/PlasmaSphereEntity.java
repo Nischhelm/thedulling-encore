@@ -33,12 +33,12 @@ import net.minecraftforge.network.NetworkHooks;
 import net.minecraftforge.network.PlayMessages.SpawnEntity;
 
 public class PlasmaSphereEntity extends Projectile {
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final ResourceKey<DamageType> PLASMA_DAMAGE_KEY = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "plasma_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "plasma_damage")
    );
    private static final ResourceKey<DamageType> CURSED_DAMAGE_KEY = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "cursed_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "cursed_damage")
    );
    private static final EntityDataAccessor<Integer> TEXTURE_VARIANT = SynchedEntityData.defineId(PlasmaSphereEntity.class, EntityDataSerializers.INT);
    private static final EntityDataAccessor<Boolean> IGNITES_ENTITIES = SynchedEntityData.defineId(PlasmaSphereEntity.class, EntityDataSerializers.BOOLEAN);
@@ -52,9 +52,9 @@ public class PlasmaSphereEntity extends Projectile {
    public static final int TEXTURE_CURSED = 2;
    private static final double SPEED = 1.15;
    private static final int MAX_LIFETIME = 120;
-   private static final ResourceLocation DEFAULT_TEXTURE = new ResourceLocation("thedulling", "textures/item/plasmaball.png");
-   private static final ResourceLocation FRIENDLY_TEXTURE = new ResourceLocation("thedulling", "textures/item/friendlyplasmaball.png");
-   private static final ResourceLocation CURSED_TEXTURE = new ResourceLocation("thedulling", "textures/item/cursedplasmaball.png");
+   private static final ResourceLocation DEFAULT_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/item/plasmaball.png");
+   private static final ResourceLocation FRIENDLY_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/item/friendlyplasmaball.png");
+   private static final ResourceLocation CURSED_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/item/cursedplasmaball.png");
 
    public PlasmaSphereEntity(SpawnEntity packet, Level level) {
       this((EntityType<? extends PlasmaSphereEntity>)ThedullingModEntities.PLASMA_SPHERE.get(), level);

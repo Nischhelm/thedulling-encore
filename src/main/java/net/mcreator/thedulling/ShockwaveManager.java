@@ -36,9 +36,9 @@ import net.minecraftforge.registries.ForgeRegistries;
 public class ShockwaveManager {
    private static final Map<ResourceLocation, Map<UUID, ShockwaveManager.ActiveShockwave>> ACTIVE_BY_DIM = new HashMap<>();
    private static final ResourceKey<DamageType> HERETIC_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "heretic_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "heretic_damage")
    );
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
 
    public static UUID start(ServerLevel level, BlockPos origin) {
       return start(level, Vec3.atCenterOf(origin), new ShockwaveManager.Settings());
@@ -85,7 +85,7 @@ public class ShockwaveManager {
    }
 
    private static SoundEvent getSound(String name) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", name));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", name));
    }
 
    private static float randomPitch(ServerLevel level) {

@@ -12,13 +12,13 @@ import net.minecraft.world.level.biome.Biome;
 public class DullingClientData {
    private static boolean inDullingChunk = false;
    private static DullingChunkAmbientSoundInstance ambientInstance = null;
-   private static final ResourceLocation BIOME_BLOOMING_DULLING = new ResourceLocation("thedulling", "blooming_dulling");
-   private static final ResourceLocation BIOME_GORESCAPE = new ResourceLocation("thedulling", "gorescape");
-   private static final ResourceLocation BIOME_LOST_EXPANSE = new ResourceLocation("thedulling", "lost_expanse");
-   private static final ResourceLocation BIOME_FORLORN_GROWTH = new ResourceLocation("thedulling", "forlorn_growth");
-   private static final ResourceLocation BIOME_SHATTERED_CRAGS = new ResourceLocation("thedulling", "shattered_crags");
-   private static final ResourceLocation BIOME_ARCANE_ABYSS = new ResourceLocation("thedulling", "arcane_abyss");
-   private static final ResourceLocation BIOME_SANDS_OF_DESOLATION = new ResourceLocation("thedulling", "sands_of_desolation");
+   private static final ResourceLocation BIOME_BLOOMING_DULLING = ResourceLocation.fromNamespaceAndPath("thedulling", "blooming_dulling");
+   private static final ResourceLocation BIOME_GORESCAPE = ResourceLocation.fromNamespaceAndPath("thedulling", "gorescape");
+   private static final ResourceLocation BIOME_LOST_EXPANSE = ResourceLocation.fromNamespaceAndPath("thedulling", "lost_expanse");
+   private static final ResourceLocation BIOME_FORLORN_GROWTH = ResourceLocation.fromNamespaceAndPath("thedulling", "forlorn_growth");
+   private static final ResourceLocation BIOME_SHATTERED_CRAGS = ResourceLocation.fromNamespaceAndPath("thedulling", "shattered_crags");
+   private static final ResourceLocation BIOME_ARCANE_ABYSS = ResourceLocation.fromNamespaceAndPath("thedulling", "arcane_abyss");
+   private static final ResourceLocation BIOME_SANDS_OF_DESOLATION = ResourceLocation.fromNamespaceAndPath("thedulling", "sands_of_desolation");
 
    public static boolean shouldPlayChunkAmbience() {
       Minecraft mc = Minecraft.getInstance();

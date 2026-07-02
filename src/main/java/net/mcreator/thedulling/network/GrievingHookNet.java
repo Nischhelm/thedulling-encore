@@ -8,7 +8,7 @@ import net.minecraftforge.network.simple.SimpleChannel;
 public class GrievingHookNet {
    private static final String PROTOCOL = "1";
    private static int id = 0;
-   public static final SimpleChannel CHANNEL = ChannelBuilder.named(new ResourceLocation("thedulling", "grieving_hook_net"))
+   public static final SimpleChannel CHANNEL = ChannelBuilder.named(ResourceLocation.fromNamespaceAndPath("thedulling", "grieving_hook_net"))
       .networkProtocolVersion(() -> "1")
       .clientAcceptedVersions("1"::equals)
       .serverAcceptedVersions("1"::equals)

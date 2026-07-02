@@ -17,7 +17,7 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public class LegatusTetherRenderer extends EntityRenderer<LegatusTetherEntity> {
-   private static final ResourceLocation TEXTURE = new ResourceLocation("thedulling", "textures/entities/geltether.png");
+   private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/geltether.png");
    private static final float WIDTH = 0.1F;
    private static final double SEGMENT_LENGTH = 0.5;
 

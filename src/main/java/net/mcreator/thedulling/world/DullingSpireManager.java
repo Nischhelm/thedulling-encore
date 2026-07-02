@@ -780,7 +780,7 @@ public class DullingSpireManager {
    }
 
    private static Block blockByName(String path) {
-      Block block = (Block)ForgeRegistries.BLOCKS.getValue(new ResourceLocation("thedulling", path));
+      Block block = (Block)ForgeRegistries.BLOCKS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", path));
       return block != null && block != Blocks.AIR ? block : (Block)ThedullingModBlocks.SPIRESTONE.get();
    }
 

@@ -26,7 +26,7 @@ public class YVXZLIGHTDimension {
       double x = entity.getX();
       double y = entity.getY();
       double z = entity.getZ();
-      if (event.getTo() == ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling:yvxzlight"))) {
+      if (event.getTo() == ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "yvxzlight"))) {
          YVXZLIGHTPlayerEntersDimensionProcedure.execute(world, entity);
       }
    }
@@ -47,7 +47,7 @@ public class YVXZLIGHTDimension {
                return true;
             }
          };
-         event.register(new ResourceLocation("thedulling:yvxzlight"), customEffect);
+         event.register(ResourceLocation.fromNamespaceAndPath("thedulling", "yvxzlight"), customEffect);
       }
    }
 }

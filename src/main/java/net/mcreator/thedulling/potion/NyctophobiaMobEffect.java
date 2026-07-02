@@ -40,7 +40,7 @@ public class NyctophobiaMobEffect extends MobEffect {
       if (!entity.level().isClientSide) {
          long now = ((ServerLevel)entity.level()).getGameTime();
          if (now % 100L == 0L) {
-            SoundEvent snd = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "heartbeat"));
+            SoundEvent snd = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "heartbeat"));
             if (snd != null) {
                entity.level().playSound(null, entity.blockPosition(), snd, SoundSource.NEUTRAL, 0.4F, 1.0F);
             }
@@ -62,7 +62,7 @@ public class NyctophobiaMobEffect extends MobEffect {
                ScreenShakeManager.startShake(burstTicks, baseIntensity);
                long now = mc.level.getGameTime();
                if (now >= nextHeartbeatTick) {
-                  SoundEvent snd = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "heartbeat"));
+                  SoundEvent snd = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "heartbeat"));
                   if (snd != null) {
                      mc.level.playLocalSound(entity.getX(), entity.getY(), entity.getZ(), snd, SoundSource.NEUTRAL, 1.0F, 1.0F, false);
                   }

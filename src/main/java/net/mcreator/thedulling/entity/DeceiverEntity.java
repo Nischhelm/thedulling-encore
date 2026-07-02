@@ -229,7 +229,7 @@ public class DeceiverEntity extends Monster implements GeoEntity {
 
    private void playDisguiseSwitchEffects() {
       if (this.level() instanceof ServerLevel server) {
-         SoundEvent poof = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:poof"));
+         SoundEvent poof = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "poof"));
          if (poof != null) {
             server.playSound(null, this.blockPosition(), poof, SoundSource.HOSTILE, 1.0F, 0.9F + this.random.nextFloat() * 0.2F);
          }
@@ -426,14 +426,14 @@ public class DeceiverEntity extends Monster implements GeoEntity {
    public SoundEvent getAmbientSound() {
       return this.isDisguised()
          ? this.getDisguiseAmbientSound()
-         : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullgrowl"));
+         : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullgrowl"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
       if (this.isDisguised()) {
          super.playStepSound(pos, blockIn);
       } else {
-         SoundEvent stomp = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp"));
+         SoundEvent stomp = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp"));
          if (stomp != null) {
             this.playSound(stomp, 0.15F, 1.0F);
          }
@@ -441,13 +441,13 @@ public class DeceiverEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return this.isDisguised() ? this.getDisguiseHurtSound() : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return this.isDisguised() ? this.getDisguiseHurtSound() : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
       return this.isDisguised()
          ? this.getDisguiseDeathSound()
-         : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+         : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    private SoundEvent getDisguiseAmbientSound() {

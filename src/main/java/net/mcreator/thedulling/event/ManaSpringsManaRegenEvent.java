@@ -19,7 +19,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class ManaSpringsManaRegenEvent {
-   private static final ResourceKey<Biome> MANA_SPRINGS_BIOME = ResourceKey.create(Registries.BIOME, new ResourceLocation("thedulling", "mana_springs"));
+   private static final ResourceKey<Biome> MANA_SPRINGS_BIOME = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("thedulling", "mana_springs"));
 
    @SubscribeEvent
    public static void onPlayerTick(PlayerTickEvent event) {

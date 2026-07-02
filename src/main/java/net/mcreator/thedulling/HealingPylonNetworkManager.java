@@ -119,9 +119,9 @@ public final class HealingPylonNetworkManager {
       HealingPylonNetworkManager.PylonType.ARMOR,
       HealingPylonNetworkManager.PylonType.STRENGTH
    };
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
-   private static final TagKey<EntityType<?>> BOSS_ENTITY_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "boss"));
-   private static final TagKey<EntityType<?>> SPECIAL_ENTITY_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "special"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> BOSS_ENTITY_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "boss"));
+   private static final TagKey<EntityType<?>> SPECIAL_ENTITY_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "special"));
    private static final Map<ResourceKey<Level>, HealingPylonNetworkManager.LevelState> STATES = new HashMap<>();
 
    private HealingPylonNetworkManager() {
@@ -2712,7 +2712,7 @@ public final class HealingPylonNetworkManager {
    }
 
    private static void playStormTelegraph(ServerLevel level, HealingPylonEntity pylon, Vec3 pos) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "telegraph"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "telegraph"));
       if (sound != null) {
          level.playSound(null, pos.x, pos.y, pos.z, sound, SoundSource.HOSTILE, 1.5F, 0.9F + pylon.getRandom().nextFloat() * 0.2F);
       }

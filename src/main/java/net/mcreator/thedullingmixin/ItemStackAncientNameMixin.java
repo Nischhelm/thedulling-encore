@@ -23,7 +23,7 @@ import java.util.Map;
 
 @Mixin({ItemStack.class})
 public class ItemStackAncientNameMixin {
-   private static final TagKey<Enchantment> ANCIENTS = TagKey.create(Registries.ENCHANTMENT, new ResourceLocation("thedulling", "ancients"));
+   private static final TagKey<Enchantment> ANCIENTS = TagKey.create(Registries.ENCHANTMENT, ResourceLocation.fromNamespaceAndPath("thedulling", "ancients"));
 
    private static boolean isAncient(Enchantment e) {
       return e != null && ForgeRegistries.ENCHANTMENTS.getHolder(e).map(h -> h.is(ANCIENTS)).orElse(false);

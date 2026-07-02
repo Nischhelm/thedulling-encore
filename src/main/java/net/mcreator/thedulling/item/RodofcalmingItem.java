@@ -104,7 +104,7 @@ public class RodofcalmingItem extends Item {
    }
 
    private static void emitCalmingParticles(ServerLevel level, LivingEntity target) {
-      ParticleType<?> particle = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling:effect"));
+      ParticleType<?> particle = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "effect"));
       if (particle instanceof SimpleParticleType simple) {
          level.sendParticles(
             simple,

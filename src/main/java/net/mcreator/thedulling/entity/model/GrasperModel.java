@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class GrasperModel extends GeoModel<GrasperEntity> {
    public ResourceLocation getAnimationResource(GrasperEntity entity) {
-      return new ResourceLocation("thedulling", "animations/grasperfixed.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/grasperfixed.animation.json");
    }
 
    public ResourceLocation getModelResource(GrasperEntity entity) {
-      return new ResourceLocation("thedulling", "geo/grasper.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/grasper.geo.json");
    }
 
    public ResourceLocation getTextureResource(GrasperEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(GrasperEntity animatable, long instanceId, AnimationState animationState) {

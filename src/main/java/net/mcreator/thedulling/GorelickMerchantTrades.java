@@ -66,7 +66,7 @@ public final class GorelickMerchantTrades {
 
    private static ItemStack mod(String registryNameMaybeCaps, int count) {
       String path = registryNameMaybeCaps.toLowerCase(Locale.ROOT);
-      Item item = (Item)ForgeRegistries.ITEMS.getValue(new ResourceLocation("thedulling", path));
+      Item item = (Item)ForgeRegistries.ITEMS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", path));
       return item != null && item != Items.AIR ? new ItemStack(item, count) : ItemStack.EMPTY;
    }
 

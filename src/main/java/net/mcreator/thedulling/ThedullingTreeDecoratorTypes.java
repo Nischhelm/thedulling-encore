@@ -20,7 +20,7 @@ public class ThedullingTreeDecoratorTypes {
    public static void registerTreeDecoratorTypes(RegisterEvent event) {
       event.register(Keys.TREE_DECORATOR_TYPES, helper -> {
          BURGEONING_HEART = new TreeDecoratorType(BurgeoningHeartDecorator.CODEC);
-         helper.register(new ResourceLocation("thedulling", "burgeoning_heart"), BURGEONING_HEART);
+         helper.register(ResourceLocation.fromNamespaceAndPath("thedulling", "burgeoning_heart"), BURGEONING_HEART);
       });
    }
 }

@@ -71,8 +71,8 @@ public class MockeryEntity extends Monster implements GeoEntity, DelayedMeleeSta
    private static final String TEXTURE_FRENZIED = "mockery_bloodstained";
    private static final int FRENZY_TICKS = 300;
    private static final int FRENZY_ALLY_ENRAGE_MIN_TICKS = 100;
-   private static final ResourceLocation BLOOD_PARTICLE_ID = new ResourceLocation("thedulling", "blood");
-   private static final ResourceLocation SPLAT_SOUND_ID = new ResourceLocation("thedulling", "splat");
+   private static final ResourceLocation BLOOD_PARTICLE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "blood");
+   private static final ResourceLocation SPLAT_SOUND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "splat");
    private int frenzyTicks = 0;
    private int frenzyLeapCooldown = 0;
    private boolean delayedMeleeActive = false;
@@ -157,19 +157,19 @@ public class MockeryEntity extends Monster implements GeoEntity, DelayedMeleeSta
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:mockery"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "mockery"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {

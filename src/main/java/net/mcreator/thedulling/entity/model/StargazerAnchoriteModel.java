@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class StargazerAnchoriteModel extends GeoModel<StargazerAnchoriteEntity> {
    public ResourceLocation getAnimationResource(StargazerAnchoriteEntity entity) {
-      return new ResourceLocation("thedulling", "animations/stargazer_anchorite.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/stargazer_anchorite.animation.json");
    }
 
    public ResourceLocation getModelResource(StargazerAnchoriteEntity entity) {
-      return new ResourceLocation("thedulling", "geo/stargazer_anchorite.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/stargazer_anchorite.geo.json");
    }
 
    public ResourceLocation getTextureResource(StargazerAnchoriteEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(StargazerAnchoriteEntity animatable, long instanceId, AnimationState animationState) {

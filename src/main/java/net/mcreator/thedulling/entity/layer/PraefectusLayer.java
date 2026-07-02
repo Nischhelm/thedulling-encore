@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class PraefectusLayer extends GeoRenderLayer<PraefectusEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/praefectusglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/praefectusglow.png");
 
    public PraefectusLayer(GeoRenderer<PraefectusEntity> entityRenderer) {
       super(entityRenderer);

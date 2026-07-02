@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class CursebringerModel extends GeoModel<CursebringerEntity> {
    public ResourceLocation getAnimationResource(CursebringerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/cursebringer.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/cursebringer.animation.json");
    }
 
    public ResourceLocation getModelResource(CursebringerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/cursebringer.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/cursebringer.geo.json");
    }
 
    public ResourceLocation getTextureResource(CursebringerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(CursebringerEntity animatable, long instanceId, AnimationState animationState) {

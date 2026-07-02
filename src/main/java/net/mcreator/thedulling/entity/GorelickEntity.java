@@ -110,7 +110,7 @@ public class GorelickEntity extends Monster implements GeoEntity {
    private long lastSwing;
    public String animationprocedure = "empty";
    private static final ResourceKey<Structure> GORELICK_SETTLEMENT = ResourceKey.create(
-      Registries.STRUCTURE, new ResourceLocation("thedulling", "gorelick_settlement")
+      Registries.STRUCTURE, ResourceLocation.fromNamespaceAndPath("thedulling", "gorelick_settlement")
    );
    private static final String NBT_SETTLEMENT_HOME = "GorelickSettlementHome";
    private static final String NBT_HOME_SET = "Set";
@@ -131,11 +131,11 @@ public class GorelickEntity extends Monster implements GeoEntity {
    private static final int FIRST_BACKPACK_SLOT = 6;
    private static final int LAST_BACKPACK_SLOT = 26;
    private static final String NBT_GIFT_DAY = "GorelickGiftDay";
-   private static final ResourceLocation GIFT_ITEM_ID = new ResourceLocation("thedulling", "gorelick_gift");
+   private static final ResourceLocation GIFT_ITEM_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "gorelick_gift");
    private long lastGiftDay = -1L;
    private static final int TRUST_FLESH_APPLE = 650;
    private static final String NBT_FLESHAPPLE_DAY = "GorelickFleshAppleDay";
-   private static final ResourceLocation FLESH_APPLE_ITEM_ID = new ResourceLocation("thedulling", "flesh_apple");
+   private static final ResourceLocation FLESH_APPLE_ITEM_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "flesh_apple");
    private long lastFleshAppleDay = -1L;
    private int pendingTumorTicks = 0;
    private static final UUID OFFHAND_DAMAGE_UUID = UUID.fromString("3e4d0b8e-2c8f-4d47-9a1a-0a6a74af0e31");
@@ -306,7 +306,7 @@ public class GorelickEntity extends Monster implements GeoEntity {
 
          GorelickTrust.addTrust(player, 50);
          if (player instanceof ServerPlayer sp) {
-            DullingAdvancementEvents.award(sp, new ResourceLocation("thedulling", "fleshkin"), "unlocked");
+            DullingAdvancementEvents.award(sp, ResourceLocation.fromNamespaceAndPath("thedulling", "fleshkin"), "unlocked");
          }
       }
    }
@@ -1011,19 +1011,19 @@ public class GorelickEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:gorelickgrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "gorelickgrumble"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.ravager.step")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.ravager.step")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:gorelickhurt"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "gorelickhurt"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:gorelickdeath"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "gorelickdeath"));
    }
 
    public void addAdditionalSaveData(CompoundTag compound) {
@@ -1321,8 +1321,8 @@ public class GorelickEntity extends Monster implements GeoEntity {
 
       RIDER_IS_JUMPING_METHOD = m;
       RIDER_JUMPING_FIELD = f;
-      GORELICK_KIND_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "gorelick"));
-      DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+      GORELICK_KIND_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "gorelick"));
+      DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    }
 
    @EventBusSubscriber(

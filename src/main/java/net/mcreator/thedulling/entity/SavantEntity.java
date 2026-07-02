@@ -97,7 +97,7 @@ public class SavantEntity extends Monster implements GeoEntity {
    private int mcCooldown = 0;
    private static final String MC_UNTIL_TAG = "dulling_mc_until";
    private static final String MC_MARKER_TAG = "dulling_mc_goal";
-   private static final TagKey<EntityType<?>> VEILED_IMMUNE_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "veiledimmune"));
+   private static final TagKey<EntityType<?>> VEILED_IMMUNE_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "veiledimmune"));
 
    public SavantEntity(SpawnEntity packet, Level world) {
       this((EntityType<SavantEntity>)ThedullingModEntities.SAVANT.get(), world);
@@ -198,19 +198,19 @@ public class SavantEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:savant"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "savant"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -282,7 +282,7 @@ public class SavantEntity extends Monster implements GeoEntity {
                   .playSound(
                      null,
                      this.blockPosition(),
-                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:mindcontrol")),
+                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "mindcontrol")),
                      SoundSource.HOSTILE,
                      2.0F,
                      1.0F

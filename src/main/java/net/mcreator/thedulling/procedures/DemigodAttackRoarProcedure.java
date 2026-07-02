@@ -22,7 +22,7 @@ import net.minecraftforge.network.PacketDistributor;
 import net.minecraftforge.registries.ForgeRegistries;
 
 public class DemigodAttackRoarProcedure {
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft:dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final int ROAR_TOTAL_TICKS = 75;
    private static final int SOUND_DELAY_TICKS = 20;
    private static final int EFFECT_TICK = 40;
@@ -47,7 +47,7 @@ public class DemigodAttackRoarProcedure {
                sLevel.playSound(
                   null,
                   entity.blockPosition(),
-                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:demigodroar")),
+                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "demigodroar")),
                   SoundSource.HOSTILE,
                   10.0F,
                   1.0F

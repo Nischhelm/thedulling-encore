@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class MycofexModel extends GeoModel<MycofexEntity> {
    public ResourceLocation getAnimationResource(MycofexEntity entity) {
-      return new ResourceLocation("thedulling", "animations/mycofex.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/mycofex.animation.json");
    }
 
    public ResourceLocation getModelResource(MycofexEntity entity) {
-      return new ResourceLocation("thedulling", "geo/mycofex1.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/mycofex1.geo.json");
    }
 
    public ResourceLocation getTextureResource(MycofexEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(MycofexEntity animatable, long instanceId, AnimationState animationState) {

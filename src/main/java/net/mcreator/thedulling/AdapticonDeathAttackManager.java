@@ -61,8 +61,8 @@ public final class AdapticonDeathAttackManager {
    private static final int MAX_BLOCK_BREAKS_PER_TICK = 3072;
    private static final float BUILDUP_SHAKE_INTENSITY = 1.35F;
    private static final float IMPLODE_SHAKE_INTENSITY = 2.8F;
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
-   private static final ResourceKey<DamageType> FUSION_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "fusion_damage"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
+   private static final ResourceKey<DamageType> FUSION_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "fusion_damage"));
    private static final Map<ResourceKey<Level>, List<AdapticonDeathAttackManager.ActiveAttack>> ACTIVE_BY_DIMENSION = new HashMap<>();
 
    private AdapticonDeathAttackManager() {
@@ -92,7 +92,7 @@ public final class AdapticonDeathAttackManager {
    }
 
    private static void playGlobalFusionSound(ServerLevel level, Vec3 origin) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:fusionreaction"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "fusionreaction"));
       if (sound != null) {
          for (ServerPlayer player : level.players()) {
             player.playNotifySound(sound, SoundSource.MASTER, 1.35F, 1.0F);

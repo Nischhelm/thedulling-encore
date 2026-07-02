@@ -16,7 +16,7 @@ public final class OmegaAltarRitualHooks {
    }
 
    public static void beforeDispense(ServerLevel level, BlockPos pos, Enchantment input, Enchantment output) {
-      SoundEvent omega = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "omegaaltar"));
+      SoundEvent omega = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "omegaaltar"));
       if (omega != null) {
          level.playSound(null, pos, omega, SoundSource.BLOCKS, 10.0F, 1.0F);
       }

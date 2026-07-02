@@ -31,8 +31,8 @@ public class DullingSubmergedReplacementHandler {
    private static final int DESPAWN_DELAY_TICKS = 600;
    private static final int CHECK_INTERVAL_TICKS = 20;
    private static final Map<UUID, Integer> submergedTicks = new HashMap<>();
-   private static final TagKey<EntityType<?>> DULL_TAG_MINECRAFT = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "submerge"));
-   private static final TagKey<EntityType<?>> DULL_TAG_MOD = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG_MINECRAFT = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "submerge"));
+   private static final TagKey<EntityType<?>> DULL_TAG_MOD = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "dull"));
    private static final Set<String> SPECIAL_EXCEPTION_DULL_TYPES = Set.of(
       "stain",
       "warpmind",

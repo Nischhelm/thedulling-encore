@@ -35,8 +35,8 @@ import net.minecraftforge.network.PacketDistributor;
 import net.minecraftforge.registries.ForgeRegistries;
 
 public final class KerAttackUtil {
-   private static final ResourceKey<DamageType> PLASMA_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "plasma_damage"));
-   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "angelimmune"));
+   private static final ResourceKey<DamageType> PLASMA_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "plasma_damage"));
+   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "angelimmune"));
 
    private KerAttackUtil() {
    }
@@ -72,7 +72,7 @@ public final class KerAttackUtil {
 
    public static void lanceImpact(ServerLevel level, Entity owner, Vec3 pos, float explosionPower, boolean lightning) {
       level.explode(owner, pos.x, pos.y, pos.z, explosionPower, ExplosionInteraction.MOB);
-      SoundEvent impact = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:impact"));
+      SoundEvent impact = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "impact"));
       if (impact != null) {
          level.playSound(null, pos.x, pos.y, pos.z, impact, owner.getSoundSource(), 1.35F, 0.9F + level.random.nextFloat() * 0.2F);
       }

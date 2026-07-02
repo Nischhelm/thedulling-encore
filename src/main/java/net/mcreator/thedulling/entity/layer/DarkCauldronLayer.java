@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class DarkCauldronLayer extends GeoRenderLayer<DarkCauldronEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/cauldrontext11.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/cauldrontext11.png");
 
    public DarkCauldronLayer(GeoRenderer<DarkCauldronEntity> entityRenderer) {
       super(entityRenderer);

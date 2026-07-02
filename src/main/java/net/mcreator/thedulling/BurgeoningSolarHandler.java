@@ -54,11 +54,11 @@ public final class BurgeoningSolarHandler {
    private static final int WEAKENED_ATTACK_SOUND_INTERVAL = 16;
    private static final int NORMAL_HEAL_SOUND_INTERVAL = 10;
    private static final int WEAKENED_HEAL_SOUND_INTERVAL = 16;
-   private static final ResourceLocation SOLARBEAM_SOUND_ID = new ResourceLocation("thedulling", "solarbeam");
+   private static final ResourceLocation SOLARBEAM_SOUND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "solarbeam");
    private static final ResourceKey<DamageType> SOLAR_DAMAGE_KEY = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "solar_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "solar_damage")
    );
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final Map<BurgeoningEntity, BurgeoningSolarHandler.ServerState> SERVER_STATE = new WeakHashMap<>();
 
    private BurgeoningSolarHandler() {

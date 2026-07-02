@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class DrillerLayer extends GeoRenderLayer<DrillerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/drillerglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/drillerglow.png");
 
    public DrillerLayer(GeoRenderer<DrillerEntity> entityRenderer) {
       super(entityRenderer);

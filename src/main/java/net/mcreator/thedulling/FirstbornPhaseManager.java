@@ -48,7 +48,7 @@ import net.minecraftforge.registries.ForgeRegistries;
    bus = Bus.FORGE
 )
 public final class FirstbornPhaseManager {
-   private static final ResourceKey<Level> EMPTINESS_DIM = ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling", "emptiness"));
+   private static final ResourceKey<Level> EMPTINESS_DIM = ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "emptiness"));
    private static final float NON_PLAYER_CONSUME_THRESHOLD = 0.8F;
    private static final float PHASE_2_HEALTH_THRESHOLD = 0.65F;
    private static final float PHASE_3_HEALTH_THRESHOLD = 0.35F;
@@ -657,7 +657,7 @@ public final class FirstbornPhaseManager {
 
    private static void playFirstbornSound(FirstbornAvatarEntity firstborn, String soundName, float volume, float pitch) {
       if (firstborn != null && !firstborn.level().isClientSide) {
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", soundName));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", soundName));
          if (sound != null) {
             firstborn.level()
                .playSound(

@@ -11,7 +11,7 @@ import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.entity.LivingEntity;
 
 public class LlwydCurseMobEffect extends MobEffect {
-   private static final ResourceKey<DamageType> LLWYD_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "llwyd_damage"));
+   private static final ResourceKey<DamageType> LLWYD_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "llwyd_damage"));
 
    public LlwydCurseMobEffect() {
       super(MobEffectCategory.NEUTRAL, -13851247);

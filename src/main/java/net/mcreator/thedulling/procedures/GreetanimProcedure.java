@@ -22,7 +22,7 @@ public class GreetanimProcedure {
                _level.playSound(
                   null,
                   BlockPos.containing(x, y, z),
-                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:gorelick")),
+                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "gorelick")),
                   SoundSource.HOSTILE,
                   1.0F,
                   1.5F
@@ -32,7 +32,7 @@ public class GreetanimProcedure {
                   x,
                   y,
                   z,
-                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:gorelick")),
+                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "gorelick")),
                   SoundSource.HOSTILE,
                   1.0F,
                   1.5F,

@@ -12,15 +12,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class ThraggagerModel extends GeoModel<ThraggagerEntity> {
    public ResourceLocation getAnimationResource(ThraggagerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/thragg.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/thragg.animation.json");
    }
 
    public ResourceLocation getModelResource(ThraggagerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/thragg.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/thragg.geo.json");
    }
 
    public ResourceLocation getTextureResource(ThraggagerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(ThraggagerEntity animatable, long instanceId, AnimationState animationState) {

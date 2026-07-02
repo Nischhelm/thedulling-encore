@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class ExplodingPillarLayer extends GeoRenderLayer<ExplodingPillarEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/pillartextglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/pillartextglow.png");
 
    public ExplodingPillarLayer(GeoRenderer<ExplodingPillarEntity> entityRenderer) {
       super(entityRenderer);

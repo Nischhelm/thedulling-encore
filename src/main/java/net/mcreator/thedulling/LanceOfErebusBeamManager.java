@@ -75,7 +75,7 @@ public final class LanceOfErebusBeamManager {
 
    private static void playBeamStartEffects(ServerLevel level, ServerPlayer player, Vec3 start, Vec3 end, Vec3 dir) {
       sendShakeNearby(level, start, 30, 1.15F);
-      SoundEvent beamSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:absorbingbeam"));
+      SoundEvent beamSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "absorbingbeam"));
       if (beamSound != null) {
          level.playSound(null, start.x, start.y, start.z, beamSound, player.getSoundSource(), 2.0F, 0.9F + level.random.nextFloat() * 0.2F);
       }

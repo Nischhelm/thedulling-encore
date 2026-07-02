@@ -32,7 +32,7 @@ import net.minecraft.world.level.levelgen.structure.Structure;
 
 public class EyeOfTheMatriarchItem extends Item {
    private static final ResourceKey<Structure> BURGEONING_FORTRESS = ResourceKey.create(
-      Registries.STRUCTURE, new ResourceLocation("thedulling", "burgeoning_fortress")
+      Registries.STRUCTURE, ResourceLocation.fromNamespaceAndPath("thedulling", "burgeoning_fortress")
    );
    private static final int SEARCH_RADIUS_CHUNKS = 100;
 

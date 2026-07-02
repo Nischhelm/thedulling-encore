@@ -62,7 +62,7 @@ public final class WindRibbonRenderer {
    private static final int RED = 190;
    private static final int GREEN = 195;
    private static final int BLUE = 198;
-   private static final TagKey<Biome> WINDY_BIOMES = TagKey.create(Registries.BIOME, new ResourceLocation("thedulling", "windy_biome"));
+   private static final TagKey<Biome> WINDY_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("thedulling", "windy_biome"));
    private static final RandomSource RANDOM = RandomSource.create();
    private static final List<WindRibbonRenderer.WindRibbon> RIBBONS = new ArrayList<>();
    private static Vec3 windDirection = new Vec3(1.0, 0.0, 0.0);

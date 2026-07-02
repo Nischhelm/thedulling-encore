@@ -23,7 +23,7 @@ import net.minecraftforge.server.ServerLifecycleHooks;
    modid = "thedulling"
 )
 public final class SeamlessPortalManager {
-   private static final ResourceLocation PORTAL_ID = new ResourceLocation("thedulling", "seamless_portal");
+   private static final ResourceLocation PORTAL_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "seamless_portal");
 
    private SeamlessPortalManager() {
    }

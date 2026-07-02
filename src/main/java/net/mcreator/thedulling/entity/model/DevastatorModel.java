@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class DevastatorModel extends GeoModel<DevastatorEntity> {
    public ResourceLocation getAnimationResource(DevastatorEntity entity) {
-      return new ResourceLocation("thedulling", "animations/devastator.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/devastator.animation.json");
    }
 
    public ResourceLocation getModelResource(DevastatorEntity entity) {
-      return new ResourceLocation("thedulling", "geo/devastator.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/devastator.geo.json");
    }
 
    public ResourceLocation getTextureResource(DevastatorEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(DevastatorEntity animatable, long instanceId, AnimationState animationState) {

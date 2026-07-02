@@ -34,7 +34,7 @@ public class MissionaryRangedAttackGoal extends Goal {
    private static final int MIN_RANGED_COOLDOWN = 30;
    private static final int MAX_RANGED_COOLDOWN = 70;
    private static final double PROJECTILE_SPEED = 0.4;
-   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private final MissionaryEntity missionary;
    private final double moveSpeed;
    private int rangedCooldown = 0;
@@ -120,7 +120,7 @@ public class MissionaryRangedAttackGoal extends Goal {
       this.firedProjectile = false;
       this.missionary.getNavigation().stop();
       this.missionary.swing(InteractionHand.MAIN_HAND, true);
-      SoundEvent spellcast = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "spellcast"));
+      SoundEvent spellcast = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "spellcast"));
       if (spellcast != null) {
          this.missionary.playSound(spellcast, 1.0F, 0.85F + this.missionary.getRandom().nextFloat() * 0.25F);
       }
@@ -147,7 +147,7 @@ public class MissionaryRangedAttackGoal extends Goal {
 
    private void emitCastingParticles() {
       if (this.missionary.level() instanceof ServerLevel sl) {
-         ParticleType<?> eyeParticle = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling", "effect"));
+         ParticleType<?> eyeParticle = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "effect"));
          if (eyeParticle instanceof SimpleParticleType simple) {
             for (int i = 0; i < 2; i++) {
                double px = this.missionary.getX() + (this.missionary.getRandom().nextDouble() - 0.5) * 3.0;
@@ -207,7 +207,7 @@ public class MissionaryRangedAttackGoal extends Goal {
             null, this.missionary.getX(), this.missionary.getY(), this.missionary.getZ(), SoundEvents.GENERIC_EXPLODE, SoundSource.HOSTILE, 1.0F, 1.5F
          );
          sl.sendParticles(ParticleTypes.EXPLOSION_EMITTER, this.missionary.getX(), this.missionary.getY() + 0.2, this.missionary.getZ(), 1, 0.0, 0.0, 0.0, 0.0);
-         ParticleType<?> eyeParticle = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling", "ripple"));
+         ParticleType<?> eyeParticle = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "ripple"));
          if (eyeParticle instanceof SimpleParticleType simple) {
             sl.sendParticles(simple, this.missionary.getX(), this.missionary.getY() + 0.7, this.missionary.getZ(), 32, 3.0, 1.0, 3.0, 0.02);
          }

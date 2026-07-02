@@ -24,7 +24,7 @@ import net.minecraftforge.registries.ForgeRegistries;
    bus = Bus.FORGE
 )
 public class HeartMobProfiler {
-   private static final ResourceKey<Level> HEART_DIM = ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling", "heart_of_the_dulling"));
+   private static final ResourceKey<Level> HEART_DIM = ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "heart_of_the_dulling"));
    private static final Map<ResourceLocation, Integer> LIVE = new HashMap<>();
    private static final Map<ResourceLocation, Integer> SPAWNS_THIS_WINDOW = new HashMap<>();
    private static long tickStartNanos = 0L;

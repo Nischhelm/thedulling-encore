@@ -37,7 +37,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class BossLootBlockEvents {
-   private static final TagKey<EntityType<?>> BOSS_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "boss"));
+   private static final TagKey<EntityType<?>> BOSS_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "boss"));
    private static final Map<UUID, BossLootBlockEvents.PendingBossLoot> PENDING = new HashMap<>();
    private static final HashSet<UUID> HANDLED_BOSSES = new HashSet<>();
    private static final long PENDING_DELAY_TICKS = 4L;

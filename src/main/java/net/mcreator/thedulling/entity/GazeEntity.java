@@ -219,7 +219,7 @@ public class GazeEntity extends Monster implements GeoEntity {
       AABB box = this.getBoundingBox().inflate(9.0);
       List<Player> players = this.level().getEntitiesOfClass(Player.class, box);
       Set<UUID> seenThisTick = new HashSet<>();
-      MobEffect nyctophobia = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("thedulling", "nyctophobia"));
+      MobEffect nyctophobia = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "nyctophobia"));
 
       for (Player player : players) {
          UUID playerId = player.getUUID();
@@ -312,7 +312,7 @@ public class GazeEntity extends Monster implements GeoEntity {
 
    private void spawnEyeContactSuccessParticles(Vec3 gazeHeadPoint) {
       if (this.level() instanceof ServerLevel serverLevel) {
-         ParticleType<?> particleType = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling", "eye"));
+         ParticleType<?> particleType = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "eye"));
          if (particleType instanceof SimpleParticleType eyeParticle) {
             serverLevel.sendParticles(eyeParticle, gazeHeadPoint.x, gazeHeadPoint.y, gazeHeadPoint.z, 10, 0.22, 0.16, 0.22, 0.025);
          }
@@ -321,7 +321,7 @@ public class GazeEntity extends Monster implements GeoEntity {
 
    private void shootDullshot(LivingEntity target) {
       if (!this.level().isClientSide) {
-         EntityType<?> projectileType = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(new ResourceLocation("thedulling", "dullshot"));
+         EntityType<?> projectileType = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullshot"));
          if (projectileType != null) {
             if (projectileType.create(this.level()) instanceof Projectile projectile) {
                if (projectile instanceof DullshotEntity dullshot) {
@@ -376,15 +376,15 @@ public class GazeEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullgrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullgrumble"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {

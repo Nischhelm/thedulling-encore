@@ -31,7 +31,7 @@ public final class AdapticonCombatController {
    }
 
    private static void playPhaseShiftShriekAndShake(TheAdapticonEntity self, ServerLevel level) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "adapticonshriek"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "adapticonshriek"));
       if (sound != null) {
          level.playSound(null, self.getX(), self.getY(), self.getZ(), sound, SoundSource.HOSTILE, 5.0F, 0.8F);
       }

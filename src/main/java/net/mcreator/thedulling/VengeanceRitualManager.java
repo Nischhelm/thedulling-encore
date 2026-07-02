@@ -34,7 +34,7 @@ public class VengeanceRitualManager {
    private static final int RADIUS = 64;
    private static final int CELL_SIZE = 16;
    private static final int CELLS_PER_TICK = 8;
-   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "stony"));
+   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "stony"));
    private static final Map<ResourceKey<Level>, List<VengeanceRitualManager.Job>> ACTIVE = new HashMap<>();
    private static final List<VengeanceRitualManager.CellOffset> ORDERED_CELLS = buildCells();
 

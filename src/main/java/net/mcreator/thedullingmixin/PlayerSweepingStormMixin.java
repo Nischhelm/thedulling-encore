@@ -35,7 +35,7 @@ public abstract class PlayerSweepingStormMixin {
       require = 0
    )
    private float thedulling$sweepingStorm_fullSweepDamage(float originalSweepDamage) {
-      Player self = (Player)this;
+      Player self = (Player)(Object)this;
       ItemStack weapon = self.getMainHandItem();
       return EnchantmentHelper.getItemEnchantmentLevel((Enchantment)ThedullingModEnchantments.SWEEPING_STORM.get(), weapon) <= 0
          ? originalSweepDamage
@@ -51,7 +51,7 @@ public abstract class PlayerSweepingStormMixin {
       )}
    )
    private void thedulling$sweepingStorm_radialSweep(Entity attackedEntity, CallbackInfo ci) {
-      Player self = (Player)this;
+      Player self = (Player)(Object)this;
       if (!self.level().isClientSide()) {
          ItemStack weapon = self.getMainHandItem();
          if (EnchantmentHelper.getItemEnchantmentLevel((Enchantment)ThedullingModEnchantments.SWEEPING_STORM.get(), weapon) > 0) {

@@ -85,7 +85,7 @@ public class FrostshotEntity extends ThrowableItemProjectile {
                   this.getX(),
                   this.getY(),
                   this.getZ(),
-                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.amethyst_cluster.break")),
+                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.amethyst_cluster.break")),
                   SoundSource.HOSTILE,
                   1.0F,
                   0.5F
@@ -190,7 +190,7 @@ public class FrostshotEntity extends ThrowableItemProjectile {
          shooter.getX(),
          shooter.getY(),
          shooter.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.snowball.throw")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.snowball.throw")),
          SoundSource.PLAYERS,
          1.0F,
          1.0F / (random.nextFloat() * 0.4F + 0.8F)
@@ -214,7 +214,7 @@ public class FrostshotEntity extends ThrowableItemProjectile {
          shooter.getX(),
          shooter.getY(),
          shooter.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.snowball.throw")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.snowball.throw")),
          SoundSource.PLAYERS,
          1.0F,
          1.0F / (RandomSource.create().nextFloat() * 0.4F + 0.8F)

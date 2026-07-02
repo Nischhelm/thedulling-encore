@@ -86,7 +86,7 @@ public class RodOfHoardingItem extends Item {
                         }
 
                         if (dist < 0.75 && level.getGameTime() % 10L == 0L) {
-                           SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft:entity.item.pickup"));
+                           SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.item.pickup"));
                            if (s != null) {
                               level.playSound(null, it.blockPosition(), s, SoundSource.PLAYERS, 0.2F, 1.1F);
                            }

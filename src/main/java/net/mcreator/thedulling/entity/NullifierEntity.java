@@ -81,7 +81,7 @@ public class NullifierEntity extends Monster implements GeoEntity {
    public String animationprocedure = "empty";
    private boolean shadowForcedDeath = false;
    private boolean castingCollapseAttack = false;
-   private static final ResourceKey<DamageType> NULL_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "null_damage"));
+   private static final ResourceKey<DamageType> NULL_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "null_damage"));
    String prevAnim = "empty";
 
    public NullifierEntity(SpawnEntity packet, Level world) {
@@ -205,19 +205,19 @@ public class NullifierEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullgrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullgrumble"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -325,7 +325,7 @@ public class NullifierEntity extends Monster implements GeoEntity {
             this.setInvulnerable(true);
             this.setHealth(Math.max(10.0F, this.getHealth()));
             this.getNavigation().stop();
-            SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:shadowform"));
+            SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "shadowform"));
             if (sound != null) {
                serverLevel.playSound(null, this.blockPosition(), sound, SoundSource.HOSTILE, 1.5F, 0.9F + this.getRandom().nextFloat() * 0.2F);
             }
@@ -637,7 +637,7 @@ public class NullifierEntity extends Monster implements GeoEntity {
          this.mob.setDeltaMovement(this.mob.getDeltaMovement().multiply(0.0, 1.0, 0.0));
          this.mob.swing(InteractionHand.MAIN_HAND, true);
          if (!this.mob.level().isClientSide) {
-            SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:shadowcharge"));
+            SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "shadowcharge"));
             if (charge != null) {
                this.mob.level().playSound(null, this.mob.blockPosition(), charge, SoundSource.HOSTILE, 1.5F, 0.92F + this.mob.getRandom().nextFloat() * 0.16F);
             }
@@ -681,7 +681,7 @@ public class NullifierEntity extends Monster implements GeoEntity {
 
       private void doExplosionEffect() {
          if (this.mob.level() instanceof ServerLevel serverLevel) {
-            SoundEvent explosion = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:shadowexplosion"));
+            SoundEvent explosion = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "shadowexplosion"));
             if (explosion != null) {
                serverLevel.playSound(null, this.mob.blockPosition(), explosion, SoundSource.HOSTILE, 1.5F, 0.9F + this.mob.getRandom().nextFloat() * 0.2F);
             }
@@ -708,7 +708,7 @@ public class NullifierEntity extends Monster implements GeoEntity {
                      victim.discard();
                   } else {
                      victim.hurt(this.makeNullDamage(serverLevel), 20.0F);
-                     MobEffect curse = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("thedulling:tenebrous_curse"));
+                     MobEffect curse = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "tenebrous_curse"));
                      if (curse != null) {
                         victim.addEffect(new MobEffectInstance(curse, 200, 0));
                      }

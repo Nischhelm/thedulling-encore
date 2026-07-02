@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class ArchonModel extends GeoModel<ArchonEntity> {
    public ResourceLocation getAnimationResource(ArchonEntity entity) {
-      return new ResourceLocation("thedulling", "animations/trespasser.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/trespasser.animation.json");
    }
 
    public ResourceLocation getModelResource(ArchonEntity entity) {
-      return new ResourceLocation("thedulling", "geo/trespasser.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/trespasser.geo.json");
    }
 
    public ResourceLocation getTextureResource(ArchonEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

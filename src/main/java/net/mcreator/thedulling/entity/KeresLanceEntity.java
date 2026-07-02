@@ -41,7 +41,7 @@ public class KeresLanceEntity extends Entity {
    public static final int MODE_VOLLEY = 1;
    public static final int MODE_OVERHEAD = 2;
    private static final double SCREEN_SHAKE_RANGE = 56.0;
-   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "stony"));
+   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "stony"));
    private UUID ownerId;
    private UUID targetId;
    private Vec3 startPos = Vec3.ZERO;

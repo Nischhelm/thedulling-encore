@@ -164,7 +164,7 @@ public final class ArmageddonManager {
    }
 
    private static void playGlobalNotifySound(MinecraftServer server, String soundId, float volume, float pitch) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", soundId));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", soundId));
       if (sound == null) {
          System.err.println("[TheDulling] Missing Armageddon sound event: thedulling:" + soundId);
       } else {

@@ -50,7 +50,7 @@ public class HearthwalkerEntity extends Monster implements GeoEntity {
    public static final EntityDataAccessor<Boolean> SHOOT = SynchedEntityData.defineId(HearthwalkerEntity.class, EntityDataSerializers.BOOLEAN);
    public static final EntityDataAccessor<String> ANIMATION = SynchedEntityData.defineId(HearthwalkerEntity.class, EntityDataSerializers.STRING);
    public static final EntityDataAccessor<String> TEXTURE = SynchedEntityData.defineId(HearthwalkerEntity.class, EntityDataSerializers.STRING);
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
    private final HearthwalkerDriver hearthwalkerDriver = new HearthwalkerDriver(this);
    private boolean swinging;
@@ -58,7 +58,7 @@ public class HearthwalkerEntity extends Monster implements GeoEntity {
    private long lastSwing;
    public String animationprocedure = "empty";
    String prevAnim = "empty";
-   private static final ResourceLocation HEARTHWALKER_STOMP_SOUND_ID = new ResourceLocation("thedulling:hearthwalkerstomp");
+   private static final ResourceLocation HEARTHWALKER_STOMP_SOUND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "hearthwalkerstomp");
    private static final int WALK_SOUND_LOOP_TICKS = 80;
    private static final int WALK_STOMP_TICK_1 = 22;
    private static final int WALK_STOMP_TICK_2 = 62;
@@ -77,7 +77,7 @@ public class HearthwalkerEntity extends Monster implements GeoEntity {
    private static final double NUISANCE_CLEAR_PAD_XZ = 0.75;
    private static final double NUISANCE_CLEAR_PAD_Y = 0.15;
    private static final int NUISANCE_MAX_BREAKS_PER_PULSE = 96;
-   private static final TagKey<Block> REPLACEABLE_BLOCKS = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "replaceable"));
+   private static final TagKey<Block> REPLACEABLE_BLOCKS = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("minecraft", "replaceable"));
 
    public HearthwalkerEntity(SpawnEntity packet, Level world) {
       this((EntityType<HearthwalkerEntity>)ThedullingModEntities.HEARTHWALKER.get(), world);
@@ -216,15 +216,15 @@ public class HearthwalkerEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hearthwalker"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hearthwalker"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hearthwalkerhurt"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hearthwalkerhurt"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hearthwalkerdeath"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hearthwalkerdeath"));
    }
 
    public boolean hurt(DamageSource source, float amount) {

@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class WarbleLayer extends GeoRenderLayer<WarbleEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/microchoirglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/microchoirglow.png");
 
    public WarbleLayer(GeoRenderer<WarbleEntity> entityRenderer) {
       super(entityRenderer);

@@ -64,9 +64,9 @@ public class DimensionalEnergyEntity extends Monster implements GeoEntity {
    private static final int MAX_LIFETIME_TICKS = 200;
    private static final float HIT_DAMAGE = 8.0F;
    private static final float ENRAGED_HIT_DAMAGE = 12.0F;
-   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final ResourceKey<DamageType> HERETIC_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "heretic_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "heretic_damage")
    );
    public static final EntityDataAccessor<Boolean> SHOOT = SynchedEntityData.defineId(DimensionalEnergyEntity.class, EntityDataSerializers.BOOLEAN);
    public static final EntityDataAccessor<String> ANIMATION = SynchedEntityData.defineId(DimensionalEnergyEntity.class, EntityDataSerializers.STRING);
@@ -300,7 +300,7 @@ public class DimensionalEnergyEntity extends Monster implements GeoEntity {
    private void impactFx() {
       if (this.level() instanceof ServerLevel sl) {
          sl.playSound(null, this.blockPosition(), SoundEvents.AMETHYST_BLOCK_BREAK, SoundSource.NEUTRAL, 1.0F, 0.9F);
-         ParticleType<?> eyeParticle = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling", "eye"));
+         ParticleType<?> eyeParticle = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "eye"));
          if (eyeParticle instanceof SimpleParticleType simple) {
             sl.sendParticles(simple, this.getX(), this.getY(), this.getZ(), 12, 0.35, 0.35, 0.35, 0.02);
          }

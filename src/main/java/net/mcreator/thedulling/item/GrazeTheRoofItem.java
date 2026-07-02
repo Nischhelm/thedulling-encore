@@ -20,7 +20,7 @@ public class GrazeTheRoofItem extends RecordItem {
    public GrazeTheRoofItem() {
       super(
          15,
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:grazetheroof")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "grazetheroof")),
          new Properties().stacksTo(1).rarity(Rarity.RARE),
          180
       );

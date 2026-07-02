@@ -19,11 +19,11 @@ public final class DullingSpawnClassTags {
    }
 
    public static TagKey<EntityType<?>> attackTag(String cls) {
-      return ATTACK_TAGS.computeIfAbsent(cls, c -> TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("dullingattack", c)));
+      return ATTACK_TAGS.computeIfAbsent(cls, c -> TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("dullingattack", c)));
    }
 
    public static TagKey<EntityType<?>> utilTag(String cls) {
-      return UTIL_TAGS.computeIfAbsent(cls, c -> TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("dullingutil", c)));
+      return UTIL_TAGS.computeIfAbsent(cls, c -> TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("dullingutil", c)));
    }
 
    public static String getAttackClass(EntityType<?> type) {

@@ -24,14 +24,14 @@ public class SpecialRoar implements IColossusSpecial {
    }
 
    private static MobEffect effectById(String id) {
-      return (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("thedulling:" + id));
+      return (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", id));
    }
 
    @Override
    public void start(ColossusEntity col, LivingEntity target) {
       col.disableIdleGoals();
       col.hardStop();
-      SoundEvent roar = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:colossusroar"));
+      SoundEvent roar = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "colossusroar"));
       if (roar != null) {
          col.playSound(roar, 100.0F, 1.0F);
       }

@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class SavantModel extends GeoModel<SavantEntity> {
    public ResourceLocation getAnimationResource(SavantEntity entity) {
-      return new ResourceLocation("thedulling", "animations/savant1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/savant1.animation.json");
    }
 
    public ResourceLocation getModelResource(SavantEntity entity) {
-      return new ResourceLocation("thedulling", "geo/savant1.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/savant1.geo.json");
    }
 
    public ResourceLocation getTextureResource(SavantEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(SavantEntity animatable, long instanceId, AnimationState animationState) {

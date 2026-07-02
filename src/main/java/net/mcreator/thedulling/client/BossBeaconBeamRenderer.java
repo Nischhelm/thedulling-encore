@@ -24,7 +24,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class BossBeaconBeamRenderer {
-   private static final ResourceLocation BEAM_TEX = new ResourceLocation("textures/entity/beacon_beam.png");
+   private static final ResourceLocation BEAM_TEX = ResourceLocation.fromNamespaceAndPath("minecraft", "textures/entity/beacon_beam.png");
    private static Level lastLevel = null;
    private static final int MAX_BEAMS_PER_FRAME = 64;
 

@@ -70,7 +70,7 @@ public class ConformingRitualItem extends Item {
                      sl.addFreshEntity(terracube);
                   }
 
-                  SoundEvent roar = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "colossusroar"));
+                  SoundEvent roar = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "colossusroar"));
                   if (roar != null) {
                      sl.playSound(null, sacrificePos, roar, SoundSource.BLOCKS, 10.0F, 0.7F);
                   }

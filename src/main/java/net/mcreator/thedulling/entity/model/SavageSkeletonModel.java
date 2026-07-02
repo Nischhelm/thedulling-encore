@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class SavageSkeletonModel extends GeoModel<SavageSkeletonEntity> {
    public ResourceLocation getAnimationResource(SavageSkeletonEntity entity) {
-      return new ResourceLocation("thedulling", "animations/skellington.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/skellington.animation.json");
    }
 
    public ResourceLocation getModelResource(SavageSkeletonEntity entity) {
-      return new ResourceLocation("thedulling", "geo/skellington.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/skellington.geo.json");
    }
 
    public ResourceLocation getTextureResource(SavageSkeletonEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(SavageSkeletonEntity animatable, long instanceId, AnimationState animationState) {

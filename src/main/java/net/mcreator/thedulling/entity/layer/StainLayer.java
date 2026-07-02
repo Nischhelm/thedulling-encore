@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class StainLayer extends GeoRenderLayer<StainEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/staineratorglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/staineratorglow.png");
 
    public StainLayer(GeoRenderer<StainEntity> entityRenderer) {
       super(entityRenderer);

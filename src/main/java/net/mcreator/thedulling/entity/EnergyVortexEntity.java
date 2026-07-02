@@ -46,7 +46,7 @@ public class EnergyVortexEntity extends Entity {
    private static final EntityDataAccessor<Float> MAX_RADIUS = SynchedEntityData.defineId(EnergyVortexEntity.class, EntityDataSerializers.FLOAT);
    public static final int TRANSITION_TICKS = 80;
    private int lightningCooldown;
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    @Nullable
    private UUID ownerUUID;
    private double driftAngle;
@@ -279,7 +279,7 @@ public class EnergyVortexEntity extends Entity {
             this.getX(),
             tipY,
             this.getZ(),
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft", "entity.generic.explode")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.generic.explode")),
             SoundSource.HOSTILE,
             0.8F,
             0.85F + this.random.nextFloat() * 0.2F
@@ -348,7 +348,7 @@ public class EnergyVortexEntity extends Entity {
       return new DamageSource(
          level.registryAccess()
             .registryOrThrow(Registries.DAMAGE_TYPE)
-            .getHolderOrThrow(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "vortex_damage")))
+            .getHolderOrThrow(ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "vortex_damage")))
       );
    }
 

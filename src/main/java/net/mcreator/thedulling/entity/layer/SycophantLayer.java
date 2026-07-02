@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class SycophantLayer extends GeoRenderLayer<SycophantEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/sycophantglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/sycophantglow.png");
 
    public SycophantLayer(GeoRenderer<SycophantEntity> entityRenderer) {
       super(entityRenderer);

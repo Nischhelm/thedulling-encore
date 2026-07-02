@@ -20,7 +20,7 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.UseAnim;
 
 public class ModelStratager<T extends LivingEntity> extends EntityModel<T> implements ArmedModel {
-   public static final ModelLayerLocation LAYER_LOCATION = new ModelLayerLocation(new ResourceLocation("thedulling", "model_stratager"), "main");
+   public static final ModelLayerLocation LAYER_LOCATION = new ModelLayerLocation(ResourceLocation.fromNamespaceAndPath("thedulling", "model_stratager"), "main");
    public final ModelPart head;
    public final ModelPart nose;
    public final ModelPart body;

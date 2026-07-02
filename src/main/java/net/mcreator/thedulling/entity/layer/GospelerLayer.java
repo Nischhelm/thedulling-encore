@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class GospelerLayer extends GeoRenderLayer<GospelerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/gospeltextglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/gospeltextglow.png");
 
    public GospelerLayer(GeoRenderer<GospelerEntity> entityRenderer) {
       super(entityRenderer);

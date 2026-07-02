@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class CollectorLayer extends GeoRenderLayer<CollectorEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/archiverglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/archiverglow.png");
 
    public CollectorLayer(GeoRenderer<CollectorEntity> entityRenderer) {
       super(entityRenderer);

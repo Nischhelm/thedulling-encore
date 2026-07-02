@@ -38,9 +38,9 @@ public final class LightningOrbLinkManager {
    private static final Map<ResourceKey<Level>, List<LightningOrbLinkManager.OrbLinkIds>> PERSISTENT_LINKS = new HashMap<>();
    private static final Map<ResourceKey<Level>, Set<Integer>> SCANNED_ORBS = new HashMap<>();
    private static final Object LINK_LOCK = new Object();
-   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "angelimmune"));
+   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "angelimmune"));
    private static final ResourceKey<DamageType> ELECTRON_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "electron_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "electron_damage")
    );
 
    private LightningOrbLinkManager() {

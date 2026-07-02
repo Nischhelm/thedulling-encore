@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class SculkDiscipleModel extends GeoModel<SculkDiscipleEntity> {
    public ResourceLocation getAnimationResource(SculkDiscipleEntity entity) {
-      return new ResourceLocation("thedulling", "animations/sculkdisciple.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/sculkdisciple.animation.json");
    }
 
    public ResourceLocation getModelResource(SculkDiscipleEntity entity) {
-      return new ResourceLocation("thedulling", "geo/sculkdisciple.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/sculkdisciple.geo.json");
    }
 
    public ResourceLocation getTextureResource(SculkDiscipleEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

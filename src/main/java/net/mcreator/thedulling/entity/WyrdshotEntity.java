@@ -176,7 +176,7 @@ public class WyrdshotEntity extends AbstractArrow implements ItemSupplier {
             shooter.getX(),
             shooter.getY(),
             shooter.getZ(),
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullshot")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullshot")),
             SoundSource.PLAYERS,
             0.9F,
             0.95F + RandomSource.create().nextFloat() * 0.1F
@@ -207,7 +207,7 @@ public class WyrdshotEntity extends AbstractArrow implements ItemSupplier {
          shooter.getX(),
          shooter.getY(),
          shooter.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullshot")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullshot")),
          SoundSource.PLAYERS,
          0.9F,
          0.95F + rng.nextFloat() * 0.1F

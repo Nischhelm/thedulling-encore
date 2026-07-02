@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class DullchestLayer extends GeoRenderLayer<DullchestEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/dullchestglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/dullchestglow.png");
 
    public DullchestLayer(GeoRenderer<DullchestEntity> entityRenderer) {
       super(entityRenderer);

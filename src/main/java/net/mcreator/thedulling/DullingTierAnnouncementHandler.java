@@ -167,7 +167,7 @@ public class DullingTierAnnouncementHandler {
    }
 
    private static void playGlobalNotifySound(MinecraftServer server, String soundId, float volume, float pitch) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", soundId));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", soundId));
       if (sound == null) {
          System.err.println("[TheDulling] Missing sound event for Eclipse announcement: thedulling:" + soundId);
       } else {
@@ -179,7 +179,7 @@ public class DullingTierAnnouncementHandler {
 
    private static void announceTier(ServerLevel level, int tier) {
       String soundId = tier == 6 ? "confess" : "church_bell";
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", soundId));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", soundId));
       float pitch = pitchForTier(tier);
       Component msg = messageForTier(tier);
       ClientboundSetTitlesAnimationPacket anim = new ClientboundSetTitlesAnimationPacket(20, 60, 20);

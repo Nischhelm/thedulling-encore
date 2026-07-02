@@ -111,7 +111,7 @@ public class SeamlessPortalBlock extends Block {
    public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
       if (random.nextInt(18) == 0) {
          if (!SeamlessPortalClientCache.isLinked(level.dimension().location(), pos)) {
-            ParticleType<?> type = (ParticleType<?>)BuiltInRegistries.PARTICLE_TYPE.get(new ResourceLocation("thedulling", "ripple"));
+            ParticleType<?> type = (ParticleType<?>)BuiltInRegistries.PARTICLE_TYPE.get(ResourceLocation.fromNamespaceAndPath("thedulling", "ripple"));
             if (type instanceof SimpleParticleType ripple) {
                SeamlessPortalMath.PortalPose pose = SeamlessPortalMath.poseFromBlock(level, pos);
                double localX = (random.nextDouble() * 2.0 - 1.0) * pose.width() * 0.5;

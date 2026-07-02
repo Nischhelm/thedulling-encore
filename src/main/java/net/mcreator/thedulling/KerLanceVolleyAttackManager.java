@@ -179,7 +179,7 @@ public final class KerLanceVolleyAttackManager {
       }
 
       private void playLanceCast(Vec3 pos) {
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:lancecast"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "lancecast"));
          if (sound != null) {
             this.level.playSound(null, pos.x, pos.y, pos.z, sound, this.ker.getSoundSource(), 2.0F, 0.92F + this.level.random.nextFloat() * 0.16F);
          }

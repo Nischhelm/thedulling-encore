@@ -84,9 +84,9 @@ public class StainEntity extends Monster implements GeoEntity {
    public String animationprocedure = "empty";
    private String prevAnim = "empty";
    private boolean curedDeathStarted = false;
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final String STAIN_BOLT_OWNER_NBT = "thedulling_stain_bolt_owner";
-   private static final TagKey<EntityType<?>> DULL_TAG_MC = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG_MC = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final int STRIKE_SCAN_RADIUS = 16;
    private static final int NORMAL_STRIKE_COOLDOWN_TICKS = 300;
    private static final int ENRAGED_STRIKE_COOLDOWN_TICKS = 100;
@@ -201,19 +201,19 @@ public class StainEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullmoan"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullmoan"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:church"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "church"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -571,7 +571,7 @@ public class StainEntity extends Monster implements GeoEntity {
       this.telegraphActive = true;
       this.telegraphEndTick = now + 30L;
       this.telegraphNextParticleTick = now;
-      SoundEvent snd = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "electricity"));
+      SoundEvent snd = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "electricity"));
       if (snd != null) {
          float pitch = 0.9F + this.getRandom().nextFloat() * 0.2F;
          s.playSound(null, x, y, z, snd, this.getSoundSource(), 1.0F, pitch);

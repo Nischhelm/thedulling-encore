@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class DullhoverLayer extends GeoRenderLayer<DullhoverEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/dullhover1.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/dullhover1.png");
 
    public DullhoverLayer(GeoRenderer<DullhoverEntity> entityRenderer) {
       super(entityRenderer);

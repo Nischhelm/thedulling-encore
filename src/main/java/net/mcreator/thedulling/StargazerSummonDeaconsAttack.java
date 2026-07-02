@@ -72,7 +72,7 @@ public class StargazerSummonDeaconsAttack implements StargazerAnchoriteAttack {
 
    private void playGrowl(StargazerAnchoriteEntity mob) {
       if (mob.level() instanceof ServerLevel level) {
-         SoundEvent growl = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hoardergrowl"));
+         SoundEvent growl = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hoardergrowl"));
          if (growl != null) {
             level.playSound(null, mob.getX(), mob.getY(), mob.getZ(), growl, SoundSource.HOSTILE, 1.6F, 0.92F + mob.getRandom().nextFloat() * 0.16F);
          }
@@ -146,7 +146,7 @@ public class StargazerSummonDeaconsAttack implements StargazerAnchoriteAttack {
 
    private static void playSpawnFx(ServerLevel level, StargazerAnchoriteEntity mob, double x, double y, double z) {
       SimpleParticleType particle = null;
-      if (ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling:effect")) instanceof SimpleParticleType simple) {
+      if (ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "effect")) instanceof SimpleParticleType simple) {
          particle = simple;
       }
 

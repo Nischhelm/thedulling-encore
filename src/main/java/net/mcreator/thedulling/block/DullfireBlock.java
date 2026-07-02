@@ -50,9 +50,9 @@ import net.minecraftforge.registries.ForgeRegistries;
 public class DullfireBlock extends Block implements LiquidBlockContainer {
    public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
    public static final BooleanProperty DULLGELLOGGED = BooleanProperty.create("dullgellogged");
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TYPES = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "dull"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TYPES = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "dull"));
    private static final VoxelShape SHAPE = Block.box(0.0, 0.0, 0.0, 16.0, 1.0, 16.0);
-   private static final ResourceLocation PREACHING_LEGS_ID = new ResourceLocation("thedulling", "preaching_leggings");
+   private static final ResourceLocation PREACHING_LEGS_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "preaching_leggings");
 
    public DullfireBlock() {
       super(Properties.of().sound(SoundType.EMPTY).instabreak().noCollission().lightLevel(s -> 10).noOcclusion());

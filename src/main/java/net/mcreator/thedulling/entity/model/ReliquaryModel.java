@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class ReliquaryModel extends GeoModel<ReliquaryEntity> {
    public ResourceLocation getAnimationResource(ReliquaryEntity entity) {
-      return new ResourceLocation("thedulling", "animations/reliquary.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/reliquary.animation.json");
    }
 
    public ResourceLocation getModelResource(ReliquaryEntity entity) {
-      return new ResourceLocation("thedulling", "geo/reliquary.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/reliquary.geo.json");
    }
 
    public ResourceLocation getTextureResource(ReliquaryEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

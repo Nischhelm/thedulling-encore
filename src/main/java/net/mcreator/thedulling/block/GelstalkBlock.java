@@ -29,7 +29,7 @@ import net.minecraft.world.level.material.PushReaction;
 public class GelstalkBlock extends FlowerBlock {
    private static final String TAG_LAST_GELSTALK_APPLY = "thedulling_last_gelstalk_apply";
    private static final int APPLY_COOLDOWN_TICKS = 20;
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
 
    public GelstalkBlock() {
       super(

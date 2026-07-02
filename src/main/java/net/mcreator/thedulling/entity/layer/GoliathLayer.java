@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class GoliathLayer extends GeoRenderLayer<GoliathEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/goliathglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/goliathglow.png");
 
    public GoliathLayer(GeoRenderer<GoliathEntity> entityRenderer) {
       super(entityRenderer);

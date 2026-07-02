@@ -21,7 +21,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 public class DullnodeBlock extends Block {
    private static final int HEARTBEAT_MIN_TICKS = 80;
    private static final int HEARTBEAT_JITTER_TICKS = 40;
-   private static final ResourceLocation NODE_HEARTBEAT_SOUND = new ResourceLocation("thedulling", "node_heartbeat");
+   private static final ResourceLocation NODE_HEARTBEAT_SOUND = ResourceLocation.fromNamespaceAndPath("thedulling", "node_heartbeat");
 
    public DullnodeBlock() {
       super(Properties.of().sound(SoundType.LODESTONE).strength(25.0F, 300.0F).requiresCorrectToolForDrops());

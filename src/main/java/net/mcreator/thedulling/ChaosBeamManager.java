@@ -56,7 +56,7 @@ public final class ChaosBeamManager {
    public static final float DAMAGE_PER_TICK_PULSE = 2.0F;
    public static final int INTRO_TICKS = 5;
    public static final int OUTRO_TICKS = 5;
-   private static final ResourceKey<DamageType> CHAOS_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "chaos_damage"));
+   private static final ResourceKey<DamageType> CHAOS_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "chaos_damage"));
    private static final Map<UUID, ChaosBeamManager.ActiveChaosBeam> ACTIVE_BEAMS = new HashMap<>();
    private static final Set<UUID> EXTERNAL_ACTIVE = new HashSet<>();
 

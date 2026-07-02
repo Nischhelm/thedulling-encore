@@ -153,15 +153,15 @@ public class ShadowSearcherEntity extends Animal implements GeoEntity {
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.camel.step")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.camel.step")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.mule.hurt"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.mule.hurt"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.mule.death"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.mule.death"));
    }
 
    public void addAdditionalSaveData(CompoundTag compound) {
@@ -275,7 +275,7 @@ public class ShadowSearcherEntity extends Animal implements GeoEntity {
    }
 
    private void dropSearchLoot(ServerLevel serverLevel) {
-      ResourceLocation id = new ResourceLocation("thedulling", "gameplay/search_loot");
+      ResourceLocation id = ResourceLocation.fromNamespaceAndPath("thedulling", "gameplay/search_loot");
       LootTable table = serverLevel.getServer().getLootData().getLootTable(id);
       LootParams params = new net.minecraft.world.level.storage.loot.LootParams.Builder(serverLevel)
          .withParameter(LootContextParams.ORIGIN, this.position())

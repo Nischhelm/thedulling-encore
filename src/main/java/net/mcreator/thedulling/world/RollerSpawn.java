@@ -42,7 +42,7 @@ public class RollerSpawn {
    private static final int SPAWN_Y_UP = 24;
    private static final int FIND_AIR_TRIES = 20;
    private static boolean lastActive = false;
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
 
    private static boolean isRollingActive(MinecraftServer server) {
       if (server == null) {

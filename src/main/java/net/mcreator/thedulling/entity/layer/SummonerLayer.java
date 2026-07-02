@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class SummonerLayer extends GeoRenderLayer<SummonerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/dullmaw2.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/dullmaw2.png");
 
    public SummonerLayer(GeoRenderer<SummonerEntity> entityRenderer) {
       super(entityRenderer);

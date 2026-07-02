@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class YVXZLayer extends GeoRenderLayer<YVXZEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/yvxztext.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/yvxztext.png");
 
    public YVXZLayer(GeoRenderer<YVXZEntity> entityRenderer) {
       super(entityRenderer);

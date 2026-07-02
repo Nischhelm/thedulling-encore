@@ -18,14 +18,14 @@ public abstract class LivingEntityMoonGravityMixin {
       cancellable = true
    )
    private void thedulling$modifyGravity(CallbackInfoReturnable<Double> cir) {
-      LivingEntity self = (LivingEntity)this;
+      LivingEntity self = (LivingEntity)(Object)this;
       if (self instanceof Player player) {
          if (!player.getAbilities().flying && !player.isFallFlying() && !player.isPassenger()) {
-            AttributeInstance inst = player.getAttribute((Attribute)ThedullingModAttributes.GRAVITY_SCALE.get());
+            AttributeInstance inst = player.getAttribute(ThedullingModAttributes.GRAVITY_SCALE.get());
             if (inst != null) {
                double scale = inst.getValue();
                if (!(Math.abs(scale - 1.0) < 1.0E-4)) {
-                  cir.setReturnValue((Double)cir.getReturnValue() * scale);
+                  cir.setReturnValue(cir.getReturnValue() * scale);
                }
             }
          }

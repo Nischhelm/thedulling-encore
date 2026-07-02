@@ -13,7 +13,7 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public class ActiveSecurityBlockRenderer extends EntityRenderer<ActiveSecurityBlockEntity> {
-   private static final ResourceLocation TEXTURE = new ResourceLocation("thedulling", "textures/block/activesecurityblock.png");
+   private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/block/activesecurityblock.png");
 
    public ActiveSecurityBlockRenderer(Context context) {
       super(context);

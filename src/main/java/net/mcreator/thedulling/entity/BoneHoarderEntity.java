@@ -238,25 +238,25 @@ public class BoneHoarderEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hoarderidle"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hoarderidle"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    private SoundEvent getBurrowSound() {
-      SoundEvent boneSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hoarderburrow"));
-      return boneSound != null ? boneSound : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:mycofex_emerge"));
+      SoundEvent boneSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hoarderburrow"));
+      return boneSound != null ? boneSound : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "mycofex_emerge"));
    }
 
    private SoundEvent getEmergeSound() {
-      SoundEvent boneSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hoarderemerge"));
-      return boneSound != null ? boneSound : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:mycofex_emerge"));
+      SoundEvent boneSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hoarderemerge"));
+      return boneSound != null ? boneSound : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "mycofex_emerge"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -530,7 +530,7 @@ public class BoneHoarderEntity extends Monster implements GeoEntity {
 
    private void startSpikeRingAttack() {
       this.startCastingIdle(40);
-      SoundEvent growl = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hoardergrowl"));
+      SoundEvent growl = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hoardergrowl"));
       if (growl != null) {
          this.level().playSound(null, this.blockPosition(), growl, this.getSoundSource(), 1.8F, 0.85F + this.random.nextFloat() * 0.12F);
       }
@@ -564,7 +564,7 @@ public class BoneHoarderEntity extends Monster implements GeoEntity {
          Vec3 var5 = this.horizontalForwardFromYaw(this.frozenAttackYaw);
          Vec3 impact = this.position().add(var5.scale(5.0));
          impact = new Vec3(impact.x, this.getY() + 0.1, impact.z);
-         SoundEvent impactSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:impact"));
+         SoundEvent impactSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "impact"));
          if (impactSound != null) {
             server.playSound(null, impact.x, impact.y, impact.z, impactSound, SoundSource.HOSTILE, 2.0F, 0.85F + this.random.nextFloat() * 0.12F);
          }
@@ -598,7 +598,7 @@ public class BoneHoarderEntity extends Monster implements GeoEntity {
          double randomOffset = (this.random.nextDouble() * 2.0 - 1.0) * Math.toRadians(45.0);
          Vec3 dir = this.rotateHorizontal(var10, randomOffset).normalize();
          Vec3 origin = this.position().add(dir.scale(2.0)).add(0.0, (double)this.getBbHeight() * 0.68, 0.0);
-         SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:shadowcharge"));
+         SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "shadowcharge"));
          if (charge != null) {
             server.playSound(null, origin.x, origin.y, origin.z, charge, SoundSource.HOSTILE, 1.2F, 0.95F + this.random.nextFloat() * 0.12F);
          }
@@ -647,7 +647,7 @@ public class BoneHoarderEntity extends Monster implements GeoEntity {
    }
 
    private void fireSoulBurst(ServerLevel server, Vec3 origin, LivingEntity target) {
-      SoundEvent explosion = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:shadowexplosion"));
+      SoundEvent explosion = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "shadowexplosion"));
       if (explosion != null) {
          server.playSound(null, origin.x, origin.y, origin.z, explosion, SoundSource.HOSTILE, 1.2F, 0.95F + this.random.nextFloat() * 0.12F);
       }
@@ -655,7 +655,7 @@ public class BoneHoarderEntity extends Monster implements GeoEntity {
       Vec3 baseDirection = target.getEyePosition().subtract(origin);
       if (!(baseDirection.lengthSqr() < 1.0E-4)) {
          baseDirection = baseDirection.normalize();
-         EntityType<?> projectileType = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(new ResourceLocation("thedulling:tortured_soul"));
+         EntityType<?> projectileType = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "tortured_soul"));
          if (projectileType != null) {
             for (int i = 0; i < 6; i++) {
                if (projectileType.create(server) instanceof Projectile projectile) {
