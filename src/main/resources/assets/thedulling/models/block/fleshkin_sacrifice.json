@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/fleshkinsacrifice",
+    "up": "thedulling:block/fleshkinsacrifice",
+    "north": "thedulling:block/fleshkinsacrifice",
+    "east": "thedulling:block/fleshkinsacrifice",
+    "south": "thedulling:block/fleshkinsacrifice",
+    "west": "thedulling:block/fleshkinsacrifice",
+    "particle": "thedulling:block/fleshkinsacrifice"
+  },
+  "render_type": "solid"
+}

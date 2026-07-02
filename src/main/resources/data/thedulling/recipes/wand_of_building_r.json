@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "b"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:builder_core"
+    },
+    "b": {
+      "item": "thedulling:gaze_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:wand_of_building",
+    "count": 1
+  }
+}

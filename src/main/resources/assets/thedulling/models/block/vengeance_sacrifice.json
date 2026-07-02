@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/vengeancesacrifice",
+    "up": "thedulling:block/vengeancesacrifice",
+    "north": "thedulling:block/vengeancesacrifice",
+    "east": "thedulling:block/vengeancesacrifice",
+    "south": "thedulling:block/vengeancesacrifice",
+    "west": "thedulling:block/vengeancesacrifice",
+    "particle": "thedulling:block/vengeancesacrifice"
+  },
+  "render_type": "solid"
+}

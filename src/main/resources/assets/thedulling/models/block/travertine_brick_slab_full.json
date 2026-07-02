@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "thedulling:block/polished_traverine",
+    "bottom": "thedulling:block/polished_traverine",
+    "top": "thedulling:block/polished_traverine",
+    "side": "thedulling:block/polished_traverine"
+  },
+  "render_type": "solid"
+}

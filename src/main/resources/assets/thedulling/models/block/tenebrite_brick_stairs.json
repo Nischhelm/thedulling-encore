@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "thedulling:block/tenebrite_bricks",
+    "bottom": "thedulling:block/tenebrite_bricks",
+    "top": "thedulling:block/tenebrite_bricks",
+    "side": "thedulling:block/tenebrite_bricks"
+  },
+  "render_type": "solid"
+}

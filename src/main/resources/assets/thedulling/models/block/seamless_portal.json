@@ -1,0 +1,7 @@
+{
+  "render_type": "translucent",
+  "textures": {
+    "particle": "thedulling:block/thegoop"
+  },
+  "elements": []
+}

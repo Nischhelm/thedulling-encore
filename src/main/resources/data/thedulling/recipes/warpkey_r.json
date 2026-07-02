@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a",
+    "ab",
+    " c"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:radiant_alloy"
+    },
+    "b": {
+      "item": "thedulling:warpmind_core"
+    },
+    "c": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "result": {
+    "item": "thedulling:warp_key",
+    "count": 1
+  }
+}

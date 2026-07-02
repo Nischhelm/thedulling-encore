@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/visceralflesh",
+    "up": "thedulling:block/visceralflesh",
+    "north": "thedulling:block/visceralflesh",
+    "east": "thedulling:block/visceralflesh",
+    "south": "thedulling:block/visceralflesh",
+    "west": "thedulling:block/visceralflesh",
+    "particle": "thedulling:block/visceralflesh"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/incredible123",
+    "up": "thedulling:block/incredible123",
+    "north": "thedulling:block/panoptiblock",
+    "east": "thedulling:block/panoptiblock",
+    "south": "thedulling:block/panoptiblock",
+    "west": "thedulling:block/panoptiblock",
+    "particle": "thedulling:block/incredible123"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:godflesh_brick_slab",
+    "thedulling:spirestone_tile_slab",
+    "thedulling:spirestone_brick_slab",
+    "thedulling:cobbled_spirestone_slab",
+    "thedulling:elderwood_slab",
+    "thedulling:eldritch_slab",
+    "thedulling:travertine_brick_slab",
+    "thedulling:endullstone_brick_slab",
+    "thedulling:tenebrite_brick_slab",
+    "thedulling:darkslate_tile_slab",
+    "thedulling:bloomstone_brick_slab",
+    "thedulling:darkslate_brick_slab",
+    "thedulling:wyrd_slab",
+    "thedulling:dullstone_brick_slab"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/lustsacrifice",
+    "up": "thedulling:block/lustsacrifice",
+    "north": "thedulling:block/lustsacrifice",
+    "east": "thedulling:block/lustsacrifice",
+    "south": "thedulling:block/lustsacrifice",
+    "west": "thedulling:block/lustsacrifice",
+    "particle": "thedulling:block/lustsacrifice"
+  },
+  "render_type": "solid"
+}

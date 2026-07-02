@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:ker_metal_nugget"
+    }
+  },
+  "result": {
+    "item": "thedulling:ker_metal",
+    "count": 1
+  }
+}

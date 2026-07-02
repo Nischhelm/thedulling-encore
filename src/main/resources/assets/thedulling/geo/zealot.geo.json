@@ -1,0 +1,79 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 256,
+				"texture_height": 256,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 5.5,
+				"visible_bounds_offset": [0, 2.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bone7",
+					"pivot": [0, 0, 0],
+					"rotation": [0, 180, 0]
+				},
+				{
+					"name": "bone",
+					"parent": "bone7",
+					"pivot": [0, 22, 0],
+					"cubes": [
+						{"origin": [-6, 14, -4], "size": [12, 11, 8], "uv": [60, 82]},
+						{"origin": [-4, 15, -3], "size": [8, 21, 8], "uv": [28, 82]},
+						{"origin": [-5, 34, -4], "size": [10, 1, 10], "uv": [92, 0]},
+						{"origin": [-5, 32, -4], "size": [10, 1, 10], "uv": [92, 11]},
+						{"origin": [-5, 30, -4], "size": [10, 1, 10], "uv": [92, 22]},
+						{"origin": [-5, 26, -4], "size": [10, 1, 10], "uv": [92, 33]},
+						{"origin": [-5, 28, -4], "size": [10, 1, 10], "uv": [92, 44]},
+						{"origin": [-9, 36, -5], "size": [18, 12, 12], "uv": [0, 32]}
+					]
+				},
+				{
+					"name": "bone6",
+					"parent": "bone",
+					"pivot": [0, 48, 6],
+					"cubes": [
+						{"origin": [-8, 41, -1], "size": [16, 16, 16], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone4",
+					"parent": "bone",
+					"pivot": [9, 45, 1],
+					"cubes": [
+						{"origin": [8, 1, -11], "size": [8, 9, 17], "uv": [0, 56]},
+						{"origin": [9, 10, -3], "size": [6, 38, 8], "uv": [64, 0]}
+					]
+				},
+				{
+					"name": "bone5",
+					"parent": "bone",
+					"pivot": [-15, 45, 1],
+					"cubes": [
+						{"origin": [-16, 1, -11], "size": [8, 9, 17], "uv": [50, 56]},
+						{"origin": [-15, 10, -3], "size": [6, 38, 8], "uv": [0, 82]}
+					]
+				},
+				{
+					"name": "bone2",
+					"parent": "bone7",
+					"pivot": [-5, 24, 0],
+					"cubes": [
+						{"origin": [-7, 0, -3], "size": [4, 24, 6], "uv": [100, 55]}
+					]
+				},
+				{
+					"name": "bone3",
+					"parent": "bone7",
+					"pivot": [5, 24, 0],
+					"cubes": [
+						{"origin": [3, 0, -3], "size": [4, 24, 6], "uv": [100, 85]}
+					]
+				}
+			]
+		}
+	]
+}

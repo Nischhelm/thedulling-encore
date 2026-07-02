@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:wyrd_log",
+    "thedulling:stripped_wyrd_log",
+    "thedulling:wyrd_wood",
+    "thedulling:stripped_wyrd_wood"
+  ]
+}

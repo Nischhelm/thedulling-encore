@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/watch",
+    "up": "thedulling:block/watch",
+    "north": "thedulling:block/watch",
+    "east": "thedulling:block/watch",
+    "south": "thedulling:block/watch",
+    "west": "thedulling:block/watch",
+    "particle": "thedulling:block/watch"
+  },
+  "render_type": "solid"
+}

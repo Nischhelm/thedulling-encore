@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aba",
+    "b b",
+    "b b"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:shadow_steel"
+    },
+    "b": {
+      "item": "minecraft:chain"
+    }
+  },
+  "result": {
+    "item": "thedulling:shadow_armor_leggings",
+    "count": 1
+  }
+}

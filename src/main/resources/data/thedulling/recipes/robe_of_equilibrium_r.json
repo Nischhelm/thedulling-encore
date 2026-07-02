@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:elytra"
+  },
+  "base": {
+    "item": "thedulling:enlightenment_armor_chestplate"
+  },
+  "addition": {
+    "item": "thedulling:celestial_diamond"
+  },
+  "result": {
+    "item": "thedulling:robe_of_equilibrium_chestplate"
+  }
+}

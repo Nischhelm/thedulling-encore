@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "thedulling:block/grievingvines",
+    "particle": "thedulling:block/grievingvines"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "thedulling:block/cobbled_spirestone_slab"
+    },
+    "type=top": {
+      "model": "thedulling:block/cobbled_spirestone_slab_top"
+    },
+    "type=double": {
+      "model": "thedulling:block/cobbled_spirestone_slab_full"
+    }
+  }
+}

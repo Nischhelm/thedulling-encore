@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bab",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:radiant_alloy"
+    },
+    "b": {
+      "item": "minecraft:glass_bottle"
+    },
+    "c": {
+      "item": "thedulling:gaze_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:alchemical_sword",
+    "count": 1
+  }
+}

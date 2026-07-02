@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:haruspex",
+    "thedulling:prosecutor",
+    "thedulling:preacher",
+    "thedulling:blackguard",
+    "thedulling:mockery"
+  ]
+}

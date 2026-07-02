@@ -1,0 +1,7 @@
+{
+  "parent": "thedulling:custom/abyssabre",
+  "textures": {
+    "0": "thedulling:block/abyssabre",
+    "particle": "thedulling:item/abyssabre"
+  }
+}

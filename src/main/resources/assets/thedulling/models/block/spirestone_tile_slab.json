@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "thedulling:block/spirestonetiles",
+    "bottom": "thedulling:block/spirestonetiles",
+    "top": "thedulling:block/spirestonetiles",
+    "side": "thedulling:block/spirestonetiles"
+  },
+  "render_type": "solid"
+}

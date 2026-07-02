@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:haruspex",
+    "thedulling:dullgunner",
+    "thedulling:dullcopter",
+    "thedulling:judgement",
+    "thedulling:dullwyrm_body",
+    "thedulling:dullwyrm_head",
+    "thedulling:cursebringer",
+    "thedulling:gaze",
+    "thedulling:grasper",
+    "thedulling:praetorian",
+    "thedulling:rampart",
+    "thedulling:reverend",
+    "thedulling:savant",
+    "thedulling:missionary",
+    "thedulling:sycophant",
+    "thedulling:eviscerator",
+    "thedulling:holy_vassal",
+    "thedulling:chronomancer",
+    "thedulling:salacian"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:birch_log"
+    }
+  },
+  "result": {
+    "item": "thedulling:rod_of_woodening",
+    "count": 1
+  }
+}

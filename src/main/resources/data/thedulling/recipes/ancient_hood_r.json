@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "b b"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:eldritch_fungus"
+    },
+    "b": {
+      "item": "thedulling:ancient_ink_sac"
+    }
+  },
+  "result": {
+    "item": "thedulling:ancient_helmet",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "thedulling:forgotten_upgrade_template"
+  },
+  "base": {
+    "item": "thedulling:breacher_pickaxe"
+  },
+  "addition": {
+    "item": "thedulling:crusher_core"
+  },
+  "result": {
+    "item": "thedulling:crusher_pickaxe"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:shambler",
+    "thedulling:watchful_shambler",
+    "thedulling:shambling",
+    "thedulling:dullhover",
+    "thedulling:dullgunner",
+    "thedulling:runner",
+    "thedulling:roller",
+    "thedulling:butcher"
+  ]
+}

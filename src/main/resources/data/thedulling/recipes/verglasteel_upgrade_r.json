@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:diamond"
+    },
+    "b": {
+      "item": "thedulling:verglasteel_upgrade_template"
+    },
+    "c": {
+      "item": "thedulling:interstone"
+    }
+  },
+  "result": {
+    "item": "thedulling:verglasteel_upgrade_template",
+    "count": 2
+  }
+}

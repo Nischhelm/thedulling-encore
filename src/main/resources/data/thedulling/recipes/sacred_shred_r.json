@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "thedulling:forgotten_upgrade_template"
+  },
+  "base": {
+    "item": "thedulling:verglasteel_shredder"
+  },
+  "addition": {
+    "item": "thedulling:sacred_bronze_ingot"
+  },
+  "result": {
+    "item": "thedulling:sacred_shredder"
+  }
+}

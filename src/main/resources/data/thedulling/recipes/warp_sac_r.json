@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dullstone_bricks"
+    },
+    "b": {
+      "item": "minecraft:ender_eye"
+    },
+    "c": {
+      "item": "thedulling:exotic_obsidian"
+    },
+    "d": {
+      "item": "thedulling:raw_entropite"
+    }
+  },
+  "result": {
+    "item": "thedulling:warp_sacrifice",
+    "count": 1
+  }
+}

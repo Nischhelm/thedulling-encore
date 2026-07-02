@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dullstone_bricks"
+    },
+    "b": {
+      "item": "thedulling:cosmic_ember"
+    },
+    "c": {
+      "item": "thedulling:basic_core"
+    },
+    "d": {
+      "item": "thedulling:flesh_apple"
+    }
+  },
+  "result": {
+    "item": "thedulling:warrior_sacrifice",
+    "count": 1
+  }
+}

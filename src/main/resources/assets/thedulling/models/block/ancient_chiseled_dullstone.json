@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/stagnantdullstonecorner",
+    "up": "thedulling:block/stagnantdullstonecorner",
+    "north": "thedulling:block/stagnantdullstoneband",
+    "east": "thedulling:block/stagnantdullstoneband",
+    "south": "thedulling:block/stagnantdullstoneband",
+    "west": "thedulling:block/stagnantdullstoneband",
+    "particle": "thedulling:block/stagnantdullstonecorner"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "thedulling:wyrd_wood"
+    }
+  ],
+  "result": {
+    "item": "thedulling:wyrd_planks",
+    "count": 4
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "thedulling:block/thulitegrowth",
+    "particle": "thedulling:block/thulitegrowth"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:cobblestone"
+    },
+    "b": {
+      "item": "thedulling:ancient_cogwheel"
+    }
+  },
+  "result": {
+    "item": "thedulling:decorative_cogbox",
+    "count": 4
+  }
+}

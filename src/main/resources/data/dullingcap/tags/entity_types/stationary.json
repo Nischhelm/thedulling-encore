@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:rampart",
+    "thedulling:prophet",
+    "thedulling:legatus",
+    "thedulling:mycofex",
+    "thedulling:stain",
+    "thedulling:warpmind",
+    "thedulling:protector",
+    "thedulling:probe",
+    "thedulling:healing_pylon",
+    "thedulling:bone_hoarder",
+    "thedulling:holy_vassal",
+    "thedulling:kaiser",
+    "thedulling:chronomancer"
+  ]
+}

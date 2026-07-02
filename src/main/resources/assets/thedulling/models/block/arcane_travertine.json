@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/magic_rock",
+    "up": "thedulling:block/magic_rock",
+    "north": "thedulling:block/magic_rock",
+    "east": "thedulling:block/magic_rock",
+    "south": "thedulling:block/magic_rock",
+    "west": "thedulling:block/magic_rock",
+    "particle": "thedulling:block/magic_rock"
+  },
+  "render_type": "solid"
+}

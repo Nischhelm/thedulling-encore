@@ -1,0 +1,7 @@
+{
+  "parent": "thedulling:custom/kereslance",
+  "textures": {
+    "0": "thedulling:block/kereslance",
+    "particle": "thedulling:item/erebus"
+  }
+}

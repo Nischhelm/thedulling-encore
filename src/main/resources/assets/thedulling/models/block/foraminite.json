@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/foraminite",
+    "up": "thedulling:block/foraminite",
+    "north": "thedulling:block/foraminite",
+    "east": "thedulling:block/foraminite",
+    "south": "thedulling:block/foraminite",
+    "west": "thedulling:block/foraminite",
+    "particle": "thedulling:block/foraminite"
+  },
+  "render_type": "solid"
+}

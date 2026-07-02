@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:grasper",
+    "thedulling:summoner",
+    "thedulling:bishop",
+    "thedulling:gaze",
+    "thedulling:hexringer",
+    "thedulling:plaguer",
+    "thedulling:inquisitor"
+  ]
+}

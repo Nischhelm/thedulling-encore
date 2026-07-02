@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:shadow_searcher",
+    "thedulling:the_silence",
+    "thedulling:praefectus",
+    "thedulling:radiant_golem",
+    "thedulling:dispenser_golem",
+    "thedulling:armored_deepwraith",
+    "thedulling:deepwraith",
+    "thedulling:dark_cauldron",
+    "thedulling:swarmer",
+    "thedulling:burgeoning",
+    "thedulling:hearthwalker",
+    "thedulling:shattered_titan",
+    "thedulling:thraggager",
+    "thedulling:sepulchre_anchorite",
+    "thedulling:stargazer_anchorite",
+    "thedulling:firstborn_avatar"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " b ",
+    "b  "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:conviction_power_stone"
+    },
+    "b": {
+      "item": "thedulling:elderwood_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:rod_of_conviction",
+    "count": 1
+  }
+}

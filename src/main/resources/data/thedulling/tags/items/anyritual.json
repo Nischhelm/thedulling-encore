@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:revealing_ritual",
+    "thedulling:repairing_ritual",
+    "thedulling:restoring_ritual",
+    "thedulling:conforming_ritual",
+    "thedulling:marine_ritual",
+    "thedulling:freezing_ritual",
+    "thedulling:experience_ritual",
+    "thedulling:warp_ritual",
+    "thedulling:warrior_ritual",
+    "thedulling:containment_ritual",
+    "thedulling:ancient_ritual",
+    "thedulling:fleshkin_ritual",
+    "thedulling:ritual_base",
+    "thedulling:divine_ritual",
+    "thedulling:lust_ristual",
+    "thedulling:harvesting_ritual",
+    "thedulling:vengeance_ritual",
+    "thedulling:genesis_ritual"
+  ]
+}

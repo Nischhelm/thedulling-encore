@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/polishedgorestone",
+    "up": "thedulling:block/polishedgorestone",
+    "north": "thedulling:block/polishedgorestone",
+    "east": "thedulling:block/polishedgorestone",
+    "south": "thedulling:block/polishedgorestone",
+    "west": "thedulling:block/polishedgorestone",
+    "particle": "thedulling:block/polishedgorestone"
+  },
+  "render_type": "solid"
+}

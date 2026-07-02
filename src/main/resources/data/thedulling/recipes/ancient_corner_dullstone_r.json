@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:ancient_chiseled_dullstone"
+    }
+  },
+  "result": {
+    "item": "thedulling:ancient_corner_dullstone",
+    "count": 4
+  }
+}

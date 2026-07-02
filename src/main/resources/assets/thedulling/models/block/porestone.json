@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/porousdullstone",
+    "up": "thedulling:block/porousdullstone",
+    "north": "thedulling:block/porousdullstone",
+    "east": "thedulling:block/porousdullstone",
+    "south": "thedulling:block/porousdullstone",
+    "west": "thedulling:block/porousdullstone",
+    "particle": "thedulling:block/porousdullstone"
+  },
+  "render_type": "solid"
+}

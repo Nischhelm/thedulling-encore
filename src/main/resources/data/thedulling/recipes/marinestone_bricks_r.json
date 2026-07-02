@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:marinestone"
+    }
+  },
+  "result": {
+    "item": "thedulling:marinestone_bricks",
+    "count": 4
+  }
+}

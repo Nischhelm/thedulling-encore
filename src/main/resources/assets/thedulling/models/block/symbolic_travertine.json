@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/chiseled_stone_bricks_circle",
+    "up": "thedulling:block/chiseled_stone_bricks_circle",
+    "north": "thedulling:block/chiseled_stone_bricks_circle",
+    "east": "thedulling:block/chiseled_stone_bricks_circle",
+    "south": "thedulling:block/chiseled_stone_bricks_circle",
+    "west": "thedulling:block/chiseled_stone_bricks_circle",
+    "particle": "thedulling:block/chiseled_stone_bricks_circle"
+  },
+  "render_type": "solid"
+}

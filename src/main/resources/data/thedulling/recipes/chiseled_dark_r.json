@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:darkslate_tiles"
+    }
+  },
+  "result": {
+    "item": "thedulling:chiseled_darkslate",
+    "count": 4
+  }
+}

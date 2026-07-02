@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:rampart",
+    "thedulling:stalker",
+    "thedulling:plaguer",
+    "thedulling:injector",
+    "thedulling:hulking_abbot",
+    "thedulling:dullcopter",
+    "thedulling:reverend",
+    "thedulling:grasper",
+    "thedulling:catalyzer"
+  ]
+}

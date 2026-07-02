@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "thedulling:block/darkslate_tile_slab"
+    },
+    "type=top": {
+      "model": "thedulling:block/darkslate_tile_slab_top"
+    },
+    "type=double": {
+      "model": "thedulling:block/darkslate_tile_slab_full"
+    }
+  }
+}

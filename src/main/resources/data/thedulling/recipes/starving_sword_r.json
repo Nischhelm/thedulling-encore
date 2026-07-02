@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "cba",
+    "dc "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:flesh_apple"
+    },
+    "b": {
+      "item": "thedulling:sacred_bronze_ingot"
+    },
+    "c": {
+      "item": "thedulling:carmine_metal"
+    },
+    "d": {
+      "item": "thedulling:gaze_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:starving_sword",
+    "count": 1
+  }
+}

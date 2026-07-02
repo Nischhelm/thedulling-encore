@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:choir",
+    "thedulling:dull_healer",
+    "thedulling:catalyzer",
+    "thedulling:stalker",
+    "thedulling:injector",
+    "thedulling:hulking_abbot",
+    "thedulling:legatus",
+    "thedulling:deceiver",
+    "thedulling:holy_vassal",
+    "thedulling:kaiser",
+    "thedulling:goliath",
+    "thedulling:prosecutor"
+  ]
+}

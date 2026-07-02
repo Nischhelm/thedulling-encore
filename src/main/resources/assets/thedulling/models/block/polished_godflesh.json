@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/bludstonepolishbetter",
+    "up": "thedulling:block/bludstonepolishbetter",
+    "north": "thedulling:block/bludstonepolishbetter",
+    "east": "thedulling:block/bludstonepolishbetter",
+    "south": "thedulling:block/bludstonepolishbetter",
+    "west": "thedulling:block/bludstonepolishbetter",
+    "particle": "thedulling:block/bludstonepolishbetter"
+  },
+  "render_type": "solid"
+}

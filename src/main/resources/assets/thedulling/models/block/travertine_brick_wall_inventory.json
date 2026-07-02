@@ -1,0 +1,8 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "thedulling:block/polished_traverine",
+    "particle": "thedulling:block/polished_traverine"
+  },
+  "render_type": "solid"
+}

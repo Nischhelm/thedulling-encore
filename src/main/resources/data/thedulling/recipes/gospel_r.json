@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "c b",
+    " ab"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:gaze_rod"
+    },
+    "b": {
+      "item": "thedulling:grieving_rope"
+    },
+    "c": {
+      "item": "thedulling:gospeler_core"
+    }
+  },
+  "result": {
+    "item": "thedulling:gospel",
+    "count": 1
+  }
+}

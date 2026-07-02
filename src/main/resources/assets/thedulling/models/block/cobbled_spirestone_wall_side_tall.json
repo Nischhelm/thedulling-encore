@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_side_tall",
+  "textures": {
+    "wall": "thedulling:block/spirestone",
+    "particle": "thedulling:block/spirestone"
+  },
+  "render_type": "solid"
+}

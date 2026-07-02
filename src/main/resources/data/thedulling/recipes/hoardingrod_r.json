@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:hoarder_core"
+    },
+    "b": {
+      "item": "thedulling:gaze_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:rod_of_hoarding",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/redstonecogboxtop",
+    "up": "thedulling:block/redstonecogboxtop",
+    "north": "thedulling:block/redstonecogboxside",
+    "east": "thedulling:block/redstonecogboxside",
+    "south": "thedulling:block/redstonecogboxside",
+    "west": "thedulling:block/redstonecogboxside",
+    "particle": "thedulling:block/redstonecogboxtop"
+  },
+  "render_type": "solid"
+}

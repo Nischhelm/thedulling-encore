@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "thedulling:block/eldritchfungus",
+    "particle": "thedulling:block/eldritchfungus"
+  },
+  "render_type": "cutout"
+}

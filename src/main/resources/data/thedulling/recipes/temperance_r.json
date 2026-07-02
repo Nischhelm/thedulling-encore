@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dullstone"
+    },
+    "b": {
+      "item": "thedulling:catalyst"
+    },
+    "c": {
+      "item": "thedulling:gaze_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:temperance",
+    "count": 1
+  }
+}

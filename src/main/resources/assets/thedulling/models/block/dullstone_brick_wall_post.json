@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_post",
+  "textures": {
+    "wall": "thedulling:block/dullstonebrick1",
+    "particle": "thedulling:block/dullstonebrick1"
+  },
+  "render_type": "solid"
+}

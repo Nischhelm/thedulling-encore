@@ -1,0 +1,9 @@
+{
+  "parent": "thedulling:custom/omega_altar",
+  "textures": {
+    "all": "thedulling:block/omega_altar_texture2",
+    "particle": "thedulling:block/yvxzblock",
+    "missing": "thedulling:block/omega_altar_texture2"
+  },
+  "render_type": "solid"
+}

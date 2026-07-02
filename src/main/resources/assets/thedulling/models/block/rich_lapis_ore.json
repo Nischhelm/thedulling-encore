@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/dwarvenlapis",
+    "up": "thedulling:block/dwarvenlapis",
+    "north": "thedulling:block/dwarvenlapis",
+    "east": "thedulling:block/dwarvenlapis",
+    "south": "thedulling:block/dwarvenlapis",
+    "west": "thedulling:block/dwarvenlapis",
+    "particle": "thedulling:block/dwarvenlapis"
+  },
+  "render_type": "solid"
+}

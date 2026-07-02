@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:arcane_abyss",
+  "features": "thedulling:komatiite",
+  "step": "underground_ores"
+}

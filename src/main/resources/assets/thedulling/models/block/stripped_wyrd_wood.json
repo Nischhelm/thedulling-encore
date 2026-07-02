@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/stripped_hi_log_side",
+    "up": "thedulling:block/stripped_hi_log_side",
+    "north": "thedulling:block/stripped_hi_log_side",
+    "east": "thedulling:block/stripped_hi_log_side",
+    "south": "thedulling:block/stripped_hi_log_side",
+    "west": "thedulling:block/stripped_hi_log_side",
+    "particle": "thedulling:block/stripped_hi_log_side"
+  },
+  "render_type": "solid"
+}

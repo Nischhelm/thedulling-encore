@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:gorescape",
+  "features": "thedulling:gore_eye",
+  "step": "vegetal_decoration"
+}

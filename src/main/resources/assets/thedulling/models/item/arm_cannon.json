@@ -1,0 +1,6 @@
+{
+  "parent": "thedulling:displaysettings/raygundisplay1",
+  "textures": {
+    "layer0": "thedulling:item/raygun"
+  }
+}

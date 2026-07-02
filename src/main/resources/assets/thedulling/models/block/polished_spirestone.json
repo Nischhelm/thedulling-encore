@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/polishedspirestone",
+    "up": "thedulling:block/polishedspirestone",
+    "north": "thedulling:block/polishedspirestone",
+    "east": "thedulling:block/polishedspirestone",
+    "south": "thedulling:block/polishedspirestone",
+    "west": "thedulling:block/polishedspirestone",
+    "particle": "thedulling:block/polishedspirestone"
+  },
+  "render_type": "solid"
+}

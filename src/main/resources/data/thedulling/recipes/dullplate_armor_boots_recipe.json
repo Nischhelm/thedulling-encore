@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a a",
+    "b b"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:basic_core"
+    },
+    "b": {
+      "item": "thedulling:dense_copper_ingot"
+    }
+  },
+  "result": {
+    "item": "thedulling:dullplate_armor_boots",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "abb",
+    "ca "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:salacian_scale"
+    },
+    "b": {
+      "item": "thedulling:radiant_alloy"
+    },
+    "c": {
+      "item": "thedulling:gaze_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:abyssabre",
+    "count": 1
+  }
+}

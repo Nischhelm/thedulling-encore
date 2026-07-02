@@ -1,0 +1,8 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "thedulling:block/eldritchvines",
+    "particle": "thedulling:block/eldritchvines"
+  },
+  "render_type": "cutout"
+}

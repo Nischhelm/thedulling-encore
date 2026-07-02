@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " b ",
+    "b  "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:chaos_power_stone"
+    },
+    "b": {
+      "item": "thedulling:elderwood_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:rod_of_chaos",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:chain"
+    },
+    "b": {
+      "item": "thedulling:stain_fragment"
+    },
+    "c": {
+      "item": "thedulling:sacred_artifact"
+    }
+  },
+  "result": {
+    "item": "thedulling:chains_of_stains",
+    "count": 1
+  }
+}

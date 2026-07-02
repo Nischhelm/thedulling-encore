@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/kermetalore",
+    "up": "thedulling:block/kermetalore",
+    "north": "thedulling:block/kermetalore",
+    "east": "thedulling:block/kermetalore",
+    "south": "thedulling:block/kermetalore",
+    "west": "thedulling:block/kermetalore",
+    "particle": "thedulling:block/kermetalore"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "thedulling:item/gospel",
+  "textures": { "layer0": "thedulling:item/gospel1" }
+}

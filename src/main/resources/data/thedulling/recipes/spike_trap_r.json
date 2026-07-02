@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cbc",
+    "cbc"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dense_copper_ingot"
+    },
+    "b": {
+      "item": "thedulling:ancient_cogwheel"
+    },
+    "c": {
+      "item": "thedulling:dullstone_bricks"
+    }
+  },
+  "result": {
+    "item": "thedulling:spike_trap",
+    "count": 4
+  }
+}

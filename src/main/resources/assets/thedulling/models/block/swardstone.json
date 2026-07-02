@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/bloomstonenew",
+    "up": "thedulling:block/swardnew2",
+    "north": "thedulling:block/newswardstone",
+    "east": "thedulling:block/newswardstone",
+    "south": "thedulling:block/newswardstone",
+    "west": "thedulling:block/newswardstone",
+    "particle": "thedulling:block/bloomstonenew"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:apostle",
+    "thedulling:conformist",
+    "thedulling:terraformer",
+    "thedulling:builder",
+    "thedulling:missionary",
+    "thedulling:probe"
+  ]
+}

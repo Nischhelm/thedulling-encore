@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abb",
+    "bc ",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:sacred_bronze_ingot"
+    },
+    "b": {
+      "item": "thedulling:stain_fragment"
+    },
+    "c": {
+      "item": "thedulling:gaze_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:sky_splitter",
+    "count": 1
+  }
+}

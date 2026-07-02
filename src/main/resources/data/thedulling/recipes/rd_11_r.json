@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:containment_ritual"
+    }
+  },
+  "result": {
+    "item": "thedulling:ritual_dust",
+    "count": 1
+  }
+}

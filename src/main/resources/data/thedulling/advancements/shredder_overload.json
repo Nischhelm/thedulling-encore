@@ -1,0 +1,28 @@
+{
+  "parent": "thedulling:root",
+  "display": {
+    "icon": {
+      "item": "thedulling:shredder"
+    },
+    "title": {
+      "text": "Bedrock Buttocks"
+    },
+    "description": {
+      "text": "Survive a Shredder long enough to overload it."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "overload": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "overload"
+    ]
+  ]
+}

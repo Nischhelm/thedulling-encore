@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "thedulling:block/travertine_brick_slab"
+    },
+    "type=top": {
+      "model": "thedulling:block/travertine_brick_slab_top"
+    },
+    "type=double": {
+      "model": "thedulling:block/travertine_brick_slab_full"
+    }
+  }
+}

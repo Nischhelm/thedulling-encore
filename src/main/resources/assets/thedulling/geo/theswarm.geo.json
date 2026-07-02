@@ -1,0 +1,58 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bone2",
+					"pivot": [-3, 22, 3],
+					"cubes": [
+						{"origin": [-10, 28, 8], "size": [20, 2, 2], "pivot": [-9, 28, 9], "rotation": [35.26439, 30, 54.73561], "uv": [0, 0]},
+						{"origin": [-10, 0, 8], "size": [2, 30, 2], "uv": [0, 32]}
+					]
+				},
+				{
+					"name": "bone",
+					"pivot": [3, 22, -3],
+					"cubes": [
+						{"origin": [-9.35534, 28, -10], "size": [19, 2, 2], "pivot": [9, 28, -9], "rotation": [-35.26439, 30, -54.73561], "uv": [0, 24]},
+						{"origin": [8, 0, -10], "size": [2, 30, 2], "uv": [8, 32]}
+					]
+				},
+				{
+					"name": "bone3",
+					"pivot": [-3, 22, -3],
+					"rotation": [0, -90, 0],
+					"cubes": [
+						{"origin": [-10, 28, 2], "size": [20, 2, 2], "pivot": [-9, 28, 3], "rotation": [35.26439, 30, 54.73561], "uv": [0, 4]},
+						{"origin": [-10, 0, 2], "size": [2, 30, 2], "uv": [16, 32]}
+					]
+				},
+				{
+					"name": "bone4",
+					"pivot": [3, 22, 3],
+					"rotation": [0, -90, 0],
+					"cubes": [
+						{"origin": [-9.35534, 28, -4], "size": [19, 2, 2], "pivot": [9, 28, -3], "rotation": [-35.26439, 30, -54.73561], "uv": [0, 28]},
+						{"origin": [8, 0, -4], "size": [2, 30, 2], "uv": [24, 32]}
+					]
+				},
+				{
+					"name": "bone5",
+					"pivot": [0, 19, 0],
+					"cubes": [
+						{"origin": [-4, 14, -4], "size": [8, 8, 8], "uv": [0, 8]}
+					]
+				}
+			]
+		}
+	]
+}

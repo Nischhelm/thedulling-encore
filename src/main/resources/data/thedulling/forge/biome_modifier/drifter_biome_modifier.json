@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "thedulling:sands_of_desolation",
+  "spawners": {
+    "type": "thedulling:drifter",
+    "weight": 15,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

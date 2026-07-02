@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/marinestone",
+    "up": "thedulling:block/marinestone",
+    "north": "thedulling:block/marinestone",
+    "east": "thedulling:block/marinestone",
+    "south": "thedulling:block/marinestone",
+    "west": "thedulling:block/marinestone",
+    "particle": "thedulling:block/marinestone"
+  },
+  "render_type": "solid"
+}

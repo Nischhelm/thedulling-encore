@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/polished_traverine",
+    "up": "thedulling:block/polished_traverine",
+    "north": "thedulling:block/polished_traverine",
+    "east": "thedulling:block/polished_traverine",
+    "south": "thedulling:block/polished_traverine",
+    "west": "thedulling:block/polished_traverine",
+    "particle": "thedulling:block/polished_traverine"
+  },
+  "render_type": "solid"
+}

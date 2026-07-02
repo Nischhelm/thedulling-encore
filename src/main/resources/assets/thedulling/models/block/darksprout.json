@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "thedulling:block/darksprout",
+    "particle": "thedulling:block/darksprout"
+  },
+  "render_type": "cutout"
+}

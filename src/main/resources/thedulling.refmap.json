@@ -1,0 +1,412 @@
+{
+  "mappings": {
+    "net/mcreator/thedullingmixin/EnchantedEntityRenderDispatcherMixin": {
+      "Lnet/minecraft/client/renderer/entity/EntityRenderer;render(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V": "Lnet/minecraft/client/renderer/entity/EntityRenderer;m_7392_(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V",
+      "render(Lnet/minecraft/world/entity/Entity;DDDFFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V": "Lnet/minecraft/client/renderer/entity/EntityRenderDispatcher;m_114384_(Lnet/minecraft/world/entity/Entity;DDDFFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V"
+    },
+    "net/mcreator/thedullingmixin/LivingEntityExperienceInvoker": {
+      "getExperienceReward": "m_213860_()I"
+    },
+    "net/mcreator/thedullingmixin/TridentItemMixin": {
+      "releaseUsing": "Lnet/minecraft/world/item/TridentItem;m_5551_(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;I)V",
+      "use": "Lnet/minecraft/world/item/TridentItem;m_7203_(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResultHolder;"
+    },
+    "net/mcreator/thedullingmixin/ThrownTridentMixin": {
+      "tick": "Lnet/minecraft/world/entity/projectile/ThrownTrident;m_8119_()V",
+      "onHitEntity": "Lnet/minecraft/world/entity/projectile/ThrownTrident;m_5790_(Lnet/minecraft/world/phys/EntityHitResult;)V"
+    },
+    "net/mcreator/thedullingmixin/EyeOfEnderMixin": {
+      "tick": "Lnet/minecraft/world/entity/projectile/EyeOfEnder;m_8119_()V"
+    },
+    "net/mcreator/thedullingmixin/ItemStackAncientNameMixin": {
+      "getTooltipLines(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/TooltipFlag;)Ljava/util/List;": "Lnet/minecraft/world/item/ItemStack;m_41651_(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/TooltipFlag;)Ljava/util/List;"
+    },
+    "net/mcreator/thedullingmixin/BowItemMixin": {
+      "releaseUsing": "Lnet/minecraft/world/item/BowItem;m_5551_(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;I)V",
+      "Lnet/minecraft/world/item/ItemStack;shrink(I)V": "Lnet/minecraft/world/item/ItemStack;m_41774_(I)V"
+    },
+    "net/mcreator/thedullingmixin/EntityMoveProfilerMixin": {
+      "move": "Lnet/minecraft/world/entity/Entity;m_6478_(Lnet/minecraft/world/entity/MoverType;Lnet/minecraft/world/phys/Vec3;)V"
+    },
+    "net/mcreator/thedullingmixin/ThoriumArrowDamageTypeMixin": {
+      "Lnet/minecraft/world/entity/Entity;hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z": "Lnet/minecraft/world/entity/Entity;m_6469_(Lnet/minecraft/world/damagesource/DamageSource;F)Z",
+      "onHitEntity(Lnet/minecraft/world/phys/EntityHitResult;)V": "Lnet/minecraft/world/entity/projectile/AbstractArrow;m_5790_(Lnet/minecraft/world/phys/EntityHitResult;)V"
+    },
+    "net/mcreator/thedullingmixin/client/DullingVillagerAlwaysShakingMixin": {
+      "isShaking(Lnet/minecraft/world/entity/LivingEntity;)Z": "Lnet/minecraft/client/renderer/entity/LivingEntityRenderer;m_5936_(Lnet/minecraft/world/entity/LivingEntity;)Z"
+    },
+    "net/mcreator/thedullingmixin/ConvalescenceCountsAsMendingMixin": {
+      "getItemEnchantmentLevel(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44843_(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I"
+    },
+    "net/mcreator/thedullingmixin/SharkStriderCountsAsDepthStriderMixin": {
+      "getItemEnchantmentLevel(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44843_(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I"
+    },
+    "net/mcreator/thedullingmixin/FishingHookDullgelMixin": {
+      "Lnet/minecraft/world/level/storage/loot/LootDataManager;getLootTable(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/world/level/storage/loot/LootTable;": "Lnet/minecraft/world/level/storage/loot/LootDataManager;m_278676_(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/world/level/storage/loot/LootTable;",
+      "Lnet/minecraft/server/level/ServerLevel;sendParticles(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I": "Lnet/minecraft/server/level/ServerLevel;m_8767_(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I",
+      "Lnet/minecraft/world/level/Level;playSound(Lnet/minecraft/world/entity/player/Player;DDDLnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V": "Lnet/minecraft/world/level/Level;m_6263_(Lnet/minecraft/world/entity/player/Player;DDDLnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V",
+      "catchingFish(Lnet/minecraft/core/BlockPos;)V": "Lnet/minecraft/world/entity/projectile/FishingHook;m_37145_(Lnet/minecraft/core/BlockPos;)V",
+      "retrieve(Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/entity/projectile/FishingHook;m_37156_(Lnet/minecraft/world/item/ItemStack;)I",
+      "tick": "Lnet/minecraft/world/entity/projectile/FishingHook;m_8119_()V",
+      "Lnet/minecraft/world/level/Level;addParticle(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V": "Lnet/minecraft/world/level/Level;m_7106_(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V",
+      "Lnet/minecraft/world/level/Level;playSound(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/BlockPos;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V": "Lnet/minecraft/world/level/Level;m_5594_(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/BlockPos;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V",
+      "Lnet/minecraft/world/level/material/FluidState;is(Lnet/minecraft/tags/TagKey;)Z": "Lnet/minecraft/world/level/material/FluidState;m_205070_(Lnet/minecraft/tags/TagKey;)Z"
+    },
+    "net/mcreator/thedullingmixin/AbstractArrowMixin": {
+      "onHitBlock": "Lnet/minecraft/world/entity/projectile/AbstractArrow;m_8060_(Lnet/minecraft/world/phys/BlockHitResult;)V",
+      "tick": "Lnet/minecraft/world/entity/projectile/AbstractArrow;m_8119_()V",
+      "onHitEntity": "Lnet/minecraft/world/entity/projectile/AbstractArrow;m_5790_(Lnet/minecraft/world/phys/EntityHitResult;)V"
+    },
+    "net/mcreator/thedullingmixin/LevelChunkMixin": {
+      "setBlockState(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Z)Lnet/minecraft/world/level/block/state/BlockState;": "Lnet/minecraft/world/level/chunk/LevelChunk;m_6978_(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Z)Lnet/minecraft/world/level/block/state/BlockState;"
+    },
+    "net/mcreator/thedullingmixin/EclipsePauseCropGrowthMixin": {
+      "randomTick": "Lnet/minecraft/world/level/block/CropBlock;m_213898_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V"
+    },
+    "net/mcreator/thedullingmixin/BlockMixin": {
+      "popResource(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/item/ItemStack;)V": "Lnet/minecraft/world/level/block/Block;m_49840_(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/item/ItemStack;)V"
+    },
+    "net/mcreator/thedullingmixin/LevelRendererCloudMixin": {
+      "renderClouds": "Lnet/minecraft/client/renderer/LevelRenderer;m_253054_(Lcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;FDDD)V"
+    },
+    "net/mcreator/thedullingmixin/EnchantmentHelperMixin": {
+      "getItemEnchantmentLevel(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44843_(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I",
+      "getRiptide(Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44932_(Lnet/minecraft/world/item/ItemStack;)I",
+      "getFishingLuckBonus(Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44904_(Lnet/minecraft/world/item/ItemStack;)I",
+      "getFishingSpeedBonus(Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44916_(Lnet/minecraft/world/item/ItemStack;)I"
+    },
+    "net/mcreator/thedullingmixin/ServerPlayerGameModeMixin": {
+      "Lnet/minecraft/world/level/block/Block;playerDestroy(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/item/ItemStack;)V": "Lnet/minecraft/world/level/block/Block;m_6240_(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/item/ItemStack;)V",
+      "destroyBlock": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_9280_(Lnet/minecraft/core/BlockPos;)Z"
+    },
+    "net/mcreator/thedullingmixin/CameraMixin": {
+      "setup": "Lnet/minecraft/client/Camera;m_90575_(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/world/entity/Entity;ZZF)V"
+    },
+    "net/mcreator/thedullingmixin/EclipsePauseSaplingGrowthMixin": {
+      "randomTick": "Lnet/minecraft/world/level/block/SaplingBlock;m_213898_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V"
+    },
+    "net/mcreator/thedullingmixin/DullingStatueRendererMixin": {
+      "getRenderType(Lnet/minecraft/world/entity/LivingEntity;ZZZ)Lnet/minecraft/client/renderer/RenderType;": "Lnet/minecraft/client/renderer/entity/LivingEntityRenderer;m_7225_(Lnet/minecraft/world/entity/LivingEntity;ZZZ)Lnet/minecraft/client/renderer/RenderType;",
+      "Lnet/minecraft/client/model/EntityModel;setupAnim(Lnet/minecraft/world/entity/Entity;FFFFF)V": "Lnet/minecraft/client/model/EntityModel;m_6973_(Lnet/minecraft/world/entity/Entity;FFFFF)V",
+      "render(Lnet/minecraft/world/entity/LivingEntity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V": "Lnet/minecraft/client/renderer/entity/LivingEntityRenderer;m_7392_(Lnet/minecraft/world/entity/LivingEntity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V"
+    },
+    "net/mcreator/thedullingmixin/SnowstormBiomeMixin": {
+      "hasPrecipitation": "Lnet/minecraft/world/level/biome/Biome;m_264473_()Z",
+      "shouldFreeze(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)Z": "Lnet/minecraft/world/level/biome/Biome;m_47477_(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)Z",
+      "getFoliageColor": "Lnet/minecraft/world/level/biome/Biome;m_47542_()I",
+      "shouldFreeze(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;Z)Z": "Lnet/minecraft/world/level/biome/Biome;m_47480_(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;Z)Z",
+      "getGrassColor": "Lnet/minecraft/world/level/biome/Biome;m_47464_(DD)I",
+      "getPrecipitationAt": "Lnet/minecraft/world/level/biome/Biome;m_264600_(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/biome/Biome$Precipitation;",
+      "warmEnoughToRain": "Lnet/minecraft/world/level/biome/Biome;m_198906_(Lnet/minecraft/core/BlockPos;)Z",
+      "coldEnoughToSnow": "Lnet/minecraft/world/level/biome/Biome;m_198904_(Lnet/minecraft/core/BlockPos;)Z"
+    },
+    "net/mcreator/thedullingmixin/EntityPigDiscardTraceMixin": {
+      "discard": "Lnet/minecraft/world/entity/Entity;m_146870_()V",
+      "remove": "Lnet/minecraft/world/entity/Entity;m_142687_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V"
+    },
+    "net/mcreator/thedullingmixin/MegaTntPrimedTntMixin": {
+      "explode()V": "Lnet/minecraft/world/entity/item/PrimedTnt;m_32103_()V"
+    },
+    "net/mcreator/thedullingmixin/SavantHelmetDodgeMixin": {
+      "hurt": "Lnet/minecraft/world/entity/LivingEntity;m_6469_(Lnet/minecraft/world/damagesource/DamageSource;F)Z"
+    },
+    "net/mcreator/thedullingmixin/ArmorItemWarmthMixin": {
+      "getDefaultAttributeModifiers": "Lnet/minecraft/world/item/ArmorItem;m_7167_(Lnet/minecraft/world/entity/EquipmentSlot;)Lcom/google/common/collect/Multimap;"
+    },
+    "net/mcreator/thedullingmixin/EnchantmentHelperAbyssalCountsAsAquaMixin": {
+      "getItemEnchantmentLevel(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44843_(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I"
+    },
+    "net/mcreator/thedullingmixin/AbstractArrowAccessor": {
+      "inGroundTime": "f_36704_:I"
+    },
+    "net/mcreator/thedullingmixin/DullingSuppressAmbientSoundsMobMixin": {
+      "playAmbientSound": "Lnet/minecraft/world/entity/Mob;m_8032_()V"
+    },
+    "net/mcreator/thedullingmixin/LevelRendererWeatherAccessor": {
+      "rainSizeX": "f_109451_:[F",
+      "rainSizeZ": "f_109452_:[F"
+    },
+    "net/mcreator/thedullingmixin/MuffledVibrationMixin": {
+      "dampensVibrations": "Lnet/minecraft/world/entity/Entity;m_213854_()Z"
+    },
+    "net/mcreator/thedullingmixin/ConvalescenceEfficiencyMixin": {
+      "repairPlayerItems(Lnet/minecraft/world/entity/player/Player;I)I": "Lnet/minecraft/world/entity/ExperienceOrb;m_147092_(Lnet/minecraft/world/entity/player/Player;I)I"
+    },
+    "net/mcreator/thedullingmixin/EntityGetterRisingBlockCollisionMixin": {
+      "getEntityCollisions(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;": "Lnet/minecraft/world/level/EntityGetter;m_183134_(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;"
+    },
+    "net/mcreator/thedullingmixin/GameRendererProjectionMixin": {
+      "getProjectionMatrix": "Lnet/minecraft/client/renderer/GameRenderer;m_253088_(D)Lorg/joml/Matrix4f;"
+    },
+    "net/mcreator/thedullingmixin/LevelRendererBloodRainMixin": {
+      "renderSnowAndRain(Lnet/minecraft/client/renderer/LightTexture;FDDD)V": "Lnet/minecraft/client/renderer/LevelRenderer;m_109703_(Lnet/minecraft/client/renderer/LightTexture;FDDD)V"
+    },
+    "net/mcreator/thedullingmixin/FishingHookMixin": {
+      "tick": "Lnet/minecraft/world/entity/projectile/FishingHook;m_8119_()V"
+    },
+    "net/mcreator/thedullingmixin/NearestAttackableTargetGoalAccessor": {
+      "targetType": "f_26048_:Ljava/lang/Class;"
+    },
+    "net/mcreator/thedullingmixin/PlangentPickaxeLootMixin": {
+      "getDrops(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/item/ItemStack;)Ljava/util/List;": "Lnet/minecraft/world/level/block/Block;m_49874_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/item/ItemStack;)Ljava/util/List;"
+    },
+    "net/mcreator/thedullingmixin/SpawnEggItemMixin": {
+      "getColor": "Lnet/minecraft/world/item/SpawnEggItem;m_43211_(I)I"
+    },
+    "net/mcreator/thedullingmixin/RenderStateShardAccessor": {
+      "LIGHTMAP": "f_110152_:Lnet/minecraft/client/renderer/RenderStateShard$LightmapStateShard;",
+      "POSITION_COLOR_SHADER": "f_173104_:Lnet/minecraft/client/renderer/RenderStateShard$ShaderStateShard;",
+      "RENDERTYPE_LIGHTNING_SHADER": "f_173091_:Lnet/minecraft/client/renderer/RenderStateShard$ShaderStateShard;",
+      "EQUAL_DEPTH_TEST": "f_110112_:Lnet/minecraft/client/renderer/RenderStateShard$DepthTestStateShard;",
+      "GLINT_TRANSPARENCY": "f_110137_:Lnet/minecraft/client/renderer/RenderStateShard$TransparencyStateShard;",
+      "RENDERTYPE_ENTITY_GLINT_DIRECT_SHADER": "f_173084_:Lnet/minecraft/client/renderer/RenderStateShard$ShaderStateShard;",
+      "COLOR_DEPTH_WRITE": "f_110114_:Lnet/minecraft/client/renderer/RenderStateShard$WriteMaskStateShard;",
+      "LEQUAL_DEPTH_TEST": "f_110113_:Lnet/minecraft/client/renderer/RenderStateShard$DepthTestStateShard;",
+      "OVERLAY": "f_110154_:Lnet/minecraft/client/renderer/RenderStateShard$OverlayStateShard;",
+      "LIGHTNING_TRANSPARENCY": "f_110136_:Lnet/minecraft/client/renderer/RenderStateShard$TransparencyStateShard;",
+      "VIEW_OFFSET_Z_LAYERING": "f_110119_:Lnet/minecraft/client/renderer/RenderStateShard$LayeringStateShard;",
+      "ENTITY_GLINT_TEXTURING": "f_110151_:Lnet/minecraft/client/renderer/RenderStateShard$TexturingStateShard;",
+      "TRANSLUCENT_TRANSPARENCY": "f_110139_:Lnet/minecraft/client/renderer/RenderStateShard$TransparencyStateShard;",
+      "COLOR_WRITE": "f_110115_:Lnet/minecraft/client/renderer/RenderStateShard$WriteMaskStateShard;",
+      "NO_CULL": "f_110110_:Lnet/minecraft/client/renderer/RenderStateShard$CullStateShard;"
+    },
+    "net/mcreator/thedullingmixin/MegaTntTntBlockMixin": {
+      "explode(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)V": "Lnet/minecraft/world/level/block/TntBlock;m_57433_(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)V",
+      "wasExploded(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/Explosion;)V": "Lnet/minecraft/world/level/block/TntBlock;m_7592_(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/Explosion;)V",
+      "explode(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/LivingEntity;)V": "Lnet/minecraft/world/level/block/TntBlock;m_57436_(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/LivingEntity;)V"
+    },
+    "net/mcreator/thedullingmixin/TreeFeaturesMixin": {
+      "bootstrap": "Lnet/minecraft/data/worldgen/features/TreeFeatures;m_255340_(Lnet/minecraft/data/worldgen/BootstapContext;)V",
+      "Lnet/minecraft/data/worldgen/features/FeatureUtils;register(Lnet/minecraft/data/worldgen/BootstapContext;Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/world/level/levelgen/feature/Feature;Lnet/minecraft/world/level/levelgen/feature/configurations/FeatureConfiguration;)V": "Lnet/minecraft/data/worldgen/features/FeatureUtils;m_254977_(Lnet/minecraft/data/worldgen/BootstapContext;Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/world/level/levelgen/feature/Feature;Lnet/minecraft/world/level/levelgen/feature/configurations/FeatureConfiguration;)V"
+    },
+    "net/mcreator/thedullingmixin/LevelTimeOfDayMixin": {
+      "Lnet/minecraft/client/multiplayer/ClientLevel;getTimeOfDay(F)F": "Lnet/minecraft/client/multiplayer/ClientLevel;m_46942_(F)F",
+      "renderSky(Lcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;FLnet/minecraft/client/Camera;ZLjava/lang/Runnable;)V": "Lnet/minecraft/client/renderer/LevelRenderer;m_202423_(Lcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;FLnet/minecraft/client/Camera;ZLjava/lang/Runnable;)V"
+    },
+    "net/mcreator/thedullingmixin/PowderSnowBlockMixin": {
+      "entityInside": "Lnet/minecraft/world/level/block/PowderSnowBlock;m_7892_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/Entity;)V",
+      "canEntityWalkOnPowderSnow": "Lnet/minecraft/world/level/block/PowderSnowBlock;m_154255_(Lnet/minecraft/world/entity/Entity;)Z"
+    },
+    "net/mcreator/thedullingmixin/EntityRisingBlockCollisionMixin": {
+      "collide(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;": "Lnet/minecraft/world/entity/Entity;m_20272_(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;"
+    },
+    "net/mcreator/thedullingmixin/MagmaBlockMixin": {
+      "stepOn": "Lnet/minecraft/world/level/block/MagmaBlock;m_141947_(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/entity/Entity;)V",
+      "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;hasFrostWalker(Lnet/minecraft/world/entity/LivingEntity;)Z": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44938_(Lnet/minecraft/world/entity/LivingEntity;)Z"
+    },
+    "net/mcreator/thedullingmixin/PlayerSweepingStormMixin": {
+      "Lnet/minecraft/world/entity/LivingEntity;hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z": "Lnet/minecraft/world/entity/LivingEntity;m_6469_(Lnet/minecraft/world/damagesource/DamageSource;F)Z",
+      "Lnet/minecraft/world/entity/player/Player;sweepAttack()V": "Lnet/minecraft/world/entity/player/Player;m_36346_()V",
+      "attack(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/world/entity/player/Player;m_5706_(Lnet/minecraft/world/entity/Entity;)V"
+    },
+    "net/mcreator/thedullingmixin/EntityTypeCategoryAccessor": {
+      "category": "f_20536_:Lnet/minecraft/world/entity/MobCategory;"
+    }
+  },
+  "data": {
+    "searge": {
+      "net/mcreator/thedullingmixin/EnchantedEntityRenderDispatcherMixin": {
+        "Lnet/minecraft/client/renderer/entity/EntityRenderer;render(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V": "Lnet/minecraft/client/renderer/entity/EntityRenderer;m_7392_(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V",
+        "render(Lnet/minecraft/world/entity/Entity;DDDFFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V": "Lnet/minecraft/client/renderer/entity/EntityRenderDispatcher;m_114384_(Lnet/minecraft/world/entity/Entity;DDDFFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V"
+      },
+      "net/mcreator/thedullingmixin/LivingEntityExperienceInvoker": {
+        "getExperienceReward": "m_213860_()I"
+      },
+      "net/mcreator/thedullingmixin/TridentItemMixin": {
+        "releaseUsing": "Lnet/minecraft/world/item/TridentItem;m_5551_(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;I)V",
+        "use": "Lnet/minecraft/world/item/TridentItem;m_7203_(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResultHolder;"
+      },
+      "net/mcreator/thedullingmixin/ThrownTridentMixin": {
+        "tick": "Lnet/minecraft/world/entity/projectile/ThrownTrident;m_8119_()V",
+        "onHitEntity": "Lnet/minecraft/world/entity/projectile/ThrownTrident;m_5790_(Lnet/minecraft/world/phys/EntityHitResult;)V"
+      },
+      "net/mcreator/thedullingmixin/EyeOfEnderMixin": {
+        "tick": "Lnet/minecraft/world/entity/projectile/EyeOfEnder;m_8119_()V"
+      },
+      "net/mcreator/thedullingmixin/ItemStackAncientNameMixin": {
+        "getTooltipLines(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/TooltipFlag;)Ljava/util/List;": "Lnet/minecraft/world/item/ItemStack;m_41651_(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/TooltipFlag;)Ljava/util/List;"
+      },
+      "net/mcreator/thedullingmixin/BowItemMixin": {
+        "releaseUsing": "Lnet/minecraft/world/item/BowItem;m_5551_(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;I)V",
+        "Lnet/minecraft/world/item/ItemStack;shrink(I)V": "Lnet/minecraft/world/item/ItemStack;m_41774_(I)V"
+      },
+      "net/mcreator/thedullingmixin/EntityMoveProfilerMixin": {
+        "move": "Lnet/minecraft/world/entity/Entity;m_6478_(Lnet/minecraft/world/entity/MoverType;Lnet/minecraft/world/phys/Vec3;)V"
+      },
+      "net/mcreator/thedullingmixin/ThoriumArrowDamageTypeMixin": {
+        "Lnet/minecraft/world/entity/Entity;hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z": "Lnet/minecraft/world/entity/Entity;m_6469_(Lnet/minecraft/world/damagesource/DamageSource;F)Z",
+        "onHitEntity(Lnet/minecraft/world/phys/EntityHitResult;)V": "Lnet/minecraft/world/entity/projectile/AbstractArrow;m_5790_(Lnet/minecraft/world/phys/EntityHitResult;)V"
+      },
+      "net/mcreator/thedullingmixin/client/DullingVillagerAlwaysShakingMixin": {
+        "isShaking(Lnet/minecraft/world/entity/LivingEntity;)Z": "Lnet/minecraft/client/renderer/entity/LivingEntityRenderer;m_5936_(Lnet/minecraft/world/entity/LivingEntity;)Z"
+      },
+      "net/mcreator/thedullingmixin/ConvalescenceCountsAsMendingMixin": {
+        "getItemEnchantmentLevel(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44843_(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I"
+      },
+      "net/mcreator/thedullingmixin/SharkStriderCountsAsDepthStriderMixin": {
+        "getItemEnchantmentLevel(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44843_(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I"
+      },
+      "net/mcreator/thedullingmixin/FishingHookDullgelMixin": {
+        "Lnet/minecraft/world/level/storage/loot/LootDataManager;getLootTable(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/world/level/storage/loot/LootTable;": "Lnet/minecraft/world/level/storage/loot/LootDataManager;m_278676_(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/world/level/storage/loot/LootTable;",
+        "Lnet/minecraft/server/level/ServerLevel;sendParticles(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I": "Lnet/minecraft/server/level/ServerLevel;m_8767_(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I",
+        "Lnet/minecraft/world/level/Level;playSound(Lnet/minecraft/world/entity/player/Player;DDDLnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V": "Lnet/minecraft/world/level/Level;m_6263_(Lnet/minecraft/world/entity/player/Player;DDDLnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V",
+        "catchingFish(Lnet/minecraft/core/BlockPos;)V": "Lnet/minecraft/world/entity/projectile/FishingHook;m_37145_(Lnet/minecraft/core/BlockPos;)V",
+        "retrieve(Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/entity/projectile/FishingHook;m_37156_(Lnet/minecraft/world/item/ItemStack;)I",
+        "tick": "Lnet/minecraft/world/entity/projectile/FishingHook;m_8119_()V",
+        "Lnet/minecraft/world/level/Level;addParticle(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V": "Lnet/minecraft/world/level/Level;m_7106_(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V",
+        "Lnet/minecraft/world/level/Level;playSound(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/BlockPos;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V": "Lnet/minecraft/world/level/Level;m_5594_(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/BlockPos;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V",
+        "Lnet/minecraft/world/level/material/FluidState;is(Lnet/minecraft/tags/TagKey;)Z": "Lnet/minecraft/world/level/material/FluidState;m_205070_(Lnet/minecraft/tags/TagKey;)Z"
+      },
+      "net/mcreator/thedullingmixin/AbstractArrowMixin": {
+        "onHitBlock": "Lnet/minecraft/world/entity/projectile/AbstractArrow;m_8060_(Lnet/minecraft/world/phys/BlockHitResult;)V",
+        "tick": "Lnet/minecraft/world/entity/projectile/AbstractArrow;m_8119_()V",
+        "onHitEntity": "Lnet/minecraft/world/entity/projectile/AbstractArrow;m_5790_(Lnet/minecraft/world/phys/EntityHitResult;)V"
+      },
+      "net/mcreator/thedullingmixin/LevelChunkMixin": {
+        "setBlockState(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Z)Lnet/minecraft/world/level/block/state/BlockState;": "Lnet/minecraft/world/level/chunk/LevelChunk;m_6978_(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Z)Lnet/minecraft/world/level/block/state/BlockState;"
+      },
+      "net/mcreator/thedullingmixin/EclipsePauseCropGrowthMixin": {
+        "randomTick": "Lnet/minecraft/world/level/block/CropBlock;m_213898_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V"
+      },
+      "net/mcreator/thedullingmixin/BlockMixin": {
+        "popResource(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/item/ItemStack;)V": "Lnet/minecraft/world/level/block/Block;m_49840_(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/item/ItemStack;)V"
+      },
+      "net/mcreator/thedullingmixin/LevelRendererCloudMixin": {
+        "renderClouds": "Lnet/minecraft/client/renderer/LevelRenderer;m_253054_(Lcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;FDDD)V"
+      },
+      "net/mcreator/thedullingmixin/EnchantmentHelperMixin": {
+        "getItemEnchantmentLevel(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44843_(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I",
+        "getRiptide(Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44932_(Lnet/minecraft/world/item/ItemStack;)I",
+        "getFishingLuckBonus(Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44904_(Lnet/minecraft/world/item/ItemStack;)I",
+        "getFishingSpeedBonus(Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44916_(Lnet/minecraft/world/item/ItemStack;)I"
+      },
+      "net/mcreator/thedullingmixin/ServerPlayerGameModeMixin": {
+        "Lnet/minecraft/world/level/block/Block;playerDestroy(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/item/ItemStack;)V": "Lnet/minecraft/world/level/block/Block;m_6240_(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/item/ItemStack;)V",
+        "destroyBlock": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_9280_(Lnet/minecraft/core/BlockPos;)Z"
+      },
+      "net/mcreator/thedullingmixin/CameraMixin": {
+        "setup": "Lnet/minecraft/client/Camera;m_90575_(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/world/entity/Entity;ZZF)V"
+      },
+      "net/mcreator/thedullingmixin/EclipsePauseSaplingGrowthMixin": {
+        "randomTick": "Lnet/minecraft/world/level/block/SaplingBlock;m_213898_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V"
+      },
+      "net/mcreator/thedullingmixin/DullingStatueRendererMixin": {
+        "getRenderType(Lnet/minecraft/world/entity/LivingEntity;ZZZ)Lnet/minecraft/client/renderer/RenderType;": "Lnet/minecraft/client/renderer/entity/LivingEntityRenderer;m_7225_(Lnet/minecraft/world/entity/LivingEntity;ZZZ)Lnet/minecraft/client/renderer/RenderType;",
+        "Lnet/minecraft/client/model/EntityModel;setupAnim(Lnet/minecraft/world/entity/Entity;FFFFF)V": "Lnet/minecraft/client/model/EntityModel;m_6973_(Lnet/minecraft/world/entity/Entity;FFFFF)V",
+        "render(Lnet/minecraft/world/entity/LivingEntity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V": "Lnet/minecraft/client/renderer/entity/LivingEntityRenderer;m_7392_(Lnet/minecraft/world/entity/LivingEntity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V"
+      },
+      "net/mcreator/thedullingmixin/SnowstormBiomeMixin": {
+        "hasPrecipitation": "Lnet/minecraft/world/level/biome/Biome;m_264473_()Z",
+        "shouldFreeze(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)Z": "Lnet/minecraft/world/level/biome/Biome;m_47477_(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)Z",
+        "getFoliageColor": "Lnet/minecraft/world/level/biome/Biome;m_47542_()I",
+        "shouldFreeze(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;Z)Z": "Lnet/minecraft/world/level/biome/Biome;m_47480_(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;Z)Z",
+        "getGrassColor": "Lnet/minecraft/world/level/biome/Biome;m_47464_(DD)I",
+        "getPrecipitationAt": "Lnet/minecraft/world/level/biome/Biome;m_264600_(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/biome/Biome$Precipitation;",
+        "warmEnoughToRain": "Lnet/minecraft/world/level/biome/Biome;m_198906_(Lnet/minecraft/core/BlockPos;)Z",
+        "coldEnoughToSnow": "Lnet/minecraft/world/level/biome/Biome;m_198904_(Lnet/minecraft/core/BlockPos;)Z"
+      },
+      "net/mcreator/thedullingmixin/EntityPigDiscardTraceMixin": {
+        "discard": "Lnet/minecraft/world/entity/Entity;m_146870_()V",
+        "remove": "Lnet/minecraft/world/entity/Entity;m_142687_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V"
+      },
+      "net/mcreator/thedullingmixin/MegaTntPrimedTntMixin": {
+        "explode()V": "Lnet/minecraft/world/entity/item/PrimedTnt;m_32103_()V"
+      },
+      "net/mcreator/thedullingmixin/SavantHelmetDodgeMixin": {
+        "hurt": "Lnet/minecraft/world/entity/LivingEntity;m_6469_(Lnet/minecraft/world/damagesource/DamageSource;F)Z"
+      },
+      "net/mcreator/thedullingmixin/ArmorItemWarmthMixin": {
+        "getDefaultAttributeModifiers": "Lnet/minecraft/world/item/ArmorItem;m_7167_(Lnet/minecraft/world/entity/EquipmentSlot;)Lcom/google/common/collect/Multimap;"
+      },
+      "net/mcreator/thedullingmixin/EnchantmentHelperAbyssalCountsAsAquaMixin": {
+        "getItemEnchantmentLevel(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44843_(Lnet/minecraft/world/item/enchantment/Enchantment;Lnet/minecraft/world/item/ItemStack;)I"
+      },
+      "net/mcreator/thedullingmixin/AbstractArrowAccessor": {
+        "inGroundTime": "f_36704_:I"
+      },
+      "net/mcreator/thedullingmixin/DullingSuppressAmbientSoundsMobMixin": {
+        "playAmbientSound": "Lnet/minecraft/world/entity/Mob;m_8032_()V"
+      },
+      "net/mcreator/thedullingmixin/LevelRendererWeatherAccessor": {
+        "rainSizeX": "f_109451_:[F",
+        "rainSizeZ": "f_109452_:[F"
+      },
+      "net/mcreator/thedullingmixin/MuffledVibrationMixin": {
+        "dampensVibrations": "Lnet/minecraft/world/entity/Entity;m_213854_()Z"
+      },
+      "net/mcreator/thedullingmixin/ConvalescenceEfficiencyMixin": {
+        "repairPlayerItems(Lnet/minecraft/world/entity/player/Player;I)I": "Lnet/minecraft/world/entity/ExperienceOrb;m_147092_(Lnet/minecraft/world/entity/player/Player;I)I"
+      },
+      "net/mcreator/thedullingmixin/EntityGetterRisingBlockCollisionMixin": {
+        "getEntityCollisions(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;": "Lnet/minecraft/world/level/EntityGetter;m_183134_(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;"
+      },
+      "net/mcreator/thedullingmixin/GameRendererProjectionMixin": {
+        "getProjectionMatrix": "Lnet/minecraft/client/renderer/GameRenderer;m_253088_(D)Lorg/joml/Matrix4f;"
+      },
+      "net/mcreator/thedullingmixin/LevelRendererBloodRainMixin": {
+        "renderSnowAndRain(Lnet/minecraft/client/renderer/LightTexture;FDDD)V": "Lnet/minecraft/client/renderer/LevelRenderer;m_109703_(Lnet/minecraft/client/renderer/LightTexture;FDDD)V"
+      },
+      "net/mcreator/thedullingmixin/FishingHookMixin": {
+        "tick": "Lnet/minecraft/world/entity/projectile/FishingHook;m_8119_()V"
+      },
+      "net/mcreator/thedullingmixin/NearestAttackableTargetGoalAccessor": {
+        "targetType": "f_26048_:Ljava/lang/Class;"
+      },
+      "net/mcreator/thedullingmixin/PlangentPickaxeLootMixin": {
+        "getDrops(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/item/ItemStack;)Ljava/util/List;": "Lnet/minecraft/world/level/block/Block;m_49874_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/item/ItemStack;)Ljava/util/List;"
+      },
+      "net/mcreator/thedullingmixin/SpawnEggItemMixin": {
+        "getColor": "Lnet/minecraft/world/item/SpawnEggItem;m_43211_(I)I"
+      },
+      "net/mcreator/thedullingmixin/RenderStateShardAccessor": {
+        "LIGHTMAP": "f_110152_:Lnet/minecraft/client/renderer/RenderStateShard$LightmapStateShard;",
+        "POSITION_COLOR_SHADER": "f_173104_:Lnet/minecraft/client/renderer/RenderStateShard$ShaderStateShard;",
+        "RENDERTYPE_LIGHTNING_SHADER": "f_173091_:Lnet/minecraft/client/renderer/RenderStateShard$ShaderStateShard;",
+        "EQUAL_DEPTH_TEST": "f_110112_:Lnet/minecraft/client/renderer/RenderStateShard$DepthTestStateShard;",
+        "GLINT_TRANSPARENCY": "f_110137_:Lnet/minecraft/client/renderer/RenderStateShard$TransparencyStateShard;",
+        "RENDERTYPE_ENTITY_GLINT_DIRECT_SHADER": "f_173084_:Lnet/minecraft/client/renderer/RenderStateShard$ShaderStateShard;",
+        "COLOR_DEPTH_WRITE": "f_110114_:Lnet/minecraft/client/renderer/RenderStateShard$WriteMaskStateShard;",
+        "LEQUAL_DEPTH_TEST": "f_110113_:Lnet/minecraft/client/renderer/RenderStateShard$DepthTestStateShard;",
+        "OVERLAY": "f_110154_:Lnet/minecraft/client/renderer/RenderStateShard$OverlayStateShard;",
+        "LIGHTNING_TRANSPARENCY": "f_110136_:Lnet/minecraft/client/renderer/RenderStateShard$TransparencyStateShard;",
+        "VIEW_OFFSET_Z_LAYERING": "f_110119_:Lnet/minecraft/client/renderer/RenderStateShard$LayeringStateShard;",
+        "ENTITY_GLINT_TEXTURING": "f_110151_:Lnet/minecraft/client/renderer/RenderStateShard$TexturingStateShard;",
+        "TRANSLUCENT_TRANSPARENCY": "f_110139_:Lnet/minecraft/client/renderer/RenderStateShard$TransparencyStateShard;",
+        "COLOR_WRITE": "f_110115_:Lnet/minecraft/client/renderer/RenderStateShard$WriteMaskStateShard;",
+        "NO_CULL": "f_110110_:Lnet/minecraft/client/renderer/RenderStateShard$CullStateShard;"
+      },
+      "net/mcreator/thedullingmixin/MegaTntTntBlockMixin": {
+        "explode(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)V": "Lnet/minecraft/world/level/block/TntBlock;m_57433_(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)V",
+        "wasExploded(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/Explosion;)V": "Lnet/minecraft/world/level/block/TntBlock;m_7592_(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/Explosion;)V",
+        "explode(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/LivingEntity;)V": "Lnet/minecraft/world/level/block/TntBlock;m_57436_(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/LivingEntity;)V"
+      },
+      "net/mcreator/thedullingmixin/TreeFeaturesMixin": {
+        "bootstrap": "Lnet/minecraft/data/worldgen/features/TreeFeatures;m_255340_(Lnet/minecraft/data/worldgen/BootstapContext;)V",
+        "Lnet/minecraft/data/worldgen/features/FeatureUtils;register(Lnet/minecraft/data/worldgen/BootstapContext;Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/world/level/levelgen/feature/Feature;Lnet/minecraft/world/level/levelgen/feature/configurations/FeatureConfiguration;)V": "Lnet/minecraft/data/worldgen/features/FeatureUtils;m_254977_(Lnet/minecraft/data/worldgen/BootstapContext;Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/world/level/levelgen/feature/Feature;Lnet/minecraft/world/level/levelgen/feature/configurations/FeatureConfiguration;)V"
+      },
+      "net/mcreator/thedullingmixin/LevelTimeOfDayMixin": {
+        "Lnet/minecraft/client/multiplayer/ClientLevel;getTimeOfDay(F)F": "Lnet/minecraft/client/multiplayer/ClientLevel;m_46942_(F)F",
+        "renderSky(Lcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;FLnet/minecraft/client/Camera;ZLjava/lang/Runnable;)V": "Lnet/minecraft/client/renderer/LevelRenderer;m_202423_(Lcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;FLnet/minecraft/client/Camera;ZLjava/lang/Runnable;)V"
+      },
+      "net/mcreator/thedullingmixin/PowderSnowBlockMixin": {
+        "entityInside": "Lnet/minecraft/world/level/block/PowderSnowBlock;m_7892_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/Entity;)V",
+        "canEntityWalkOnPowderSnow": "Lnet/minecraft/world/level/block/PowderSnowBlock;m_154255_(Lnet/minecraft/world/entity/Entity;)Z"
+      },
+      "net/mcreator/thedullingmixin/EntityRisingBlockCollisionMixin": {
+        "collide(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;": "Lnet/minecraft/world/entity/Entity;m_20272_(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;"
+      },
+      "net/mcreator/thedullingmixin/MagmaBlockMixin": {
+        "stepOn": "Lnet/minecraft/world/level/block/MagmaBlock;m_141947_(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/entity/Entity;)V",
+        "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;hasFrostWalker(Lnet/minecraft/world/entity/LivingEntity;)Z": "Lnet/minecraft/world/item/enchantment/EnchantmentHelper;m_44938_(Lnet/minecraft/world/entity/LivingEntity;)Z"
+      },
+      "net/mcreator/thedullingmixin/PlayerSweepingStormMixin": {
+        "Lnet/minecraft/world/entity/LivingEntity;hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z": "Lnet/minecraft/world/entity/LivingEntity;m_6469_(Lnet/minecraft/world/damagesource/DamageSource;F)Z",
+        "Lnet/minecraft/world/entity/player/Player;sweepAttack()V": "Lnet/minecraft/world/entity/player/Player;m_36346_()V",
+        "attack(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/world/entity/player/Player;m_5706_(Lnet/minecraft/world/entity/Entity;)V"
+      },
+      "net/mcreator/thedullingmixin/EntityTypeCategoryAccessor": {
+        "category": "f_20536_:Lnet/minecraft/world/entity/MobCategory;"
+      }
+    }
+  }
+}

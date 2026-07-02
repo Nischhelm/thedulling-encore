@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:diamond_ancient_dullstone",
+    "thedulling:interstone_redstone_ore",
+    "thedulling:interstone_gold_ore",
+    "thedulling:interstone_thorium_ore",
+    "thedulling:interstone_diamond_ore",
+    "thedulling:thorium_ore",
+    "thedulling:rich_emerald_ore",
+    "thedulling:rich_redstone_ore",
+    "thedulling:rich_diamond_ore",
+    "thedulling:rich_gold_ore",
+    "thedulling:dullnode"
+  ]
+}

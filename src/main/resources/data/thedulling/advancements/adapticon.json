@@ -1,0 +1,23 @@
+{
+  "parent": "thedulling:big_booty",
+  "display": {
+    "icon": { "item": "thedulling:the_adapticon_spawn_egg" },
+    "title": { "text": "We're just getting started..." },
+    "description": { "text": "You won, Right? Right?!" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "killed_adapticon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": { "type": "thedulling:the_adapticon" }
+      }
+    }
+  },
+  "requirements": [
+    ["killed_adapticon"]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/pressure_plate_up",
+  "textures": {
+    "particle": "thedulling:block/hi_planks",
+    "texture": "thedulling:block/hi_planks"
+  },
+  "render_type": "solid"
+}

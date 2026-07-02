@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:savage_skeleton",
+    "skeleton",
+    "skeleton_horse",
+    "wither_skeleton",
+    "thedulling:boneling",
+    "thedulling:deepwraith",
+    "thedulling:dark_cauldron",
+    "thedulling:the_silence",
+    "thedulling:swarmer"
+  ]
+}

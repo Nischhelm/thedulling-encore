@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/bludstonenaked",
+    "up": "thedulling:block/bludstonenaked",
+    "north": "thedulling:block/bludstonenaked",
+    "east": "thedulling:block/bludstonenaked",
+    "south": "thedulling:block/bludstonenaked",
+    "west": "thedulling:block/bludstonenaked",
+    "particle": "thedulling:block/bludstonenaked"
+  },
+  "render_type": "solid"
+}

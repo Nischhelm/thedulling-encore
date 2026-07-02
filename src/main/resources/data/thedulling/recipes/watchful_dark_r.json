@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:chiseled_darkslate"
+    }
+  },
+  "result": {
+    "item": "thedulling:watchful_darkslate",
+    "count": 4
+  }
+}

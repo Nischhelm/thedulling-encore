@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "b b",
+    "b b"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:energy_pearl"
+    },
+    "b": {
+      "item": "thedulling:thulite_shard"
+    }
+  },
+  "result": {
+    "item": "thedulling:thulite_boots",
+    "count": 1
+  }
+}

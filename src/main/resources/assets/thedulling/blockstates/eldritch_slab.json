@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "thedulling:block/eldritch_slab"
+    },
+    "type=top": {
+      "model": "thedulling:block/eldritch_slab_top"
+    },
+    "type=double": {
+      "model": "thedulling:block/eldritch_slab_full"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/theolithtop",
+    "up": "thedulling:block/theolithtop",
+    "north": "thedulling:block/theolithtop",
+    "east": "thedulling:block/theolithtop",
+    "south": "thedulling:block/theolithtop",
+    "west": "thedulling:block/theolithtop",
+    "particle": "thedulling:block/theolithtop"
+  },
+  "render_type": "solid"
+}

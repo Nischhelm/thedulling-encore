@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "thedulling:forgotten_upgrade_template"
+  },
+  "base": {
+    "item": "thedulling:rod_of_earth"
+  },
+  "addition": {
+    "item": "thedulling:dullwark_core"
+  },
+  "result": {
+    "item": "thedulling:rod_of_mountains"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "thedulling:block/spirestone",
+    "bottom": "thedulling:block/spirestone",
+    "top": "thedulling:block/spirestone",
+    "side": "thedulling:block/spirestone"
+  },
+  "render_type": "solid"
+}

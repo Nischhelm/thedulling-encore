@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "thedulling:block/eldritchplanks",
+    "bottom": "thedulling:block/eldritchplanks",
+    "top": "thedulling:block/eldritchplanks",
+    "side": "thedulling:block/eldritchplanks"
+  },
+  "render_type": "solid"
+}

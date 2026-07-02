@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " aa",
+    " bc",
+    "dc "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:bone"
+    },
+    "b": {
+      "item": "thedulling:flesh_apple"
+    },
+    "c": {
+      "item": "thedulling:starstricken_flesh"
+    },
+    "d": {
+      "item": "thedulling:gaze_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:bloodletter",
+    "count": 1
+  }
+}

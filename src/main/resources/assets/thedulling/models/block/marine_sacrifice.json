@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/marinesacrifice",
+    "up": "thedulling:block/marinesacrifice",
+    "north": "thedulling:block/marinesacrifice",
+    "east": "thedulling:block/marinesacrifice",
+    "south": "thedulling:block/marinesacrifice",
+    "west": "thedulling:block/marinesacrifice",
+    "particle": "thedulling:block/marinesacrifice"
+  },
+  "render_type": "solid"
+}

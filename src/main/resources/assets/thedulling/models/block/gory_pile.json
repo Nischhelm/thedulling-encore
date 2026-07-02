@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/gorepile",
+    "up": "thedulling:block/gorepile",
+    "north": "thedulling:block/gorepile",
+    "east": "thedulling:block/gorepile",
+    "south": "thedulling:block/gorepile",
+    "west": "thedulling:block/gorepile",
+    "particle": "thedulling:block/gorepile"
+  },
+  "render_type": "solid"
+}

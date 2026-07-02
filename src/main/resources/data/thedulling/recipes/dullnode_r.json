@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:remains"
+    },
+    "b": {
+      "item": "thedulling:node_core"
+    }
+  },
+  "result": {
+    "item": "thedulling:dullnode",
+    "count": 1
+  }
+}

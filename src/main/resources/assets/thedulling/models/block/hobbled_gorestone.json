@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/hobble",
+    "up": "thedulling:block/hobble",
+    "north": "thedulling:block/hobble",
+    "east": "thedulling:block/hobble",
+    "south": "thedulling:block/hobble",
+    "west": "thedulling:block/hobble",
+    "particle": "thedulling:block/hobble"
+  },
+  "render_type": "solid"
+}

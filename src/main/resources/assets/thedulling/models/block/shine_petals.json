@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "thedulling:block/shine_petals",
+    "particle": "thedulling:block/shine_petals"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a a",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:plangent_shard"
+    },
+    "b": {
+      "item": "thedulling:dullspore"
+    },
+    "c": {
+      "item": "thedulling:zealot_core"
+    }
+  },
+  "result": {
+    "item": "thedulling:enlightenment_armor_chestplate",
+    "count": 1
+  }
+}

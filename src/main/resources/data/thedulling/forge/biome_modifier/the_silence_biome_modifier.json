@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "thedulling:lost_expanse",
+    "thedulling:shattered_crags",
+    "thedulling:forlorn_growth"
+  ],
+  "spawners": {
+    "type": "thedulling:the_silence",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:corner_dullstone"
+    }
+  },
+  "result": {
+    "item": "thedulling:watchful_corner_dullstone",
+    "count": 4
+  }
+}

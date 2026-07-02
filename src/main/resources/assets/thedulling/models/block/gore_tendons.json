@@ -1,0 +1,8 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "thedulling:block/goregrowths",
+    "particle": "thedulling:block/goregrowths"
+  },
+  "render_type": "cutout"
+}

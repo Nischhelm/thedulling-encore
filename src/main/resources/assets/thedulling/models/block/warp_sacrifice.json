@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/warpsacrifice",
+    "up": "thedulling:block/warpsacrifice",
+    "north": "thedulling:block/warpsacrifice",
+    "east": "thedulling:block/warpsacrifice",
+    "south": "thedulling:block/warpsacrifice",
+    "west": "thedulling:block/warpsacrifice",
+    "particle": "thedulling:block/warpsacrifice"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:polished_bloomstone"
+    }
+  },
+  "result": {
+    "item": "thedulling:bloomstone_pillar",
+    "count": 2
+  }
+}

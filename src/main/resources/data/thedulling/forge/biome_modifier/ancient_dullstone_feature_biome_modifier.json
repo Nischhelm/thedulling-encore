@@ -1,0 +1,19 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "frozen_ocean",
+    "frozen_peaks",
+    "frozen_river",
+    "ice_spikes",
+    "jagged_peaks",
+    "snowy_slopes",
+    "snowy_beach",
+    "snowy_plains",
+    "snowy_taiga",
+    "stony_peaks",
+    "windswept_gravelly_hills",
+    "windswept_hills"
+  ],
+  "features": "thedulling:ancient_dullstone_feature",
+  "step": "underground_ores"
+}

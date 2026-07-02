@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:glass_bottle"
+    },
+    "b": {
+      "item": "thedulling:catalyzer_core"
+    }
+  },
+  "result": {
+    "item": "minecraft:experience_bottle",
+    "count": 8
+  }
+}

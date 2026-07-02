@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dullstone_bricks"
+    },
+    "b": {
+      "item": "minecraft:clay_ball"
+    },
+    "c": {
+      "item": "minecraft:glow_ink_sac"
+    },
+    "d": {
+      "item": "thedulling:marine_lantern"
+    }
+  },
+  "result": {
+    "item": "thedulling:marine_sacrifice",
+    "count": 1
+  }
+}

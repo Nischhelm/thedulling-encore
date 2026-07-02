@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/watchfulbricks",
+    "up": "thedulling:block/watchfulbricks",
+    "north": "thedulling:block/watchfulbricks",
+    "east": "thedulling:block/watchfulbricks",
+    "south": "thedulling:block/watchfulbricks",
+    "west": "thedulling:block/watchfulbricks",
+    "particle": "thedulling:block/watchfulbricks"
+  },
+  "render_type": "solid"
+}

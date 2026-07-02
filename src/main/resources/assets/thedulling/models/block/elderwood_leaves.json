@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "thedulling:block/elderwoodleaves",
+    "particle": "thedulling:block/elderwoodleaves"
+  }
+}

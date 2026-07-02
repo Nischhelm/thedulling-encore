@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:starstricken_flesh"
+    },
+    "b": {
+      "tag": "thedulling:anyritual"
+    }
+  },
+  "result": {
+    "item": "thedulling:fleshkin_ritual",
+    "count": 1
+  }
+}

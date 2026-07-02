@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/rhizon2",
+    "up": "thedulling:block/rhizon2",
+    "north": "thedulling:block/rhizon3",
+    "east": "thedulling:block/rhizon3",
+    "south": "thedulling:block/rhizon3",
+    "west": "thedulling:block/rhizon3",
+    "particle": "thedulling:block/rhizon2"
+  },
+  "render_type": "solid"
+}

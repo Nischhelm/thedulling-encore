@@ -1,0 +1,20 @@
+{
+  "multipart": [
+    {
+      "apply": { "model": "thedulling:block/dullfire" }
+    },
+
+    {
+      "apply": { "model": "thedulling:block/dullfire_side" }
+    },
+    {
+      "apply": { "model": "thedulling:block/dullfire_side", "y": 90 }
+    },
+    {
+      "apply": { "model": "thedulling:block/dullfire_side", "y": 180 }
+    },
+    {
+      "apply": { "model": "thedulling:block/dullfire_side", "y": 270 }
+    }
+  ]
+}

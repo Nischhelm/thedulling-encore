@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/wtaer",
+    "up": "thedulling:block/wtaer",
+    "north": "thedulling:block/wtaer",
+    "east": "thedulling:block/wtaer",
+    "south": "thedulling:block/wtaer",
+    "west": "thedulling:block/wtaer",
+    "particle": "thedulling:block/wtaer"
+  },
+  "render_type": "cutout"
+}

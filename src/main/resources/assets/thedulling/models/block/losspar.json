@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/feldspar",
+    "up": "thedulling:block/feldspar",
+    "north": "thedulling:block/feldspar",
+    "east": "thedulling:block/feldspar",
+    "south": "thedulling:block/feldspar",
+    "west": "thedulling:block/feldspar",
+    "particle": "thedulling:block/feldspar"
+  },
+  "render_type": "solid"
+}

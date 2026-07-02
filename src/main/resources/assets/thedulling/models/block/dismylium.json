@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/blackdirt",
+    "up": "thedulling:block/corrupted_grass_block_top",
+    "north": "thedulling:block/corrupted_grass_block1",
+    "east": "thedulling:block/corrupted_grass_block1",
+    "south": "thedulling:block/corrupted_grass_block1",
+    "west": "thedulling:block/corrupted_grass_block1",
+    "particle": "thedulling:block/blackdirt"
+  },
+  "render_type": "solid"
+}

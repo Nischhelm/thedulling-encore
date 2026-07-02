@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "thedulling:the_heart_of_the_dulling",
+    "thedulling:blooming_dulling"
+  ],
+  "features": "thedulling:stored_nutrients",
+  "step": "underground_ores"
+}

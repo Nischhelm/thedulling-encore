@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/harvestingsacrifice",
+    "up": "thedulling:block/harvestingsacrifice",
+    "north": "thedulling:block/harvestingsacrifice",
+    "east": "thedulling:block/harvestingsacrifice",
+    "south": "thedulling:block/harvestingsacrifice",
+    "west": "thedulling:block/harvestingsacrifice",
+    "particle": "thedulling:block/harvestingsacrifice"
+  },
+  "render_type": "solid"
+}

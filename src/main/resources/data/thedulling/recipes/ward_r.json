@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:radiant_alloy"
+    },
+    "b": {
+      "item": "thedulling:ancient_cogwheel"
+    },
+    "c": {
+      "item": "thedulling:node_core"
+    }
+  },
+  "result": {
+    "item": "thedulling:radiant_ward",
+    "count": 1
+  }
+}

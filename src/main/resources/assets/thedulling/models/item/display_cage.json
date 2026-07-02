@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "thedulling:item/evilcageitem"
+  },
+  "render_type": "translucent"
+}

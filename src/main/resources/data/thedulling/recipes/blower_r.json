@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "cec"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:iron_ingot"
+    },
+    "b": {
+      "item": "thedulling:ancient_cogwheel"
+    },
+    "c": {
+      "item": "minecraft:cobblestone"
+    },
+    "d": {
+      "item": "thedulling:raw_olivine"
+    },
+    "e": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "thedulling:blower_fan",
+    "count": 1
+  }
+}

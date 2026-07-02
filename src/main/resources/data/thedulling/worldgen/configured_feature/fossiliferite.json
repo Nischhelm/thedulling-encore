@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 16,
+    "discard_chance_on_air_exposure": 0,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "tag_match",
+          "tag": "stone_ore_replaceables"
+        },
+        "state": {
+          "Name": "thedulling:fossiliferite"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "thedulling:interstone"
+          }
+        },
+        "state": {
+          "Name": "thedulling:fossiliferite"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "thedulling:barren_sand"
+          }
+        },
+        "state": {
+          "Name": "thedulling:fossiliferite"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/interstonecoal",
+    "up": "thedulling:block/interstonecoal",
+    "north": "thedulling:block/interstonecoal",
+    "east": "thedulling:block/interstonecoal",
+    "south": "thedulling:block/interstonecoal",
+    "west": "thedulling:block/interstonecoal",
+    "particle": "thedulling:block/interstonecoal"
+  },
+  "render_type": "solid"
+}

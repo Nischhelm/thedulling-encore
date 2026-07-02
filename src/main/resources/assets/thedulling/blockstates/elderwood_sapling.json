@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "thedulling:block/elderwood_sapling"
+    },
+    "stage=1": {
+      "model": "thedulling:block/elderwood_sapling"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:apostle",
+    "thedulling:shambler",
+    "thedulling:shambling",
+    "thedulling:watchful_shambler",
+    "thedulling:dullhover",
+    "thedulling:gaze",
+    "thedulling:prophet",
+    "thedulling:protector",
+    "thedulling:driller"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/olivineore",
+    "up": "thedulling:block/olivineore",
+    "north": "thedulling:block/olivineore",
+    "east": "thedulling:block/olivineore",
+    "south": "thedulling:block/olivineore",
+    "west": "thedulling:block/olivineore",
+    "particle": "thedulling:block/olivineore"
+  },
+  "render_type": "solid"
+}

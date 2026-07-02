@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/thoriumore",
+    "up": "thedulling:block/thoriumore",
+    "north": "thedulling:block/thoriumore",
+    "east": "thedulling:block/thoriumore",
+    "south": "thedulling:block/thoriumore",
+    "west": "thedulling:block/thoriumore",
+    "particle": "thedulling:block/thoriumore"
+  },
+  "render_type": "solid"
+}

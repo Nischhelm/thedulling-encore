@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/elderwoodlogtop1",
+    "up": "thedulling:block/elderwoodlogtop1",
+    "north": "thedulling:block/elderwood_log",
+    "east": "thedulling:block/elderwood_log",
+    "south": "thedulling:block/elderwood_log",
+    "west": "thedulling:block/elderwood_log",
+    "particle": "thedulling:block/elderwoodlogtop1"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/pressure_plate_down",
+  "textures": {
+    "particle": "thedulling:block/eldritchplanks",
+    "texture": "thedulling:block/eldritchplanks"
+  },
+  "render_type": "solid"
+}

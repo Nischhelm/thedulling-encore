@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "thedulling:forgotten_upgrade_template"
+  },
+  "base": {
+    "item": "minecraft:shield"
+  },
+  "addition": {
+    "item": "thedulling:abbot_core"
+  },
+  "result": {
+    "item": "thedulling:abbot_shield"
+  }
+}

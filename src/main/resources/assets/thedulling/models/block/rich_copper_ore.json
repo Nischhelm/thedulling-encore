@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/dwarvencopper",
+    "up": "thedulling:block/dwarvencopper",
+    "north": "thedulling:block/dwarvencopper",
+    "east": "thedulling:block/dwarvencopper",
+    "south": "thedulling:block/dwarvencopper",
+    "west": "thedulling:block/dwarvencopper",
+    "particle": "thedulling:block/dwarvencopper"
+  },
+  "render_type": "solid"
+}

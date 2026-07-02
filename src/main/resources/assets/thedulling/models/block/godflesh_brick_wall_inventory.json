@@ -1,0 +1,8 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "thedulling:block/bludbricks",
+    "particle": "thedulling:block/bludbricks"
+  },
+  "render_type": "solid"
+}

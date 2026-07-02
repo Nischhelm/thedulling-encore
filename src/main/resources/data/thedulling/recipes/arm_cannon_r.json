@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    "bac"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:gaze_rod"
+    },
+    "b": {
+      "item": "thedulling:eviscerator_core"
+    },
+    "c": {
+      "item": "thedulling:oblivion_power_cell"
+    }
+  },
+  "result": {
+    "item": "thedulling:arm_cannon",
+    "count": 1
+  }
+}

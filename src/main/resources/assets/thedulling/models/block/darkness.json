@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/empty_moon",
+    "up": "thedulling:block/empty_moon",
+    "north": "thedulling:block/empty_moon",
+    "east": "thedulling:block/empty_moon",
+    "south": "thedulling:block/empty_moon",
+    "west": "thedulling:block/empty_moon",
+    "particle": "thedulling:block/empty_moon"
+  },
+  "render_type": "solid"
+}

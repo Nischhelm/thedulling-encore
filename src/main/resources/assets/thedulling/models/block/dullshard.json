@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "thedulling:block/dullshard",
+    "particle": "thedulling:block/dullshard"
+  },
+  "render_type": "cutout"
+}

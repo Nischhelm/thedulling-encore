@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "thedulling:block/wyrd_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "thedulling:block/wyrd_log"
+    },
+    "axis=z": {
+      "model": "thedulling:block/wyrd_log",
+      "x": 90
+    }
+  }
+}

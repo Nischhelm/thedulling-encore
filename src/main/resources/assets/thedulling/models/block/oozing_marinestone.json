@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/oozingmarinestonenice",
+    "up": "thedulling:block/oozingmarinestonenice",
+    "north": "thedulling:block/oozingmarinestonenice",
+    "east": "thedulling:block/oozingmarinestonenice",
+    "south": "thedulling:block/oozingmarinestonenice",
+    "west": "thedulling:block/oozingmarinestonenice",
+    "particle": "thedulling:block/oozingmarinestonenice"
+  },
+  "render_type": "solid"
+}

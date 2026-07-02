@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "thedulling:forgotten_upgrade_template"
+  },
+  "base": {
+    "item": "thedulling:dullplate_armor_leggings"
+  },
+  "addition": {
+    "item": "thedulling:preacher_core"
+  },
+  "result": {
+    "item": "thedulling:preaching_leggings"
+  }
+}

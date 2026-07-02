@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:mana_springs",
+  "features": "thedulling:shine_petals_f",
+  "step": "underground_decoration"
+}

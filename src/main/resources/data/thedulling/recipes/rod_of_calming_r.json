@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    " ca",
+    "c  "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:salacian_scale"
+    },
+    "b": {
+      "item": "thedulling:radiant_alloy"
+    },
+    "c": {
+      "item": "thedulling:elderwood_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:rodofcalming",
+    "count": 1
+  }
+}

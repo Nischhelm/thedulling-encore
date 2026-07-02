@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:cursed_damage",
+    "thedulling:fusion_damage",
+    "thedulling:sawblade_damage",
+    "thedulling:angelic_damage",
+    "thedulling:meteor_damage",
+    "thedulling:hypernova_damage",
+    "thedulling:torture_damage",
+    "thedulling:solar_damage",
+    "thedulling:electron_damage",
+    "thedulling:shredderdamage",
+    "thedulling:universe_damage"
+  ]
+}

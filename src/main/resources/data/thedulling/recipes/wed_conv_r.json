@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:watchful_endullstone_bricks"
+    }
+  },
+  "result": {
+    "item": "thedulling:endullstone_bricks",
+    "count": 1
+  }
+}

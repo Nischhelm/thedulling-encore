@@ -1,0 +1,57 @@
+{
+  "variants": {
+    "face=floor,facing=north": {
+      "model": "thedulling:block/thulite_growth"
+    },
+    "face=floor,facing=east": {
+      "model": "thedulling:block/thulite_growth",
+      "y": 90
+    },
+    "face=floor,facing=south": {
+      "model": "thedulling:block/thulite_growth",
+      "y": 180
+    },
+    "face=floor,facing=west": {
+      "model": "thedulling:block/thulite_growth",
+      "y": 270
+    },
+    "face=wall,facing=north": {
+      "model": "thedulling:block/thulite_growth",
+      "x": 90
+    },
+    "face=wall,facing=east": {
+      "model": "thedulling:block/thulite_growth",
+      "x": 90,
+      "y": 90
+    },
+    "face=wall,facing=south": {
+      "model": "thedulling:block/thulite_growth",
+      "x": 90,
+      "y": 180
+    },
+    "face=wall,facing=west": {
+      "model": "thedulling:block/thulite_growth",
+      "x": 90,
+      "y": 270
+    },
+    "face=ceiling,facing=north": {
+      "model": "thedulling:block/thulite_growth",
+      "x": 180,
+      "y": 180
+    },
+    "face=ceiling,facing=east": {
+      "model": "thedulling:block/thulite_growth",
+      "x": 180,
+      "y": 270
+    },
+    "face=ceiling,facing=south": {
+      "model": "thedulling:block/thulite_growth",
+      "x": 180
+    },
+    "face=ceiling,facing=west": {
+      "model": "thedulling:block/thulite_growth",
+      "x": 180,
+      "y": 90
+    }
+  }
+}

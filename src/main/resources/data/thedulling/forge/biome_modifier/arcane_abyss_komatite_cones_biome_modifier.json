@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:arcane_abyss",
+  "features": "thedulling:arcane_abyss_komatite_cones",
+  "step": "lakes"
+}

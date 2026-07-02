@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/warriorsacrifice",
+    "up": "thedulling:block/warriorsacrifice",
+    "north": "thedulling:block/warriorsacrifice",
+    "east": "thedulling:block/warriorsacrifice",
+    "south": "thedulling:block/warriorsacrifice",
+    "west": "thedulling:block/warriorsacrifice",
+    "particle": "thedulling:block/warriorsacrifice"
+  },
+  "render_type": "solid"
+}

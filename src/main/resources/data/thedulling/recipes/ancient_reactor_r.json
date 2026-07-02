@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dullstone_bricks"
+    },
+    "b": {
+      "item": "thedulling:catalyst"
+    },
+    "c": {
+      "item": "thedulling:stain_fragment"
+    }
+  },
+  "result": {
+    "item": "thedulling:ancient_reactor",
+    "count": 1
+  }
+}

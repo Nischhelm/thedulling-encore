@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/carmineore",
+    "up": "thedulling:block/carmineore",
+    "north": "thedulling:block/carmineore",
+    "east": "thedulling:block/carmineore",
+    "south": "thedulling:block/carmineore",
+    "west": "thedulling:block/carmineore",
+    "particle": "thedulling:block/carmineore"
+  },
+  "render_type": "solid"
+}

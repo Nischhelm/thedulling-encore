@@ -1,0 +1,9 @@
+{
+  "parent": "thedulling:custom/mourning_turnip",
+  "textures": {
+    "all": "thedulling:block/corrupted_turnip",
+    "particle": "thedulling:block/corrupted_turnip",
+    "5": "thedulling:block/corrupted_turnip"
+  },
+  "render_type": "cutout_mipped"
+}

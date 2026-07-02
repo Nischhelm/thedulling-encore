@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    " ca",
+    "c  "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:diamond"
+    },
+    "b": {
+      "item": "thedulling:rod_of_necromancy"
+    },
+    "c": {
+      "item": "thedulling:savage_bone"
+    }
+  },
+  "result": {
+    "item": "thedulling:savage_rod_of_necromancy",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:bishop",
+    "thedulling:butcher",
+    "thedulling:choir",
+    "thedulling:conformist",
+    "thedulling:driller",
+    "thedulling:dullgunner",
+    "thedulling:endullman",
+    "thedulling:gospeler",
+    "thedulling:grasper",
+    "thedulling:hexringer",
+    "thedulling:hulking_abbot",
+    "thedulling:injector",
+    "thedulling:plaguer",
+    "thedulling:reverend",
+    "thedulling:roller",
+    "thedulling:runner",
+    "thedulling:sculk_disciple",
+    "thedulling:shambler",
+    "thedulling:shambling",
+    "thedulling:snatcher",
+    "thedulling:stalker",
+    "thedulling:watchful_shambler"
+  ]
+}

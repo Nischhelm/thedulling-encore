@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "bab",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:radiant_alloy"
+    },
+    "b": {
+      "item": "thedulling:condemned_soul"
+    }
+  },
+  "result": {
+    "item": "thedulling:spectral_chestplate",
+    "count": 1
+  }
+}

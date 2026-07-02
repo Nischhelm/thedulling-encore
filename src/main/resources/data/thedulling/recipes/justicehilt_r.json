@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab ",
+    "bcb",
+    "dba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:stain_fragment"
+    },
+    "b": {
+      "item": "thedulling:divine_crystal"
+    },
+    "c": {
+      "item": "thedulling:celestial_diamond"
+    },
+    "d": {
+      "item": "thedulling:gaze_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:justice_hilt",
+    "count": 1
+  }
+}

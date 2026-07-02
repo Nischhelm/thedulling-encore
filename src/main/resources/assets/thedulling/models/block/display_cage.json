@@ -1,0 +1,9 @@
+{
+  "parent": "thedulling:custom/evilcage",
+  "textures": {
+    "all": "thedulling:block/evilcagetexture1",
+    "particle": "thedulling:block/evilcagetexture1",
+    "0": "thedulling:block/evilcagetexture1"
+  },
+  "render_type": "cutout"
+}

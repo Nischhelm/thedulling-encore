@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:gorescape",
+  "features": "thedulling:gorescape_surface_variant_placed",
+  "step": "underground_decoration"
+}

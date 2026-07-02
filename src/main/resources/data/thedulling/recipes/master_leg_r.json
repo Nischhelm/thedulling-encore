@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "b b",
+    "b b"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:divine_crystal"
+    },
+    "b": {
+      "item": "thedulling:stain_fragment"
+    }
+  },
+  "result": {
+    "item": "thedulling:master_leggings",
+    "count": 1
+  }
+}

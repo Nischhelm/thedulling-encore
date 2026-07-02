@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "thedulling:block/display_cage"
+    },
+    "facing=east": {
+      "model": "thedulling:block/display_cage",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "thedulling:block/display_cage",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "thedulling:block/display_cage",
+      "y": 270
+    }
+  }
+}

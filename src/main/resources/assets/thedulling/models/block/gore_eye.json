@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "thedulling:block/gore_eye",
+    "particle": "thedulling:block/gore_eye"
+  },
+  "render_type": "cutout"
+}

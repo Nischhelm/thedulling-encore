@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:ancient_dullstone"
+    }
+  },
+  "result": {
+    "item": "thedulling:ancient_dullstone_bricks",
+    "count": 4
+  }
+}

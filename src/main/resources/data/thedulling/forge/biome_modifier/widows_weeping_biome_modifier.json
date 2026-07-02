@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "thedulling:forlorn_growth",
+    "thedulling:shattered_crags",
+    "thedulling:arcane_abyss",
+    "thedulling:lost_dulling"
+  ],
+  "features": "thedulling:widows_weeping",
+  "step": "vegetal_decoration"
+}

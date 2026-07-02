@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "thedulling:block/lost_interfold_portal_ew"
+    },
+    "axis=x": {
+      "model": "thedulling:block/lost_interfold_portal_ns"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:driller",
+    "thedulling:gospeler",
+    "thedulling:destroyer",
+    "thedulling:colossus",
+    "thedulling:demigod",
+    "thedulling:roller",
+    "thedulling:sculk_disciple",
+    "thedulling:snatcher",
+    "thedulling:collector",
+    "thedulling:great_devourer",
+    "thedulling:crusher",
+    "thedulling:the_adapticon",
+    "thedulling:judgement",
+    "thedulling:bone_hoarder",
+    "thedulling:sepulchre_anchorite",
+    "thedulling:stargazer_anchorite",
+    "thedulling:ker",
+    "thedulling:keres_leader",
+    "thedulling:catalyzer",
+    "thedulling:kaiser",
+    "thedulling:archon",
+    "thedulling:chronomancer"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " aa",
+    "aaa",
+    "aa "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dense_copper_ingot"
+    }
+  },
+  "result": {
+    "item": "thedulling:ultra_dense_copper_ingot",
+    "count": 1
+  }
+}

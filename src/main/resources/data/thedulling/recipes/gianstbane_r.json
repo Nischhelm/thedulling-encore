@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "ade",
+    " d "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:sacred_bronze_ingot"
+    },
+    "b": {
+      "item": "thedulling:catalyst"
+    },
+    "c": {
+      "item": "thedulling:flesh_apple"
+    },
+    "d": {
+      "item": "thedulling:shadow_steel"
+    },
+    "e": {
+      "item": "thedulling:ancient_cogwheel"
+    }
+  },
+  "result": {
+    "item": "thedulling:giantsbane",
+    "count": 1
+  }
+}

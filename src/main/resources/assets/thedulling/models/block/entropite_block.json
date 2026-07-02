@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/entropite",
+    "up": "thedulling:block/entropite",
+    "north": "thedulling:block/entropite",
+    "east": "thedulling:block/entropite",
+    "south": "thedulling:block/entropite",
+    "west": "thedulling:block/entropite",
+    "particle": "thedulling:block/entropite"
+  },
+  "render_type": "solid"
+}

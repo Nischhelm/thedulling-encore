@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "thedulling:forlorn_growth",
+    "thedulling:gorescape",
+    "thedulling:lost_dulling",
+    "thedulling:lost_expanse",
+    "ice_spikes"
+  ],
+  "features": "thedulling:black_ice_block",
+  "step": "underground_ores"
+}

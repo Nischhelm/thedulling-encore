@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/revealingsacrifice",
+    "up": "thedulling:block/revealingsacrifice",
+    "north": "thedulling:block/revealingsacrifice",
+    "east": "thedulling:block/revealingsacrifice",
+    "south": "thedulling:block/revealingsacrifice",
+    "west": "thedulling:block/revealingsacrifice",
+    "particle": "thedulling:block/revealingsacrifice"
+  },
+  "render_type": "solid"
+}

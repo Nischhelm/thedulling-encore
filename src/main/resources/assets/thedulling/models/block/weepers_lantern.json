@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/darkslatelantern",
+    "up": "thedulling:block/darkslatelantern",
+    "north": "thedulling:block/darkslatelantern",
+    "east": "thedulling:block/darkslatelantern",
+    "south": "thedulling:block/darkslatelantern",
+    "west": "thedulling:block/darkslatelantern",
+    "particle": "thedulling:block/darkslatelantern"
+  },
+  "render_type": "solid"
+}

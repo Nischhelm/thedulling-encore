@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "thedulling:lost_dulling",
+    "thedulling:the_heart_of_the_dulling"
+  ],
+  "spawners": {
+    "type": "thedulling:dullgunner",
+    "weight": 18,
+    "minCount": 1,
+    "maxCount": 4
+  }
+}

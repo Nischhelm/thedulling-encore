@@ -1,0 +1,49 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 256,
+				"texture_height": 256,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "frontbody",
+					"pivot": [0, 8, -16],
+					"cubes": [
+						{"origin": [-8, 0, -23], "size": [16, 2, 14], "uv": [60, 32]},
+						{"origin": [-8, 2, -23], "size": [2, 12, 14], "uv": [32, 92]},
+						{"origin": [6, 2, -23], "size": [2, 12, 14], "uv": [0, 106]},
+						{"origin": [7, 6, -21], "size": [14, 4, 10], "uv": [0, 64]},
+						{"origin": [-21, 6, -21], "size": [14, 4, 10], "uv": [64, 0]},
+						{"origin": [-8, 14, -23], "size": [16, 2, 14], "uv": [60, 48]}
+					]
+				},
+				{
+					"name": "middlebody",
+					"pivot": [0, 8, 0],
+					"cubes": [
+						{"origin": [-9, -1, -7], "size": [18, 2, 14], "uv": [0, 0]},
+						{"origin": [-9, 1, -7], "size": [2, 14, 14], "uv": [48, 64]},
+						{"origin": [7, 1, -7], "size": [2, 14, 14], "uv": [0, 78]},
+						{"origin": [-9, 15, -7], "size": [18, 2, 14], "uv": [0, 16]}
+					]
+				},
+				{
+					"name": "backbody",
+					"pivot": [0, 8, 16],
+					"cubes": [
+						{"origin": [-8, 0, 9], "size": [16, 2, 14], "uv": [0, 32]},
+						{"origin": [-8, 2, 9], "size": [2, 12, 14], "uv": [80, 64]},
+						{"origin": [6, 2, 9], "size": [2, 12, 14], "uv": [80, 90]},
+						{"origin": [-8, 14, 9], "size": [16, 2, 14], "uv": [0, 48]}
+					]
+				}
+			]
+		}
+	]
+}

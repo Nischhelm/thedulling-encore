@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " bc",
+    "dc "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:basic_core"
+    },
+    "b": {
+      "item": "thedulling:fungal_core"
+    },
+    "c": {
+      "item": "thedulling:remains"
+    },
+    "d": {
+      "item": "thedulling:gaze_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:meat_cleaver",
+    "count": 1
+  }
+}

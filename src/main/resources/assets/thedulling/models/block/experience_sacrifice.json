@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/experiencesacrifice",
+    "up": "thedulling:block/experiencesacrifice",
+    "north": "thedulling:block/experiencesacrifice",
+    "east": "thedulling:block/experiencesacrifice",
+    "south": "thedulling:block/experiencesacrifice",
+    "west": "thedulling:block/experiencesacrifice",
+    "particle": "thedulling:block/experiencesacrifice"
+  },
+  "render_type": "solid"
+}

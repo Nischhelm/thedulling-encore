@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "bde",
+    "cef"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:sacred_artifact"
+    },
+    "b": {
+      "item": "thedulling:cosmic_ember"
+    },
+    "c": {
+      "item": "thedulling:stain_fragment"
+    },
+    "d": {
+      "item": "minecraft:diamond"
+    },
+    "e": {
+      "item": "thedulling:dark_remains"
+    },
+    "f": {
+      "item": "thedulling:oblivion_power_cell"
+    }
+  },
+  "result": {
+    "item": "thedulling:celestial_diamond",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/sniffer_egg",
+  "textures": {
+    "bottom": "thedulling:block/hearthwalkeregg2",
+    "top": "thedulling:block/hearthwalkeregg2",
+    "north": "thedulling:block/hearthwalkeregg3",
+    "east": "thedulling:block/hearthwalkeregg1",
+    "south": "thedulling:block/hearthwalkeregg3",
+    "west": "thedulling:block/hearthwalkeregg1",
+    "particle": "thedulling:block/hearthwalkeregg1"
+  },
+  "render_type": "solid"
+}

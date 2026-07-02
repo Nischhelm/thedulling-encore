@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thedulling:cosmic_ember"
+    },
+    {
+      "item": "thedulling:dullstone"
+    }
+  ],
+  "result": {
+    "item": "thedulling:emberstone",
+    "count": 1
+  }
+}

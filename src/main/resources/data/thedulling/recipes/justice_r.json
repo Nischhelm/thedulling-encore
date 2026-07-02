@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "thedulling:justice_blade"
+    },
+    {
+      "item": "thedulling:justice_hilt"
+    }
+  ],
+  "result": {
+    "item": "thedulling:justice",
+    "count": 1
+  }
+}

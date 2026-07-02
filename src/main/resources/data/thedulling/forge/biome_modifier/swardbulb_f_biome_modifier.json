@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:blooming_dulling",
+  "features": "thedulling:swardbulb_f",
+  "step": "underground_decoration"
+}

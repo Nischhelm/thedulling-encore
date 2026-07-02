@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "thedulling:forgotten_upgrade_template"
+  },
+  "base": {
+    "item": "thedulling:rod_of_healing"
+  },
+  "addition": {
+    "item": "thedulling:plangent_shard"
+  },
+  "result": {
+    "item": "thedulling:rod_of_greater_healing"
+  }
+}

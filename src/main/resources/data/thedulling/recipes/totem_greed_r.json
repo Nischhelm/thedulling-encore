@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:remains"
+    },
+    "b": {
+      "item": "thedulling:snatcher_core"
+    },
+    "c": {
+      "item": "thedulling:sacred_artifact"
+    }
+  },
+  "result": {
+    "item": "thedulling:totem_of_greed",
+    "count": 1
+  }
+}

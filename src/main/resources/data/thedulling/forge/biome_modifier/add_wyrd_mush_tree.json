@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:blooming_dulling",
+  "features": ["thedulling:wyrd_mush_tree_placed"],
+  "step": "vegetal_decoration"
+}

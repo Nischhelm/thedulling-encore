@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:lily_pad"
+    },
+    "b": {
+      "item": "minecraft:rotten_flesh"
+    }
+  },
+  "result": {
+    "item": "thedulling:watery_graves",
+    "count": 1
+  }
+}

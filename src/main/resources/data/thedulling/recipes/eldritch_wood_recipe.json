@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bark",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:eldritch_log"
+    }
+  },
+  "result": {
+    "item": "thedulling:eldritch_wood",
+    "count": 3
+  }
+}

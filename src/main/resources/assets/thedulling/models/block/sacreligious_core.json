@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/sacreligiousward",
+    "up": "thedulling:block/sacreligiousward",
+    "north": "thedulling:block/sacreligiousward",
+    "east": "thedulling:block/sacreligiousward",
+    "south": "thedulling:block/sacreligiousward",
+    "west": "thedulling:block/sacreligiousward",
+    "particle": "thedulling:block/sacreligiousward"
+  },
+  "render_type": "solid"
+}

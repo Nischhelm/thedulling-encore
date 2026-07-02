@@ -1,0 +1,22 @@
+{
+  "type": "thedulling:emptiness",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "thedulling:emptiness_biome",
+      "features": false,
+      "lakes": false,
+      "structure_overrides": [],
+      "layers": [
+        {
+          "height": 52,
+          "block": "minecraft:air"
+        },
+        {
+          "height": 3,
+          "block": "minecraft:barrier"
+        }
+      ]
+    }
+  }
+}

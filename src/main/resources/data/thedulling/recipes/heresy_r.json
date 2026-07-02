@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cde",
+    "afa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:cosmic_ember"
+    },
+    "b": {
+      "item": "thedulling:dullspore"
+    },
+    "c": {
+      "item": "thedulling:raw_entropite"
+    },
+    "d": {
+      "item": "minecraft:book"
+    },
+    "e": {
+      "item": "thedulling:memory"
+    },
+    "f": {
+      "item": "thedulling:sacred_artifact"
+    }
+  },
+  "result": {
+    "item": "thedulling:heresy",
+    "count": 1
+  }
+}

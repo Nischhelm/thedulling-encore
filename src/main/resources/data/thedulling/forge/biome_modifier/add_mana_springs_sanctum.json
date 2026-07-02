@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:mana_springs",
+  "features": "thedulling:mana_springs_sanctum_placed",
+  "step": "underground_decoration"
+}

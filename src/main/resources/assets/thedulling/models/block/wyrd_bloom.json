@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/hi_mushroom",
+    "up": "thedulling:block/hi_mushroom",
+    "north": "thedulling:block/hi_mushroom",
+    "east": "thedulling:block/hi_mushroom",
+    "south": "thedulling:block/hi_mushroom",
+    "west": "thedulling:block/hi_mushroom",
+    "particle": "thedulling:block/hi_mushroom"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/tenebrite3",
+    "up": "thedulling:block/tenebrite3",
+    "north": "thedulling:block/tenebrite3",
+    "east": "thedulling:block/tenebrite3",
+    "south": "thedulling:block/tenebrite3",
+    "west": "thedulling:block/tenebrite3",
+    "particle": "thedulling:block/tenebrite3"
+  },
+  "render_type": "solid"
+}

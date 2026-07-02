@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    " ca",
+    "c  "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:memory"
+    },
+    "b": {
+      "item": "thedulling:shadow_steel"
+    },
+    "c": {
+      "item": "thedulling:elderwood_rod"
+    }
+  },
+  "result": {
+    "item": "thedulling:rod_of_shadows",
+    "count": 1
+  }
+}

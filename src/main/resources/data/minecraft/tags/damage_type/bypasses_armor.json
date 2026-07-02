@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:radiation",
+    "thedulling:sawblade_damage",
+    "thedulling:cursed_damage",
+    "thedulling:hypernova_damage",
+    "thedulling:cyclone_damage"
+  ]
+}

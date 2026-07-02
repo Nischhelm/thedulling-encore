@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "thedulling:shattered_crags",
+  "spawners": {
+    "type": "thedulling:shattered_construct",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "thedulling:block/elderwood_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "thedulling:block/elderwood_wood"
+    },
+    "axis=z": {
+      "model": "thedulling:block/elderwood_wood",
+      "x": 90
+    }
+  }
+}

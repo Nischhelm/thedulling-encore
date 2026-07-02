@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:lost_dulling",
+  "features": "thedulling:stone_f_2",
+  "step": "top_layer_modification"
+}

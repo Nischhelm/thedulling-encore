@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:sweeping_storm_radial",
+    "thedulling:radiation",
+    "thedulling:condemning",
+    "thedulling:chain_damage",
+    "thedulling:sawblade_damage",
+    "thedulling:justice_damage",
+    "thedulling:angelic_damage",
+    "thedulling:plasma_damage",
+    "thedulling:cursed_damage",
+    "thedulling:llwyd_damage",
+    "thedulling:cyclone_damage",
+    "thedulling:chaos_damage",
+    "thedulling:torture_damage",
+    "thedulling:solar_damage",
+    "thedulling:electron_damage",
+    "thedulling:shredderdamage",
+    "thedulling:universe_damage"
+  ]
+}

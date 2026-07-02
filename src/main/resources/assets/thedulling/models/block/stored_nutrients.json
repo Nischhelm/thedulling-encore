@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/biomass3",
+    "up": "thedulling:block/biomass3",
+    "north": "thedulling:block/biomass3",
+    "east": "thedulling:block/biomass3",
+    "south": "thedulling:block/biomass3",
+    "west": "thedulling:block/biomass3",
+    "particle": "thedulling:block/biomass3"
+  },
+  "render_type": "solid"
+}

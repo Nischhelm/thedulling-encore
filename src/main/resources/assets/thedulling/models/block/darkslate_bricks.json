@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/bricks",
+    "up": "thedulling:block/bricks",
+    "north": "thedulling:block/bricks",
+    "east": "thedulling:block/bricks",
+    "south": "thedulling:block/bricks",
+    "west": "thedulling:block/bricks",
+    "particle": "thedulling:block/bricks"
+  },
+  "render_type": "solid"
+}

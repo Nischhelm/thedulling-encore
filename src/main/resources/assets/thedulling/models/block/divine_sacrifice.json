@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/prosperitysacrifice",
+    "up": "thedulling:block/prosperitysacrifice",
+    "north": "thedulling:block/prosperitysacrifice",
+    "east": "thedulling:block/prosperitysacrifice",
+    "south": "thedulling:block/prosperitysacrifice",
+    "west": "thedulling:block/prosperitysacrifice",
+    "particle": "thedulling:block/prosperitysacrifice"
+  },
+  "render_type": "solid"
+}

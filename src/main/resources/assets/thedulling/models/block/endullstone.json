@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/endullstone1",
+    "up": "thedulling:block/endullstone1",
+    "north": "thedulling:block/endullstone1",
+    "east": "thedulling:block/endullstone1",
+    "south": "thedulling:block/endullstone1",
+    "west": "thedulling:block/endullstone1",
+    "particle": "thedulling:block/endullstone1"
+  },
+  "render_type": "solid"
+}

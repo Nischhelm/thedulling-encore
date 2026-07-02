@@ -1,0 +1,10 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "thedulling:block/spirestonebricks",
+    "bottom": "thedulling:block/spirestonebricks",
+    "top": "thedulling:block/spirestonebricks",
+    "side": "thedulling:block/spirestonebricks"
+  },
+  "render_type": "solid"
+}

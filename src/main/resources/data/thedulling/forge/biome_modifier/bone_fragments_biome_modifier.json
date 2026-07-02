@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:gorescape",
+  "features": "thedulling:bone_fragments",
+  "step": "vegetal_decoration"
+}

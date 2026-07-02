@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:remains"
+    },
+    "b": {
+      "item": "minecraft:sea_lantern"
+    }
+  },
+  "result": {
+    "item": "thedulling:marine_lantern",
+    "count": 1
+  }
+}

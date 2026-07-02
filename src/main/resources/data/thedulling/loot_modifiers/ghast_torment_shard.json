@@ -1,0 +1,15 @@
+{
+  "type": "thedulling:add_single_item",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:entities/ghast"
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 1.0
+    }
+  ],
+  "item": "thedulling:torment_shard",
+  "count": 1
+}

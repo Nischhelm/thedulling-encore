@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:redstone"
+    },
+    "b": {
+      "item": "thedulling:catalyst"
+    }
+  },
+  "result": {
+    "item": "thedulling:conjuring_catalyst",
+    "count": 1
+  }
+}

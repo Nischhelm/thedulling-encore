@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/neweye1",
+    "up": "thedulling:block/neweye1",
+    "north": "thedulling:block/newpillar",
+    "east": "thedulling:block/newpillar",
+    "south": "thedulling:block/newpillar",
+    "west": "thedulling:block/newpillar",
+    "particle": "thedulling:block/neweye1"
+  },
+  "render_type": "solid"
+}

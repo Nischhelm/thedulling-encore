@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:savant_core"
+    },
+    "b": {
+      "item": "minecraft:mushroom_stew"
+    }
+  },
+  "result": {
+    "item": "thedulling:psychic_stew",
+    "count": 1
+  }
+}

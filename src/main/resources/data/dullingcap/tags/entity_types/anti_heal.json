@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:butcher",
+    "thedulling:mycofex",
+    "thedulling:village_eater",
+    "thedulling:eviscerator",
+    "thedulling:plaguer",
+    "thedulling:inquisitor",
+    "thedulling:bone_hoarder",
+    "thedulling:kaiser",
+    "thedulling:blackguard"
+  ]
+}

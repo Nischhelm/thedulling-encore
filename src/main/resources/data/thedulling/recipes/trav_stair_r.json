@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:travertine_bricks"
+    }
+  },
+  "result": {
+    "item": "thedulling:travertine_brick_stairs",
+    "count": 4
+  }
+}

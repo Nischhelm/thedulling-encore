@@ -1,0 +1,7 @@
+{
+  "parent": "thedulling:custom/temperance",
+  "textures": {
+    "missing": "thedulling:block/temperance2",
+    "particle": "thedulling:item/darkslatehammer"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:gospeler",
+    "thedulling:hexringer",
+    "thedulling:preacher",
+    "thedulling:savant",
+    "thedulling:summoner",
+    "thedulling:root_reaper",
+    "thedulling:holy_vassal"
+  ]
+}

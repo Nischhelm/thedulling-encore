@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:tenebrite_bricks"
+    }
+  },
+  "result": {
+    "item": "thedulling:angelic_tenebrite",
+    "count": 4
+  }
+}

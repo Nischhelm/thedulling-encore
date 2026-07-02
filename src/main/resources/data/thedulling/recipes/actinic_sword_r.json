@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "thedulling:forgotten_upgrade_template"
+  },
+  "base": {
+    "item": "thedulling:alchemical_sword"
+  },
+  "addition": {
+    "item": "thedulling:hexringer_core"
+  },
+  "result": {
+    "item": "thedulling:actinic_sword"
+  }
+}

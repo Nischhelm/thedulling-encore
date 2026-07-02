@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "thedulling:block/tiles",
+    "bottom": "thedulling:block/tiles",
+    "top": "thedulling:block/tiles",
+    "side": "thedulling:block/tiles"
+  },
+  "render_type": "solid"
+}

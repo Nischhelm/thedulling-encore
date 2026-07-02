@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:praetorian",
+    "thedulling:bishop",
+    "thedulling:dullwark",
+    "thedulling:colossus",
+    "thedulling:legatus",
+    "thedulling:great_devourer",
+    "thedulling:archon",
+    "thedulling:goliath",
+    "thedulling:chronomancer"
+  ]
+}

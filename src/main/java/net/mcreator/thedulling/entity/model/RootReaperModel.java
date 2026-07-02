@@ -1,0 +1,32 @@
+package net.mcreator.thedulling.entity.model;
+
+import net.mcreator.thedulling.entity.RootReaperEntity;
+import net.minecraft.resources.ResourceLocation;
+import software.bernie.geckolib.constant.DataTickets;
+import software.bernie.geckolib.core.animatable.model.CoreGeoBone;
+import software.bernie.geckolib.core.animation.AnimationState;
+import software.bernie.geckolib.model.GeoModel;
+import software.bernie.geckolib.model.data.EntityModelData;
+
+public class RootReaperModel extends GeoModel<RootReaperEntity> {
+   public ResourceLocation getAnimationResource(RootReaperEntity entity) {
+      return new ResourceLocation("thedulling", "animations/rootreaper.animation.json");
+   }
+
+   public ResourceLocation getModelResource(RootReaperEntity entity) {
+      return new ResourceLocation("thedulling", "geo/rootreaper.geo.json");
+   }
+
+   public ResourceLocation getTextureResource(RootReaperEntity entity) {
+      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+   }
+
+   public void setCustomAnimations(RootReaperEntity animatable, long instanceId, AnimationState animationState) {
+      CoreGeoBone head = this.getAnimationProcessor().getBone("all");
+      if (head != null) {
+         EntityModelData entityData = (EntityModelData)animationState.getData(DataTickets.ENTITY_MODEL_DATA);
+         head.setRotX(entityData.headPitch() * (float) (Math.PI / 180.0));
+         head.setRotY(entityData.netHeadYaw() * (float) (Math.PI / 180.0));
+      }
+   }
+}

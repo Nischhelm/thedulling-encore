@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:mana_springs",
+  "features": "thedulling:thulite_hanging_feature",
+  "step": "local_modifications"
+}

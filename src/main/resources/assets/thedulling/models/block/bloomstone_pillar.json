@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/polishedbloom",
+    "up": "thedulling:block/polishedbloom",
+    "north": "thedulling:block/pillarbloom",
+    "east": "thedulling:block/pillarbloom",
+    "south": "thedulling:block/pillarbloom",
+    "west": "thedulling:block/pillarbloom",
+    "particle": "thedulling:block/polishedbloom"
+  },
+  "render_type": "solid"
+}

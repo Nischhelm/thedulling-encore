@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "thedulling:mana_springs",
+  "spawners": {
+    "type": "thedulling:ancient_squid",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 4
+  }
+}

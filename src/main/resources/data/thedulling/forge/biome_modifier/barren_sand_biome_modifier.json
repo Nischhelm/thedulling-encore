@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "thedulling:sands_of_desolation",
+    "thedulling:arcane_abyss"
+  ],
+  "features": "thedulling:barren_sand",
+  "step": "underground_ores"
+}

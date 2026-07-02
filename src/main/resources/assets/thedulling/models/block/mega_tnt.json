@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/megatnt_bottom",
+    "up": "thedulling:block/megatnt_top",
+    "north": "thedulling:block/megatnt_side",
+    "east": "thedulling:block/megatnt_side",
+    "south": "thedulling:block/megatnt_side",
+    "west": "thedulling:block/megatnt_side",
+    "particle": "thedulling:block/megatnt_bottom"
+  },
+  "render_type": "solid"
+}

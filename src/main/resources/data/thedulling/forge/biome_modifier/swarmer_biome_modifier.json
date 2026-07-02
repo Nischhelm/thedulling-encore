@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "thedulling:lost_expanse",
+    "thedulling:forlorn_growth"
+  ],
+  "spawners": {
+    "type": "thedulling:swarmer",
+    "weight": 14,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

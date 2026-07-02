@@ -1,0 +1,133 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.Thragg",
+				"texture_width": 256,
+				"texture_height": 256,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 5.5,
+				"visible_bounds_offset": [0, 2.25, 0]
+			},
+			"bones": [
+				{
+					"name": "all",
+					"pivot": [0, 28.66667, -1.73333]
+				},
+				{
+					"name": "Leg",
+					"parent": "all",
+					"pivot": [4, 28, -2.6],
+					"cubes": [
+						{"origin": [1, 0, -4.6], "size": [7, 14, 7], "uv": [126, 51]},
+						{"origin": [1, 14, -5.6], "size": [8, 17, 8], "uv": [82, 120]}
+					]
+				},
+				{
+					"name": "Body",
+					"parent": "all",
+					"pivot": [0, 30, 0],
+					"cubes": [
+						{"origin": [-6, 26, -7], "size": [12, 13, 10], "uv": [103, 27]}
+					]
+				},
+				{
+					"name": "robe",
+					"parent": "Body",
+					"pivot": [0, 33, -1],
+					"cubes": [
+						{"origin": [-10, 0, -9], "size": [20, 34, 14], "uv": [0, 65]}
+					]
+				},
+				{
+					"name": "Chest",
+					"parent": "Body",
+					"pivot": [0, 39, -4],
+					"cubes": [
+						{"origin": [-8, 38, -8], "size": [16, 15, 12], "uv": [69, 65]}
+					]
+				},
+				{
+					"name": "furcoat",
+					"parent": "Chest",
+					"pivot": [0, 51, 0],
+					"cubes": [
+						{"origin": [4, 47, -9], "size": [8, 9, 17], "uv": [103, 0]},
+						{"origin": [-12, 47, -9], "size": [8, 9, 17], "uv": [103, 0], "mirror": true},
+						{"origin": [-8, 47, 3], "size": [16, 10, 7], "inflate": 0.08, "uv": [0, 114]}
+					]
+				},
+				{
+					"name": "Cape",
+					"parent": "Chest",
+					"pivot": [0, 52, 1],
+					"cubes": [
+						{"origin": [-19, -5.4, -2], "size": [38, 58, 13], "uv": [154, 0]}
+					]
+				},
+				{
+					"name": "Head",
+					"parent": "Chest",
+					"pivot": [0, 53, -4],
+					"cubes": [
+						{"origin": [-1, 52, -9], "size": [2, 4, 2], "uv": [103, 51]},
+						{"origin": [-4, 53, -7], "size": [8, 10, 8], "uv": [115, 120]}
+					]
+				},
+				{
+					"name": "'Brow",
+					"parent": "Head",
+					"pivot": [-2.5, 57.7, -7.09],
+					"cubes": [
+						{"origin": [-4, 56.7, -7.09], "size": [3, 2, 0], "uv": [165, 122]}
+					]
+				},
+				{
+					"name": "'Brow2",
+					"parent": "Head",
+					"pivot": [2.5, 57.7, -7.09],
+					"cubes": [
+						{"origin": [1, 56.7, -7.09], "size": [3, 2, 0], "uv": [165, 122], "mirror": true}
+					]
+				},
+				{
+					"name": "Moustache",
+					"parent": "Head",
+					"pivot": [0, 54.0563, -7.35763],
+					"cubes": [
+						{"origin": [-4, 52.5, -7], "size": [3, 4, 0], "pivot": [0, 56, -8], "rotation": [-0.98448, -7.43547, -9.93603], "uv": [194, 87]},
+						{"origin": [1, 52.5, -7], "size": [3, 4, 0], "pivot": [0, 56, -8], "rotation": [-0.98448, 7.43547, 9.93603], "uv": [194, 87], "mirror": true}
+					]
+				},
+				{
+					"name": "Arm",
+					"parent": "Chest",
+					"pivot": [8, 49, -2],
+					"cubes": [
+						{"origin": [8, 21, -5], "size": [7, 16, 7], "uv": [120, 93]},
+						{"origin": [8, 37, -6], "size": [8, 15, 9], "uv": [47, 120]}
+					]
+				},
+				{
+					"name": "Arm2",
+					"parent": "Chest",
+					"pivot": [-8, 49, -2],
+					"cubes": [
+						{"origin": [-15, 21, -5], "size": [7, 16, 7], "uv": [120, 93], "mirror": true},
+						{"origin": [-16, 37, -6], "size": [8, 15, 9], "uv": [47, 120], "mirror": true}
+					]
+				},
+				{
+					"name": "Leg2",
+					"parent": "all",
+					"pivot": [-4, 28, -2.6],
+					"cubes": [
+						{"origin": [-8, 0, -4.6], "size": [7, 14, 7], "uv": [126, 51], "mirror": true},
+						{"origin": [-9, 14, -5.6], "size": [8, 17, 8], "uv": [82, 120], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

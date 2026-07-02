@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "thedulling:block/sprout3",
+    "particle": "thedulling:block/sprout3"
+  },
+  "render_type": "cutout"
+}

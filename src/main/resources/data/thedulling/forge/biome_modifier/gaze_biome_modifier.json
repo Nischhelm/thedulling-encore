@@ -1,0 +1,16 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "nether_wastes",
+    "soul_sand_valley",
+    "crimson_forest",
+    "warped_forest",
+    "basalt_deltas"
+  ],
+  "spawners": {
+    "type": "thedulling:gaze",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

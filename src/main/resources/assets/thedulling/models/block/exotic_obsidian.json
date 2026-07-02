@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/exoticobsidian",
+    "up": "thedulling:block/exoticobsidian",
+    "north": "thedulling:block/exoticobsidian",
+    "east": "thedulling:block/exoticobsidian",
+    "south": "thedulling:block/exoticobsidian",
+    "west": "thedulling:block/exoticobsidian",
+    "particle": "thedulling:block/exoticobsidian"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_side",
+  "textures": {
+    "wall": "thedulling:block/bludbricks",
+    "particle": "thedulling:block/bludbricks"
+  },
+  "render_type": "solid"
+}

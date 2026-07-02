@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:polished_travertine"
+    },
+    "b": {
+      "item": "thedulling:thulite_shard"
+    },
+    "c": {
+      "item": "thedulling:energy_pearl"
+    }
+  },
+  "result": {
+    "item": "thedulling:security_block",
+    "count": 1
+  }
+}

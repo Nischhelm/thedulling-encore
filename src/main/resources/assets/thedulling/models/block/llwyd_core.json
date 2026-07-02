@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/lwydcore",
+    "up": "thedulling:block/lwydcore",
+    "north": "thedulling:block/lwydcore",
+    "east": "thedulling:block/lwydcore",
+    "south": "thedulling:block/lwydcore",
+    "west": "thedulling:block/lwydcore",
+    "particle": "thedulling:block/lwydcore"
+  },
+  "render_type": "solid"
+}

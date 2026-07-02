@@ -1,0 +1,130 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.Stygian Beast",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 6,
+				"visible_bounds_height": 5.5,
+				"visible_bounds_offset": [0, 2.25, 0]
+			},
+			"bones": [
+				{
+					"name": "Stygianbeast",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "LowerBody",
+					"parent": "Stygianbeast",
+					"pivot": [0, 47, 0],
+					"cubes": [
+						{"origin": [-7, 44, -5], "size": [14, 17, 10], "uv": [0, 49]},
+						{"origin": [-1, 44.5, 5], "size": [2, 2, 1], "uv": [52, 20]},
+						{"origin": [-1, 49, 5], "size": [2, 2, 1], "uv": [52, 20]},
+						{"origin": [-1, 53.5, 5], "size": [2, 2, 1], "uv": [52, 20]}
+					]
+				},
+				{
+					"name": "Chest",
+					"parent": "LowerBody",
+					"pivot": [0, 58, 0],
+					"cubes": [
+						{"origin": [-8, 56, -8], "size": [16, 14, 14], "uv": [0, 21]},
+						{"origin": [-1, 58, 6], "size": [2, 2, 1], "uv": [52, 20]},
+						{"origin": [-1, 62.5, 6], "size": [2, 2, 1], "uv": [52, 20]},
+						{"origin": [-1, 67, 6], "size": [2, 2, 1], "uv": [52, 20]}
+					]
+				},
+				{
+					"name": "Neck",
+					"parent": "Chest",
+					"pivot": [0, 70, 0],
+					"cubes": [
+						{"origin": [-3, 66, -4], "size": [6, 12, 8], "uv": [52, 0]},
+						{"origin": [-1, 71.5, 4], "size": [2, 2, 1], "uv": [52, 20]}
+					]
+				},
+				{
+					"name": "Head",
+					"parent": "Neck",
+					"pivot": [0, 75, 0],
+					"cubes": [
+						{"origin": [-7, 75, -6], "size": [14, 9, 12], "uv": [0, 0]},
+						{"origin": [-8, 80, -2], "size": [6, 8, 4], "pivot": [-5, 80, 0], "rotation": [0, 0, -75], "uv": [52, 23]},
+						{"origin": [2, 80, -2], "size": [6, 8, 4], "pivot": [5, 80, 0], "rotation": [0, 0, 75], "uv": [52, 23], "mirror": true}
+					]
+				},
+				{
+					"name": "RUpperArm",
+					"parent": "Chest",
+					"pivot": [-11, 65, 0],
+					"cubes": [
+						{"origin": [-14, 48, -3], "size": [6, 26, 6], "uv": [0, 79]}
+					]
+				},
+				{
+					"name": "RLowerArm",
+					"parent": "RUpperArm",
+					"pivot": [-11, 48, 0],
+					"cubes": [
+						{"origin": [-14.5, 22, -3.5], "size": [7, 26, 7], "uv": [24, 78]}
+					]
+				},
+				{
+					"name": "LUpperArm",
+					"parent": "Chest",
+					"pivot": [11, 65, 0],
+					"mirror": true,
+					"cubes": [
+						{"origin": [8, 48, -3], "size": [6, 26, 6], "uv": [0, 79]}
+					]
+				},
+				{
+					"name": "LLowerArm",
+					"parent": "LUpperArm",
+					"pivot": [11, 48, 0],
+					"mirror": true,
+					"cubes": [
+						{"origin": [7.5, 22, -3.5], "size": [7, 26, 7], "uv": [24, 78]}
+					]
+				},
+				{
+					"name": "RUpperLeg",
+					"parent": "Stygianbeast",
+					"pivot": [-4, 46, 0],
+					"cubes": [
+						{"origin": [-8, 23, -3], "size": [6, 23, 6], "uv": [52, 79]}
+					]
+				},
+				{
+					"name": "RLowerLeg",
+					"parent": "RUpperLeg",
+					"pivot": [-5, 23, -1],
+					"cubes": [
+						{"origin": [-8, 0, -3], "size": [6, 23, 6], "inflate": 0.01, "uv": [76, 79]}
+					]
+				},
+				{
+					"name": "LUpperLeg",
+					"parent": "Stygianbeast",
+					"pivot": [4, 46, 0],
+					"mirror": true,
+					"cubes": [
+						{"origin": [2, 23, -3], "size": [6, 23, 6], "uv": [52, 79]}
+					]
+				},
+				{
+					"name": "LLowerLeg",
+					"parent": "LUpperLeg",
+					"pivot": [5, 23, -1],
+					"mirror": true,
+					"cubes": [
+						{"origin": [2, 0, -3], "size": [6, 23, 6], "inflate": 0.01, "uv": [76, 79]}
+					]
+				}
+			]
+		}
+	]
+}

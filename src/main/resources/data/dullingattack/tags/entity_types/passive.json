@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:choir",
+    "thedulling:dull_healer",
+    "thedulling:builder",
+    "thedulling:terraformer",
+    "thedulling:stain",
+    "thedulling:warpmind",
+    "thedulling:hulking_abbot",
+    "thedulling:plaguer",
+    "thedulling:probe",
+    "thedulling:healing_pylon",
+    "thedulling:deceiver"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:cursed_damage",
+    "thedulling:hypernova_damage",
+    "thedulling:torture_damage",
+    "thedulling:shredderdamage"
+  ]
+}

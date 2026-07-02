@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "aba",
+    "ba "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:divine_crystal"
+    },
+    "b": {
+      "item": "thedulling:sacred_bronze_ingot"
+    }
+  },
+  "result": {
+    "item": "thedulling:justice_blade",
+    "count": 1
+  }
+}

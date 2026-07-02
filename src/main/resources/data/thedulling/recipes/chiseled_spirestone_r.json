@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:spirestone_tiles"
+    }
+  },
+  "result": {
+    "item": "thedulling:chiseled_spirestone",
+    "count": 4
+  }
+}

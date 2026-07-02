@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:bishop",
+    "thedulling:gospeler",
+    "thedulling:choir",
+    "thedulling:cursebringer",
+    "thedulling:inquisitor",
+    "thedulling:conformist",
+    "thedulling:nullifier",
+    "thedulling:root_reaper",
+    "thedulling:village_eater",
+    "thedulling:hexringer",
+    "thedulling:chronomancer"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " a ",
+    "bc "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:carmine_metal"
+    },
+    "b": {
+      "item": "thedulling:gaze_rod"
+    },
+    "c": {
+      "item": "thedulling:ancient_cogwheel"
+    }
+  },
+  "result": {
+    "item": "thedulling:carmine_rapier",
+    "count": 1
+  }
+}

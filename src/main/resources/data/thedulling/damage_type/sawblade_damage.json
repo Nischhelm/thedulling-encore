@@ -1,0 +1,6 @@
+{
+  "exhaustion": 1,
+  "message_id": "sawblade_damage",
+  "scaling": "never",
+  "effects": "burning"
+}

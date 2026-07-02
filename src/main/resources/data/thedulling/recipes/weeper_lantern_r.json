@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:darkslate"
+    },
+    "b": {
+      "item": "thedulling:dullsward"
+    },
+    "c": {
+      "item": "thedulling:wyrd_bloom"
+    }
+  },
+  "result": {
+    "item": "thedulling:weepers_lantern",
+    "count": 2
+  }
+}

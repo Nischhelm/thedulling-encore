@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aaa",
+    "aba",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:echo_shard"
+    },
+    "b": {
+      "item": "thedulling:sculk_core"
+    }
+  },
+  "result": {
+    "item": "thedulling:silence_helmet",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "thedulling:block/blower_fan" },
+    "facing=east": { "model": "thedulling:block/blower_fan", "y": 90 },
+    "facing=south": { "model": "thedulling:block/blower_fan", "y": 180 },
+    "facing=west": { "model": "thedulling:block/blower_fan", "y": 270 },
+    "facing=up": { "model": "thedulling:block/blower_fan", "x": 270 },
+    "facing=down": { "model": "thedulling:block/blower_fan", "x": 90 }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "feature": "thedulling:arcane_abyss_komatite_cones",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "thedulling:block/elderwoodsapling",
+    "particle": "thedulling:block/elderwoodsapling"
+  },
+  "render_type": "cutout"
+}

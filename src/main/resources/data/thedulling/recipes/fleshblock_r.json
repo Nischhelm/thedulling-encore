@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:starstricken_flesh"
+    }
+  },
+  "result": {
+    "item": "thedulling:visceral_flesh_block",
+    "count": 4
+  }
+}

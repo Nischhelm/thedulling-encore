@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/flowerbed_3",
+  "render_type": "cutout",
+  "textures": {
+    "flowerbed": "thedulling:block/shine_petals",
+    "stem": "thedulling:block/shine_petals_stem"
+  }
+}

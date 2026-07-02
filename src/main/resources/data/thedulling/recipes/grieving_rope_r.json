@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " aa",
+    " a ",
+    "aa "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:grieving_vines"
+    }
+  },
+  "result": {
+    "item": "thedulling:grieving_rope",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/komatiite",
+    "up": "thedulling:block/komatiite",
+    "north": "thedulling:block/komatiite",
+    "east": "thedulling:block/komatiite",
+    "south": "thedulling:block/komatiite",
+    "west": "thedulling:block/komatiite",
+    "particle": "thedulling:block/komatiite"
+  },
+  "render_type": "solid"
+}

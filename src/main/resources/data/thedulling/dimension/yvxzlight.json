@@ -1,0 +1,18 @@
+{
+  "type": "thedulling:yvxzlight",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "thedulling:yvxzbiome",
+      "features": false,
+      "lakes": false,
+      "structure_overrides": [],
+      "layers": [
+        {
+          "height": 5,
+          "block": "thedulling:yvxzblock"
+        }
+      ]
+    }
+  }
+}

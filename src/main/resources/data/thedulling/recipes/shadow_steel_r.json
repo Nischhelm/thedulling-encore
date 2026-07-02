@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abb",
+    "ccc",
+    "bba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:memory"
+    },
+    "b": {
+      "item": "thedulling:cosmic_ember"
+    },
+    "c": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "thedulling:shadow_steel",
+    "count": 1
+  }
+}

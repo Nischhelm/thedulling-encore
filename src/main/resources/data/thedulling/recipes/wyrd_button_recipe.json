@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wooden_button",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "thedulling:wyrd_planks"
+    }
+  ],
+  "result": {
+    "item": "thedulling:wyrd_button",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "thedulling:block/hi_planks",
+    "bottom": "thedulling:block/hi_planks",
+    "top": "thedulling:block/hi_planks",
+    "side": "thedulling:block/hi_planks"
+  },
+  "render_type": "solid"
+}

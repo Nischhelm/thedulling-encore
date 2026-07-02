@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "sticks",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:elderwood_log"
+    }
+  },
+  "result": {
+    "item": "thedulling:elderwood_rod",
+    "count": 3
+  }
+}

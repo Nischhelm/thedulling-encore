@@ -1,0 +1,2292 @@
+{
+  "dullmoan": {
+    "sounds": [
+      {
+        "name": "thedulling:audiomass-output-_9_",
+        "stream": false
+      },
+      {
+        "name": "thedulling:audiomass-output-_8_",
+        "stream": false
+      },
+      {
+        "name": "thedulling:audiomass-output-_7_",
+        "stream": false
+      },
+      {
+        "name": "thedulling:audiomass-output-_6_",
+        "stream": false
+      },
+      {
+        "name": "thedulling:audiomass-output-_5_",
+        "stream": false
+      },
+      {
+        "name": "thedulling:audiomass-output-_4_",
+        "stream": false
+      },
+      {
+        "name": "thedulling:audiomass-output-_3_",
+        "stream": false
+      },
+      {
+        "name": "thedulling:audiomass-output-_2_",
+        "stream": false
+      },
+      {
+        "name": "thedulling:audiomass-output-_1_",
+        "stream": false
+      },
+      {
+        "name": "thedulling:progenitor-roar",
+        "stream": false
+      },
+      {
+        "name": "thedulling:garantikroar",
+        "stream": false
+      }
+    ]
+  },
+  "dullstomp": {
+    "sounds": [
+      {
+        "name": "thedulling:stomp",
+        "stream": false
+      }
+    ]
+  },
+  "dullcrumble": {
+    "sounds": [
+      {
+        "name": "thedulling:rubble-_1-made-with-voicemod",
+        "stream": false
+      }
+    ]
+  },
+  "church": {
+    "sounds": [
+      {
+        "name": "thedulling:audiomass-output-_1__1",
+        "stream": false
+      }
+    ]
+  },
+  "dullhit": {
+    "sounds": [
+      {
+        "name": "thedulling:hit-rock-01-266301",
+        "stream": false
+      }
+    ]
+  },
+  "dullambience": {
+    "sounds": [
+      {
+        "name": "thedulling:dullambience",
+        "stream": false
+      }
+    ]
+  },
+  "meteorsound": {
+    "sounds": [
+      {
+        "name": "thedulling:meteor",
+        "stream": false
+      }
+    ]
+  },
+  "grunt": {
+    "sounds": [
+      {
+        "name": "thedulling:untitled",
+        "stream": false
+      }
+    ]
+  },
+  "pillar": {
+    "sounds": [
+      {
+        "name": "thedulling:pillarcharge",
+        "stream": false
+      }
+    ]
+  },
+  "gospel": {
+    "sounds": [
+      {
+        "name": "thedulling:gospel",
+        "stream": false
+      }
+    ]
+  },
+  "yvxz": {
+    "sounds": [
+      {
+        "name": "thedulling:yvxzsound",
+        "stream": false
+      }
+    ]
+  },
+  "dullshot": {
+    "sounds": [
+      {
+        "name": "thedulling:laser-zap-90575",
+        "stream": false
+      }
+    ]
+  },
+  "savant": {
+    "sounds": [
+      {
+        "name": "thedulling:savant",
+        "stream": false
+      }
+    ]
+  },
+  "wind...": {
+    "sounds": [
+      {
+        "name": "thedulling:smooth-cold-wind-looped-135538",
+        "stream": false
+      }
+    ]
+  },
+  "feddy": {
+    "sounds": [
+      {
+        "name": "thedulling:fnaf-meme-har-har",
+        "stream": false
+      }
+    ]
+  },
+  "incredidull": {
+    "sounds": [
+      {
+        "name": "thedulling:incred3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:incred2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:incred1",
+        "stream": false
+      }
+    ]
+  },
+  "darkbreatheridle": {
+    "sounds": [
+      {
+        "name": "thedulling:darkbreather3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:darkbreather2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:darkbreather1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:darkbreathing",
+        "stream": false
+      }
+    ]
+  },
+  "darkbreatherscream": {
+    "sounds": [
+      {
+        "name": "thedulling:darkbreather4",
+        "stream": false
+      }
+    ]
+  },
+  "interfoldambient": {
+    "sounds": [
+      {
+        "name": "thedulling:horror-background-atmosphere-06-199279",
+        "stream": false
+      },
+      {
+        "name": "thedulling:horror-rumble-winds-253834",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dark-horror-soundscape-345814",
+        "stream": false
+      },
+      {
+        "name": "thedulling:horror-background-atmosphere-156462",
+        "stream": false
+      },
+      {
+        "name": "thedulling:exhale-317875",
+        "stream": false
+      },
+      {
+        "name": "thedulling:another-dark-cue-16452",
+        "stream": false
+      }
+    ]
+  },
+  "whispering": {
+    "sounds": [
+      {
+        "name": "thedulling:emptywhisper",
+        "stream": false
+      }
+    ]
+  },
+  "wyrdclaw": {
+    "sounds": [
+      {
+        "name": "thedulling:red-tailed-hawk-flying-away-94358",
+        "stream": false
+      }
+    ]
+  },
+  "zealot": {
+    "sounds": [
+      {
+        "name": "thedulling:zealot4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:zealot3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:zealot2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:zealot1",
+        "stream": false
+      }
+    ]
+  },
+  "rumble": {
+    "sounds": [
+      {
+        "name": "thedulling:earth-rumble-6953",
+        "stream": false
+      }
+    ]
+  },
+  "heartbeat": {
+    "sounds": [
+      {
+        "name": "thedulling:heartbeat-tense-377250",
+        "stream": false
+      }
+    ]
+  },
+  "skittering": {
+    "sounds": [
+      {
+        "name": "thedulling:071758_skittering-bugsmp3-39918",
+        "stream": false
+      }
+    ]
+  },
+  "cauldron": {
+    "sounds": [
+      {
+        "name": "thedulling:cauldron",
+        "stream": false
+      }
+    ]
+  },
+  "splat": {
+    "sounds": [
+      {
+        "name": "thedulling:cartoon-splat-310479-_1_",
+        "stream": false
+      }
+    ]
+  },
+  "exhale": {
+    "sounds": [
+      {
+        "name": "thedulling:exhale",
+        "stream": false
+      }
+    ]
+  },
+  "black_hole_screams": {
+    "sounds": [
+      {
+        "name": "thedulling:crowd-panic-scream-1-390796",
+        "stream": false
+      }
+    ]
+  },
+  "eclipseambient": {
+    "sounds": [
+      {
+        "name": "thedulling:eclipseambience",
+        "stream": false
+      }
+    ]
+  },
+  "dullingchunkambient": {
+    "sounds": [
+      {
+        "name": "thedulling:eclipsedrone",
+        "stream": false
+      }
+    ]
+  },
+  "prosecutormoan": {
+    "sounds": [
+      {
+        "name": "thedulling:prosecutormoan2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:prosecutormoan1",
+        "stream": false
+      }
+    ]
+  },
+  "grasper": {
+    "sounds": [
+      {
+        "name": "thedulling:grasper3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:grasper2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:grasper1",
+        "stream": false
+      }
+    ]
+  },
+  "colossusroar": {
+    "sounds": [
+      {
+        "name": "thedulling:colossusroar",
+        "stream": false
+      }
+    ]
+  },
+  "colossustep": {
+    "sounds": [
+      {
+        "name": "thedulling:colosstep1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:colosstep",
+        "stream": false
+      }
+    ]
+  },
+  "smack": {
+    "sounds": [
+      {
+        "name": "thedulling:tom-scream-02",
+        "stream": false
+      }
+    ]
+  },
+  "burrrrpp": {
+    "sounds": [
+      {
+        "name": "thedulling:burp_nv7vfso",
+        "stream": false
+      }
+    ]
+  },
+  "conformist": {
+    "sounds": [
+      {
+        "name": "thedulling:conformist5",
+        "stream": false
+      },
+      {
+        "name": "thedulling:conformist4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:conformist3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:conformist2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:conformist1",
+        "stream": false
+      }
+    ]
+  },
+  "church_bell": {
+    "sounds": [
+      {
+        "name": "thedulling:churchbell",
+        "stream": false
+      }
+    ]
+  },
+  "dullingchunkambience": {
+    "sounds": [
+      {
+        "name": "thedulling:dullingambience",
+        "stream": false
+      }
+    ]
+  },
+  "confess": {
+    "sounds": [
+      {
+        "name": "thedulling:confess",
+        "stream": false
+      }
+    ]
+  },
+  "sycocast": {
+    "sounds": [
+      {
+        "name": "thedulling:sycocast",
+        "stream": false
+      }
+    ]
+  },
+  "waterygraves": {
+    "sounds": [
+      {
+        "name": "thedulling:24.-watery-graves-in-game",
+        "stream": true
+      }
+    ]
+  },
+  "roll": {
+    "sounds": [
+      {
+        "name": "thedulling:rolling-24b-100544",
+        "stream": false
+      }
+    ]
+  },
+  "loonboon": {
+    "sounds": [
+      {
+        "name": "thedulling:21.-loonboon-in-game",
+        "stream": true
+      }
+    ]
+  },
+  "megalithroar": {
+    "sounds": [
+      {
+        "name": "thedulling:themegalith2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:themegalith1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:themegalith",
+        "stream": false
+      }
+    ]
+  },
+  "grasswalk": {
+    "sounds": [
+      {
+        "name": "thedulling:20.-grasswalk-in-game",
+        "stream": true
+      }
+    ]
+  },
+  "moongrains": {
+    "sounds": [
+      {
+        "name": "thedulling:22.-moongrains-in-game",
+        "stream": true
+      }
+    ]
+  },
+  "rigormormist": {
+    "sounds": [
+      {
+        "name": "thedulling:26.-rigor-mormist-in-game",
+        "stream": true
+      }
+    ]
+  },
+  "grazetheroof": {
+    "sounds": [
+      {
+        "name": "thedulling:28.-graze-the-roof-in-game",
+        "stream": true
+      }
+    ]
+  },
+  "bonk": {
+    "sounds": [
+      {
+        "name": "thedulling:bonkellsd-447202",
+        "stream": false
+      }
+    ]
+  },
+  "cock": {
+    "sounds": [
+      {
+        "name": "thedulling:realistic-shotgun-cocking-sound-38640",
+        "stream": false
+      }
+    ]
+  },
+  "seagrowl": {
+    "sounds": [
+      {
+        "name": "thedulling:seagrowl4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:seagrowl3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:seagrowl2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:seagrowl1",
+        "stream": false
+      }
+    ]
+  },
+  "imposing": {
+    "sounds": [
+      {
+        "name": "thedulling:fog",
+        "stream": false
+      }
+    ]
+  },
+  "prophetspawn": {
+    "sounds": [
+      {
+        "name": "thedulling:prophet",
+        "stream": false
+      }
+    ]
+  },
+  "gorelick": {
+    "sounds": [
+      {
+        "name": "thedulling:gorelick10",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelick9",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelick8",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelick7",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelick6",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelick5",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelick4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelick3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelick2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelick1",
+        "stream": false
+      }
+    ]
+  },
+  "praetordeflect": {
+    "sounds": [
+      {
+        "name": "thedulling:praetdeflect",
+        "stream": false
+      }
+    ]
+  },
+  "omegaaltar": {
+    "subtitle": "subtitles.omegaaltar",
+    "sounds": [
+      {
+        "name": "thedulling:omega",
+        "stream": false
+      }
+    ]
+  },
+  "screech": {
+    "subtitle": "subtitles.screech",
+    "sounds": [
+      {
+        "name": "thedulling:screech-_2_",
+        "stream": false
+      }
+    ]
+  },
+  "gardenambient": {
+    "sounds": [
+      {
+        "name": "thedulling:gardenambience",
+        "stream": false
+      }
+    ]
+  },
+  "gardenambience": {
+    "sounds": [
+      {
+        "name": "thedulling:gardens",
+        "stream": false
+      }
+    ]
+  },
+  "boing": {
+    "subtitle": "subtitles.boing",
+    "sounds": [
+      {
+        "name": "thedulling:bounce3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:bounce2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:bounce1",
+        "stream": false
+      }
+    ]
+  },
+  "quake": {
+    "sounds": [
+      {
+        "name": "thedulling:themediaguy-earthquake-rumble-amp-cracking-379298",
+        "stream": false
+      }
+    ]
+  },
+  "demigodroar": {
+    "subtitle": "subtitles.demigodroar",
+    "sounds": [
+      {
+        "name": "thedulling:demigodroar",
+        "stream": false
+      }
+    ]
+  },
+  "awakening": {
+    "subtitle": "subtitles.awakening",
+    "sounds": [
+      {
+        "name": "thedulling:demigodawakening",
+        "stream": false
+      }
+    ]
+  },
+  "impact": {
+    "subtitle": "subtitles.impact",
+    "sounds": [
+      {
+        "name": "thedulling:dragon-studio-boulder-impact-487673",
+        "stream": false
+      }
+    ]
+  },
+  "devaspit": {
+    "subtitle": "subtitles.devaspit",
+    "sounds": [
+      {
+        "name": "thedulling:floraphonic-fireball-whoosh-2-179126",
+        "stream": false
+      }
+    ]
+  },
+  "curse": {
+    "subtitle": "subtitles.curse",
+    "sounds": [
+      {
+        "name": "thedulling:dragon-studio-epic-spell-impact-478364",
+        "stream": false
+      }
+    ]
+  },
+  "rootspike": {
+    "sounds": [
+      {
+        "name": "thedulling:rootspike",
+        "stream": false
+      }
+    ]
+  },
+  "rootattack": {
+    "subtitle": "subtitles.rootattack",
+    "sounds": [
+      {
+        "name": "thedulling:rootattack",
+        "stream": false
+      }
+    ]
+  },
+  "rootidle": {
+    "subtitle": "subtitles.rootidle",
+    "sounds": [
+      {
+        "name": "thedulling:rootreaper4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:rootreaper3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:rootreaper1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:rootreaper",
+        "stream": false
+      }
+    ]
+  },
+  "mycofexidle": {
+    "subtitle": "subtitles.mycofexidle",
+    "sounds": [
+      {
+        "name": "thedulling:mycofex",
+        "stream": false
+      }
+    ]
+  },
+  "mycofex_emerge": {
+    "subtitle": "subtitles.mycofex_emerge",
+    "sounds": [
+      {
+        "name": "thedulling:mycofexemerge",
+        "stream": false
+      }
+    ]
+  },
+  "mycofex_spit": {
+    "subtitle": "subtitles.mycofex_spit",
+    "sounds": [
+      {
+        "name": "thedulling:mycofexspit",
+        "stream": false
+      }
+    ]
+  },
+  "missionarycast": {
+    "sounds": [
+      {
+        "name": "thedulling:missionarycast",
+        "stream": false
+      }
+    ]
+  },
+  "skycaller": {
+    "subtitle": "subtitles.skycaller",
+    "sounds": [
+      {
+        "name": "thedulling:devourer",
+        "stream": false
+      }
+    ]
+  },
+  "angelic_beam": {
+    "subtitle": "subtitles.angelic_beam",
+    "sounds": [
+      {
+        "name": "thedulling:ripoffvirtuesound",
+        "stream": false
+      }
+    ]
+  },
+  "quasar_cast": {
+    "subtitle": "subtitles.quasar_cast",
+    "sounds": [
+      {
+        "name": "thedulling:quasarbomb",
+        "stream": false
+      }
+    ]
+  },
+  "judgement": {
+    "subtitle": "subtitles.judgement",
+    "sounds": [
+      {
+        "name": "thedulling:judgement",
+        "stream": false
+      }
+    ]
+  },
+  "devourcrunch": {
+    "subtitle": "subtitles.devourcrunch",
+    "sounds": [
+      {
+        "name": "thedulling:eating1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:eating",
+        "stream": false
+      }
+    ]
+  },
+  "devourgrowl": {
+    "subtitle": "subtitles.devourgrowl",
+    "sounds": [
+      {
+        "name": "thedulling:devourgrowl",
+        "stream": false
+      }
+    ]
+  },
+  "consumption": {
+    "subtitle": "subtitles.consumption",
+    "sounds": [
+      {
+        "name": "thedulling:consumption",
+        "stream": false
+      }
+    ]
+  },
+  "shing": {
+    "subtitle": "subtitles.shing",
+    "sounds": [
+      {
+        "name": "thedulling:shing",
+        "stream": false
+      }
+    ]
+  },
+  "villageeater": {
+    "subtitle": "subtitles.villageeater",
+    "sounds": [
+      {
+        "name": "thedulling:villageeater5",
+        "stream": false
+      },
+      {
+        "name": "thedulling:villageeater4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:villageeater3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:villageeater2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:villageeater1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:villageeater",
+        "stream": false
+      }
+    ]
+  },
+  "laser": {
+    "subtitle": "subtitles.laser",
+    "sounds": [
+      {
+        "name": "thedulling:evisceratorshoot",
+        "stream": false
+      }
+    ]
+  },
+  "laserpew": {
+    "subtitle": "subtitles.laserpew",
+    "sounds": [
+      {
+        "name": "thedulling:evisceratorshoot1",
+        "stream": false
+      }
+    ]
+  },
+  "icespike": {
+    "subtitle": "subtitles.icespike",
+    "sounds": [
+      {
+        "name": "thedulling:icespike",
+        "stream": false
+      }
+    ]
+  },
+  "energyboom": {
+    "subtitle": "subtitles.energyboom",
+    "sounds": [
+      {
+        "name": "thedulling:energyboom",
+        "stream": false
+      }
+    ]
+  },
+  "energycharge": {
+    "subtitle": "subtitles.energycharge",
+    "sounds": [
+      {
+        "name": "thedulling:energycharge",
+        "stream": false
+      }
+    ]
+  },
+  "acidsplash": {
+    "subtitle": "subtitles.acidsplash",
+    "sounds": [
+      {
+        "name": "thedulling:acidsplash",
+        "stream": false
+      }
+    ]
+  },
+  "fusionreaction": {
+    "subtitle": "subtitles.fusionreaction",
+    "sounds": [
+      {
+        "name": "thedulling:fusionreaction",
+        "stream": false
+      }
+    ]
+  },
+  "adapticonshriek": {
+    "subtitle": "subtitles.adapticonshriek",
+    "sounds": [
+      {
+        "name": "thedulling:voidangelvocalattackj",
+        "stream": false
+      },
+      {
+        "name": "thedulling:voidangelvocalattacki",
+        "stream": false
+      },
+      {
+        "name": "thedulling:voidangelvocalattackh",
+        "stream": false
+      },
+      {
+        "name": "thedulling:voidangelvocalattackg",
+        "stream": false
+      },
+      {
+        "name": "thedulling:voidangelvocalattackf",
+        "stream": false
+      },
+      {
+        "name": "thedulling:voidangelvocalattacke",
+        "stream": false
+      },
+      {
+        "name": "thedulling:voidangelvocalattackd",
+        "stream": false
+      },
+      {
+        "name": "thedulling:voidangelvocalattackc",
+        "stream": false
+      },
+      {
+        "name": "thedulling:voidangelvocalattackb",
+        "stream": false
+      },
+      {
+        "name": "thedulling:voidangelvocalattacka",
+        "stream": false
+      }
+    ]
+  },
+  "hypernova": {
+    "subtitle": "subtitles.hypernova",
+    "sounds": [
+      {
+        "name": "thedulling:hypernova",
+        "stream": false
+      }
+    ]
+  },
+  "tornado": {
+    "subtitle": "subtitles.tornado",
+    "sounds": [
+      {
+        "name": "thedulling:freesound_community-tornado-sound-better-quality-68141",
+        "stream": false
+      }
+    ]
+  },
+  "nebulaboom": {
+    "subtitle": "subtitles.nebulaboom",
+    "sounds": [
+      {
+        "name": "thedulling:nebulaboom",
+        "stream": false
+      }
+    ]
+  },
+  "defensewave": {
+    "subtitle": "subtitles.defensewave",
+    "sounds": [
+      {
+        "name": "thedulling:defensewave",
+        "stream": false
+      }
+    ]
+  },
+  "sonar": {
+    "subtitle": "subtitles.sonar",
+    "sounds": [
+      {
+        "name": "thedulling:sonarping",
+        "stream": false
+      }
+    ]
+  },
+  "merge": {
+    "subtitle": "subtitles.merge",
+    "sounds": [
+      {
+        "name": "thedulling:merge",
+        "stream": false
+      }
+    ]
+  },
+  "apocalypse": {
+    "subtitle": "subtitles.apocalypse",
+    "sounds": [
+      {
+        "name": "thedulling:apocalypse",
+        "stream": false
+      }
+    ]
+  },
+  "apocalypsenew": {
+    "subtitle": "subtitles.apocalypsenew",
+    "sounds": [
+      {
+        "name": "thedulling:apocalypsefixed",
+        "stream": false
+      }
+    ]
+  },
+  "eldritchambience": {
+    "sounds": [
+      {
+        "name": "thedulling:eldritchambience",
+        "stream": false
+      }
+    ]
+  },
+  "burgeoninghit": {
+    "subtitle": "subtitles.burgeoninghit",
+    "sounds": [
+      {
+        "name": "thedulling:burgeoninghit3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:burgeoninghit2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:burgeoninghit1",
+        "stream": false
+      }
+    ]
+  },
+  "burgeoningdeath": {
+    "subtitle": "subtitles.burgeoningdeath",
+    "sounds": [
+      {
+        "name": "thedulling:burgeoningdeath",
+        "stream": false
+      }
+    ]
+  },
+  "geigercounter": {
+    "subtitle": "subtitles.geigercounter",
+    "sounds": [
+      {
+        "name": "thedulling:radiation",
+        "stream": false
+      }
+    ]
+  },
+  "gorescapeambience": {
+    "sounds": [
+      {
+        "name": "thedulling:gorescapeambient",
+        "stream": false
+      }
+    ]
+  },
+  "gorescapeadditions": {
+    "sounds": [
+      {
+        "name": "thedulling:goreaddition2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorescapeaddition1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:goreaddition",
+        "stream": false
+      }
+    ]
+  },
+  "rift": {
+    "sounds": [
+      {
+        "name": "thedulling:meteoric",
+        "stream": false
+      }
+    ]
+  },
+  "adapticonspeech": {
+    "subtitle": "subtitles.adapticonspeech",
+    "sounds": [
+      {
+        "name": "thedulling:adapticonspeech",
+        "stream": false
+      }
+    ]
+  },
+  "tormentcast": {
+    "subtitle": "subtitles.tormentcast",
+    "sounds": [
+      {
+        "name": "thedulling:bloodcast",
+        "stream": false
+      }
+    ]
+  },
+  "holybladecast": {
+    "sounds": [
+      {
+        "name": "thedulling:holybladecast",
+        "stream": false
+      }
+    ]
+  },
+  "weeping": {
+    "sounds": [
+      {
+        "name": "thedulling:weeping",
+        "stream": true
+      }
+    ]
+  },
+  "gorelickgrumble": {
+    "subtitle": "subtitles.gorelickgrumble",
+    "sounds": [
+      {
+        "name": "thedulling:gorelickgrumble4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelickgrumble3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelickgrumble2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelickgrumble1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelickgrumble",
+        "stream": false
+      }
+    ]
+  },
+  "gorelickdeath": {
+    "subtitle": "subtitles.gorelickdeath",
+    "sounds": [
+      {
+        "name": "thedulling:gorelickdeath1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelickdeath",
+        "stream": false
+      }
+    ]
+  },
+  "gorelickhurt": {
+    "subtitle": "subtitles.gorelickhurt",
+    "sounds": [
+      {
+        "name": "thedulling:gorelickhurt1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:gorelickhurt",
+        "stream": false
+      }
+    ]
+  },
+  "solarbeam": {
+    "subtitle": "subtitles.solarbeam",
+    "sounds": [
+      {
+        "name": "thedulling:solarbeam",
+        "stream": false
+      }
+    ]
+  },
+  "laserwall": {
+    "subtitle": "subtitles.laserwall",
+    "sounds": [
+      {
+        "name": "thedulling:laserwall",
+        "stream": false
+      }
+    ]
+  },
+  "crossbeam": {
+    "subtitle": "subtitles.crossbeam",
+    "sounds": [
+      {
+        "name": "thedulling:crossbeam",
+        "stream": false
+      }
+    ]
+  },
+  "deathstorm": {
+    "subtitle": "subtitles.deathstorm",
+    "sounds": [
+      {
+        "name": "thedulling:deathstorm",
+        "stream": false
+      }
+    ]
+  },
+  "demigodslam": {
+    "subtitle": "subtitles.demigodslam",
+    "sounds": [
+      {
+        "name": "thedulling:slam",
+        "stream": false
+      }
+    ]
+  },
+  "hearthwalker": {
+    "subtitle": "subtitles.hearthwalker",
+    "sounds": [
+      {
+        "name": "thedulling:hearthwalker5",
+        "stream": false
+      },
+      {
+        "name": "thedulling:hearthwalker4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:hearthwalker3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:hearthwalker2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:hearthwalker1",
+        "stream": false
+      }
+    ]
+  },
+  "hearthwalkerstomp": {
+    "subtitle": "subtitles.hearthwalkerstomp",
+    "sounds": [
+      {
+        "name": "thedulling:hearthwalkerstomp",
+        "stream": false
+      }
+    ]
+  },
+  "hearthwalkerdeath": {
+    "subtitle": "subtitles.hearthwalkerdeath",
+    "sounds": [
+      {
+        "name": "thedulling:hearthwalkerdeath",
+        "stream": false
+      }
+    ]
+  },
+  "hearthwalkerhurt": {
+    "subtitle": "subtitles.hearthwalkerhurt",
+    "sounds": [
+      {
+        "name": "thedulling:hearthwalkerhurt1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:hearthwalkerhurt",
+        "stream": false
+      }
+    ]
+  },
+  "haruspexscreech": {
+    "subtitle": "subtitles.haruspexscreech",
+    "sounds": [
+      {
+        "name": "thedulling:haruspex4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:haruspex3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:haruspex2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:haruspex1",
+        "stream": false
+      }
+    ]
+  },
+  "spirestonehit": {
+    "sounds": [
+      {
+        "name": "thedulling:spirestone",
+        "stream": false
+      }
+    ]
+  },
+  "crunch": {
+    "subtitle": "subtitles.crunch",
+    "sounds": [
+      {
+        "name": "thedulling:gulpercrunch",
+        "stream": false
+      }
+    ]
+  },
+  "lancecast": {
+    "subtitle": "subtitles.lancecast",
+    "sounds": [
+      {
+        "name": "thedulling:lance",
+        "stream": false
+      }
+    ]
+  },
+  "absorbing": {
+    "subtitle": "subtitles.absorbing",
+    "sounds": [
+      {
+        "name": "thedulling:absorb",
+        "stream": false
+      }
+    ]
+  },
+  "absorbingbeam": {
+    "subtitle": "subtitles.absorbingbeam",
+    "sounds": [
+      {
+        "name": "thedulling:absorbingbeam",
+        "stream": false
+      }
+    ]
+  },
+  "grandpunch": {
+    "subtitle": "subtitles.grandpunch",
+    "sounds": [
+      {
+        "name": "thedulling:grandpunch",
+        "stream": false
+      }
+    ]
+  },
+  "takeoff": {
+    "subtitle": "subtitles.takeoff",
+    "sounds": [
+      {
+        "name": "thedulling:takeoff",
+        "stream": false
+      }
+    ]
+  },
+  "fahh": {
+    "subtitle": "subtitles.fahh",
+    "sounds": [
+      {
+        "name": "thedulling:fahh-but-louder",
+        "stream": false
+      }
+    ]
+  },
+  "circle": {
+    "subtitle": "subtitles.circle",
+    "sounds": [
+      {
+        "name": "thedulling:8-3",
+        "stream": false
+      }
+    ]
+  },
+  "leaderspawn": {
+    "subtitle": "subtitles.leaderspawn",
+    "sounds": [
+      {
+        "name": "thedulling:leaderspawn",
+        "stream": false
+      }
+    ]
+  },
+  "savageidle": {
+    "subtitle": "subtitles.savageidle",
+    "sounds": [
+      {
+        "name": "thedulling:savageidle2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:savageidle1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:savageidle",
+        "stream": false
+      }
+    ]
+  },
+  "savagehurt": {
+    "subtitle": "subtitles.savagehurt",
+    "sounds": [
+      {
+        "name": "thedulling:savagehurt3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:savagehurt2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:savagehurt1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:savagehurt",
+        "stream": false
+      }
+    ]
+  },
+  "savagedeath": {
+    "subtitle": "subtitles.savagedeath",
+    "sounds": [
+      {
+        "name": "thedulling:savagedeath",
+        "stream": false
+      }
+    ]
+  },
+  "dullgrowl": {
+    "subtitle": "subtitles.dullgrowl",
+    "sounds": [
+      {
+        "name": "thedulling:dullgurgle5",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullgurgle4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullgurgle3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullgurgle2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullgurgle1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullgurgle",
+        "stream": false
+      }
+    ]
+  },
+  "dullgrumble": {
+    "subtitle": "subtitles.dullgrumble",
+    "sounds": [
+      {
+        "name": "thedulling:dullgrumble3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullgrumble2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullgrumble1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullgrumble",
+        "stream": false
+      }
+    ]
+  },
+  "shadowcharge": {
+    "subtitle": "subtitles.shadowcharge",
+    "sounds": [
+      {
+        "name": "thedulling:shadowcharge",
+        "stream": false
+      }
+    ]
+  },
+  "shadowexplosion": {
+    "subtitle": "subtitles.shadowexplosion",
+    "sounds": [
+      {
+        "name": "thedulling:shadowexplosion",
+        "stream": false
+      }
+    ]
+  },
+  "shadowform": {
+    "subtitle": "subtitles.shadowform",
+    "sounds": [
+      {
+        "name": "thedulling:shadowform",
+        "stream": false
+      }
+    ]
+  },
+  "scytheslice": {
+    "sounds": [
+      {
+        "name": "thedulling:slice",
+        "stream": false
+      }
+    ]
+  },
+  "gelspill": {
+    "subtitle": "subtitles.gelspill",
+    "sounds": [
+      {
+        "name": "thedulling:gelspill",
+        "stream": false
+      }
+    ]
+  },
+  "telegraph": {
+    "subtitle": "subtitles.telegraph",
+    "sounds": [
+      {
+        "name": "thedulling:telegraph",
+        "stream": false
+      }
+    ]
+  },
+  "wraithteleport": {
+    "subtitle": "subtitles.wraithteleport",
+    "sounds": [
+      {
+        "name": "thedulling:deepwraith",
+        "stream": false
+      }
+    ]
+  },
+  "hoardergrowl": {
+    "subtitle": "subtitles.hoardergrowl",
+    "sounds": [
+      {
+        "name": "thedulling:hoarderlaugh",
+        "stream": false
+      }
+    ]
+  },
+  "hoarderidle": {
+    "subtitle": "subtitles.hoarderidle",
+    "sounds": [
+      {
+        "name": "thedulling:bonehoarderidle1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:bonehoarderidle",
+        "stream": false
+      }
+    ]
+  },
+  "hoarderburrow": {
+    "subtitle": "subtitles.hoarderburrow",
+    "sounds": [
+      {
+        "name": "thedulling:bonehoarderburrow",
+        "stream": false
+      }
+    ]
+  },
+  "hoarderemerge": {
+    "subtitle": "subtitles.hoarderemerge",
+    "sounds": [
+      {
+        "name": "thedulling:bonehoarderemerge",
+        "stream": false
+      }
+    ]
+  },
+  "drone": {
+    "sounds": [
+      {
+        "name": "thedulling:darkdroning",
+        "stream": false
+      }
+    ]
+  },
+  "flames": {
+    "sounds": [
+      {
+        "name": "thedulling:gma_fireball_blast_projectile_spell_06_356",
+        "stream": false
+      }
+    ]
+  },
+  "cursingcharge": {
+    "subtitle": "subtitles.cursingcharge",
+    "sounds": [
+      {
+        "name": "thedulling:cursingcharge",
+        "stream": false
+      }
+    ]
+  },
+  "stolen": {
+    "subtitle": "subtitles.stolen",
+    "sounds": [
+      {
+        "name": "thedulling:stolen",
+        "stream": false
+      }
+    ]
+  },
+  "mindcontrol": {
+    "subtitle": "subtitles.mindcontrol",
+    "sounds": [
+      {
+        "name": "thedulling:mindcontrol",
+        "stream": false
+      }
+    ]
+  },
+  "hexring": {
+    "subtitle": "subtitles.hexring",
+    "sounds": [
+      {
+        "name": "thedulling:hexring",
+        "stream": false
+      }
+    ]
+  },
+  "poof": {
+    "subtitle": "subtitles.poof",
+    "sounds": [
+      {
+        "name": "thedulling:poof",
+        "stream": false
+      }
+    ]
+  },
+  "stolen1": {
+    "sounds": [
+      {
+        "name": "thedulling:stolenew",
+        "stream": false
+      }
+    ]
+  },
+  "cursenew": {
+    "sounds": [
+      {
+        "name": "thedulling:cursingchargenew",
+        "stream": false
+      }
+    ]
+  },
+  "spellcast": {
+    "sounds": [
+      {
+        "name": "thedulling:spellcast",
+        "stream": false
+      }
+    ]
+  },
+  "destroyercharge": {
+    "subtitle": "subtitles.destroyercharge",
+    "sounds": [
+      {
+        "name": "thedulling:destroyercharge",
+        "stream": false
+      }
+    ]
+  },
+  "interfoldmusic": {
+    "sounds": [
+      {
+        "name": "thedulling:lostinterfoldmusic",
+        "stream": true
+      }
+    ]
+  },
+  "anchorite": {
+    "subtitle": "subtitles.anchorite",
+    "sounds": [
+      {
+        "name": "thedulling:anchoriteidle",
+        "stream": false
+      }
+    ]
+  },
+  "anchorite_crush": {
+    "sounds": [
+      {
+        "name": "thedulling:crush",
+        "stream": false
+      }
+    ]
+  },
+  "virtuesound": {
+    "subtitle": "subtitles.virtuesound",
+    "sounds": [
+      {
+        "name": "thedulling:glyph",
+        "stream": false
+      }
+    ]
+  },
+  "dull_growl_guttural": {
+    "sounds": [
+      {
+        "name": "thedulling:dullbrap7",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullbrap6",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullbrap5",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullbrap4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullbrap3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullbrap2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullbrap1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:dullbrap",
+        "stream": false
+      }
+    ]
+  },
+  "portal": {
+    "subtitle": "subtitles.portal",
+    "sounds": [
+      {
+        "name": "thedulling:portal",
+        "stream": false
+      }
+    ]
+  },
+  "kazotskykick": {
+    "subtitle": "subtitles.kazotskykick",
+    "sounds": [
+      {
+        "name": "thedulling:kazotskykick",
+        "stream": true
+      }
+    ]
+  },
+  "kazotsky_kick": {
+    "subtitle": "subtitles.kazotsky_kick",
+    "sounds": [
+      {
+        "name": "thedulling:kazotsky_kick",
+        "stream": true
+      }
+    ]
+  },
+  "kazotsky_kick_mono": {
+    "subtitle": "subtitles.kazotsky_kick_mono",
+    "sounds": [
+      {
+        "name": "thedulling:kazotsky_kick_mono",
+        "stream": true
+      }
+    ]
+  },
+  "electricity": {
+    "subtitle": "subtitles.electricity",
+    "sounds": [
+      {
+        "name": "thedulling:electricity",
+        "stream": false
+      }
+    ]
+  },
+  "beamloop": {
+    "sounds": [
+      {
+        "name": "thedulling:beamloop",
+        "stream": true
+      }
+    ]
+  },
+  "beam_loop": {
+    "sounds": [
+      {
+        "name": "thedulling:beamloop1",
+        "stream": true
+      }
+    ]
+  },
+  "timestart": {
+    "subtitle": "subtitles.timestart",
+    "sounds": [
+      {
+        "name": "thedulling:timestart",
+        "stream": false
+      }
+    ]
+  },
+  "timefinish": {
+    "subtitle": "subtitles.timefinish",
+    "sounds": [
+      {
+        "name": "thedulling:timefinish",
+        "stream": false
+      }
+    ]
+  },
+  "chronolaser": {
+    "subtitle": "subtitles.chronolaser",
+    "sounds": [
+      {
+        "name": "thedulling:chronolaser",
+        "stream": false
+      }
+    ]
+  },
+  "chronomancerlaugh": {
+    "subtitle": "subtitles.chronomancerlaugh",
+    "sounds": [
+      {
+        "name": "thedulling:entratidoppelgangermitwlaughe",
+        "stream": false
+      },
+      {
+        "name": "thedulling:entratidoppelgangermitwlaughd",
+        "stream": false
+      },
+      {
+        "name": "thedulling:entratidoppelgangermitwlaughc",
+        "stream": false
+      },
+      {
+        "name": "thedulling:entratidoppelgangermitwlaughb",
+        "stream": false
+      },
+      {
+        "name": "thedulling:entratidoppelgangermitwlaugha",
+        "stream": false
+      }
+    ]
+  },
+  "clocktick": {
+    "subtitle": "subtitles.clocktick",
+    "sounds": [
+      {
+        "name": "thedulling:clocktick",
+        "stream": false
+      }
+    ]
+  },
+  "dullingshoot": {
+    "sounds": [
+      {
+        "name": "thedulling:dullingshoot",
+        "stream": false
+      }
+    ]
+  },
+  "rage_growl": {
+    "subtitle": "subtitles.rage_growl",
+    "sounds": [
+      {
+        "name": "thedulling:rage_growl",
+        "stream": false
+      }
+    ]
+  },
+  "lamentation": {
+    "sounds": [
+      {
+        "name": "thedulling:lament",
+        "stream": true
+      }
+    ]
+  },
+  "desolatewind": {
+    "sounds": [
+      {
+        "name": "thedulling:desolate_winds",
+        "stream": false
+      }
+    ]
+  },
+  "gorescapewind": {
+    "sounds": [
+      {
+        "name": "thedulling:gorescape_wind",
+        "stream": false
+      }
+    ]
+  },
+  "arcane_abyss_additions": {
+    "sounds": [
+      {
+        "name": "thedulling:arcaneaddition4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:arcaneaddition3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:arcaneaddition2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:arcaneaddition1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:arcaneaddition",
+        "stream": false
+      }
+    ]
+  },
+  "drifteridle": {
+    "subtitle": "subtitles.drifteridle",
+    "sounds": [
+      {
+        "name": "thedulling:drifteridle4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:drifteridle3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:drifteridle2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:drifteridle1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:drifteridle",
+        "stream": false
+      }
+    ]
+  },
+  "drifterhurt": {
+    "subtitle": "subtitles.drifterhurt",
+    "sounds": [
+      {
+        "name": "thedulling:drifterhurt3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:drifterhurt2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:drifterhurt1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:drifterhurt",
+        "stream": false
+      }
+    ]
+  },
+  "drifterdeath": {
+    "subtitle": "subtitles.drifterdeath",
+    "sounds": [
+      {
+        "name": "thedulling:drifterdeath",
+        "stream": false
+      }
+    ]
+  },
+  "drifterteleport": {
+    "subtitle": "subtitles.drifterteleport",
+    "sounds": [
+      {
+        "name": "thedulling:driftertp2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:driftertp",
+        "stream": false
+      }
+    ]
+  },
+  "shredding": {
+    "subtitle": "subtitles.shredding",
+    "sounds": [
+      {
+        "name": "thedulling:shredding",
+        "stream": false
+      }
+    ]
+  },
+  "crystaladditions": {
+    "sounds": [
+      {
+        "name": "thedulling:crystal4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:crystal3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:crystal2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:crystal",
+        "stream": false
+      },
+      {
+        "name": "thedulling:crystal1",
+        "stream": false
+      }
+    ]
+  },
+  "grasswalkmono": {
+    "sounds": [
+      {
+        "name": "thedulling:grasswalkmono",
+        "stream": true
+      }
+    ]
+  },
+  "moongrainsmono": {
+    "sounds": [
+      {
+        "name": "thedulling:moongrainsmono",
+        "stream": true
+      }
+    ]
+  },
+  "grazetheroofmono": {
+    "sounds": [
+      {
+        "name": "thedulling:grazetheroofmono",
+        "stream": true
+      }
+    ]
+  },
+  "rigormormistmono": {
+    "sounds": [
+      {
+        "name": "thedulling:rigormormistmono",
+        "stream": true
+      }
+    ]
+  },
+  "waterygravesmono": {
+    "sounds": [
+      {
+        "name": "thedulling:waterygravesmono",
+        "stream": true
+      }
+    ]
+  },
+  "sun_darkness": {
+    "sounds": [
+      {
+        "name": "thedulling:sun_darkness",
+        "stream": false
+      }
+    ]
+  },
+  "sun_bell": {
+    "sounds": [
+      {
+        "name": "thedulling:eclipse_bell",
+        "stream": false
+      }
+    ]
+  },
+  "armageddon": {
+    "sounds": [
+      {
+        "name": "thedulling:armageddon_cometh",
+        "stream": false
+      }
+    ]
+  },
+  "firstbornspawn": {
+    "sounds": [
+      {
+        "name": "thedulling:firstbornspawn",
+        "stream": false
+      }
+    ]
+  },
+  "firstbornwind": {
+    "sounds": [
+      {
+        "name": "thedulling:avatar_wind",
+        "stream": true
+      }
+    ]
+  },
+  "hungryfirstborn": {
+    "sounds": [
+      {
+        "name": "thedulling:hungryfirstborn",
+        "stream": false
+      }
+    ]
+  },
+  "firstbornemerge": {
+    "sounds": [
+      {
+        "name": "thedulling:firstbornemerge",
+        "stream": false
+      }
+    ]
+  },
+  "firstborntendril": {
+    "sounds": [
+      {
+        "name": "thedulling:firstbornteleport",
+        "stream": false
+      }
+    ]
+  },
+  "firstborntendrilmono": {
+    "sounds": [
+      {
+        "name": "thedulling:firstborntendrilmono",
+        "stream": false
+      }
+    ]
+  },
+  "firstbornescape": {
+    "sounds": [
+      {
+        "name": "thedulling:firstbornescape",
+        "stream": false
+      }
+    ]
+  },
+  "firstbornhyper": {
+    "sounds": [
+      {
+        "name": "thedulling:mitwslinkydeatha",
+        "stream": false
+      }
+    ]
+  },
+  "universe_beam": {
+    "sounds": [
+      {
+        "name": "thedulling:universe_beam",
+        "stream": false
+      }
+    ]
+  },
+  "node_heartbeat": {
+    "subtitle": "subtitles.node_heartbeat",
+    "sounds": [
+      {
+        "name": "thedulling:node_beat",
+        "stream": false
+      }
+    ]
+  },
+  "mockery": {
+    "subtitle": "subtitles.mockery",
+    "sounds": [
+      {
+        "name": "thedulling:mockery4",
+        "stream": false
+      },
+      {
+        "name": "thedulling:mockery3",
+        "stream": false
+      },
+      {
+        "name": "thedulling:mockery2",
+        "stream": false
+      },
+      {
+        "name": "thedulling:mockery1",
+        "stream": false
+      },
+      {
+        "name": "thedulling:mockery",
+        "stream": false
+      }
+    ]
+  }
+}

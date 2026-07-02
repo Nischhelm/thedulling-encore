@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:black_ice_shard"
+    }
+  },
+  "result": {
+    "item": "thedulling:black_ice_block",
+    "count": 4
+  }
+}

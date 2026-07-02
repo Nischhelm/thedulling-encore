@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/machinefaceblank",
+    "up": "thedulling:block/machinefaceblank",
+    "north": "thedulling:block/vacuum_fan",
+    "east": "thedulling:block/machinefaceblank",
+    "south": "thedulling:block/machinefaceblank",
+    "west": "thedulling:block/machinefaceblank",
+    "particle": "thedulling:block/machinefaceblank"
+  },
+  "render_type": "solid"
+}

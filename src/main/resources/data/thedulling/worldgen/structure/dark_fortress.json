@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:jigsaw",
+  "start_pool": "thedulling:dark_fortress",
+  "size": 1,
+  "max_distance_from_center": 64,
+  "spawn_overrides": {},
+  "step": "strongholds",
+  "terrain_adaptation": "none",
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "absolute": -59
+    },
+    "max_inclusive": {
+      "absolute": -58
+    }
+  },
+  "biomes": [
+    "thedulling:lost_expanse",
+    "thedulling:forlorn_growth",
+    "thedulling:shattered_crags",
+    "thedulling:arcane_abyss"
+  ],
+  "use_expansion_hack": false
+}

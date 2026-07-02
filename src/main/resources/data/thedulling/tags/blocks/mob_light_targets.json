@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:lantern",
+    "minecraft:torchflower",
+    "minecraft:potted_torchflower",
+    "minecraft:redstone_lamp",
+    "minecraft:shroomlight",
+    "minecraft:glowstone",
+    "minecraft:torch",
+    "minecraft:wall_torch",
+    "minecraft:ochre_froglight",
+    "minecraft:jack_o_lantern"
+  ]
+}

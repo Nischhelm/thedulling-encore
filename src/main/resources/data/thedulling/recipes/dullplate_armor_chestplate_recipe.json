@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a a",
+    "bcb",
+    "cbc"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dense_copper_ingot"
+    },
+    "b": {
+      "item": "thedulling:basic_core"
+    },
+    "c": {
+      "item": "thedulling:remains"
+    }
+  },
+  "result": {
+    "item": "thedulling:dullplate_armor_chestplate",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:iron_ingot"
+    },
+    "b": {
+      "item": "minecraft:diamond"
+    },
+    "c": {
+      "item": "thedulling:engineering_upgrade_template"
+    }
+  },
+  "result": {
+    "item": "thedulling:engineering_upgrade_template",
+    "count": 2
+  }
+}

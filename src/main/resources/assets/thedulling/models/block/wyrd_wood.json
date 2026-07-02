@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "thedulling:block/hi_log_side",
+    "particle": "thedulling:block/hi_log_side"
+  },
+  "render_type": "solid"
+}

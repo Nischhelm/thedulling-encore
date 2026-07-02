@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:marked_dullstone"
+    }
+  },
+  "result": {
+    "item": "thedulling:cracked_dullstone_bricks",
+    "count": 4
+  }
+}

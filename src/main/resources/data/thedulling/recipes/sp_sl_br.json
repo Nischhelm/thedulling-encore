@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:spirestone_bricks"
+    }
+  },
+  "result": {
+    "item": "thedulling:spirestone_brick_slab",
+    "count": 6
+  }
+}

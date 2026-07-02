@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/thulitecluster",
+    "up": "thedulling:block/thulitecluster",
+    "north": "thedulling:block/thulitecluster",
+    "east": "thedulling:block/thulitecluster",
+    "south": "thedulling:block/thulitecluster",
+    "west": "thedulling:block/thulitecluster",
+    "particle": "thedulling:block/thulitecluster"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "thedulling:custom/depthcap",
+  "textures": {
+    "all": "thedulling:block/depth_cap",
+    "particle": "thedulling:block/depth_cap",
+    "2": "thedulling:block/depth_cap"
+  },
+  "render_type": "cutout_mipped"
+}

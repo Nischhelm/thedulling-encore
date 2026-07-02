@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:packed_dullstone"
+    }
+  },
+  "result": {
+    "item": "thedulling:dullstone_pillar",
+    "count": 4
+  }
+}

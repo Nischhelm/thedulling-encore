@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab ",
+    "bcb",
+    " ba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:ancient_cogwheel"
+    },
+    "b": {
+      "item": "minecraft:arrow"
+    },
+    "c": {
+      "item": "thedulling:dense_copper_ingot"
+    }
+  },
+  "result": {
+    "item": "thedulling:cogloader",
+    "count": 1
+  }
+}

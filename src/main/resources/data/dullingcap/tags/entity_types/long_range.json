@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:haruspex",
+    "thedulling:rampart",
+    "thedulling:dullcopter",
+    "thedulling:judgement",
+    "thedulling:eviscerator",
+    "thedulling:holy_vassal"
+  ]
+}

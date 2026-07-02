@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dullstone_bricks"
+    },
+    "b": {
+      "item": "thedulling:gaze_rod"
+    },
+    "c": {
+      "item": "thedulling:ancient_cogwheel"
+    },
+    "d": {
+      "item": "minecraft:ancient_debris"
+    }
+  },
+  "result": {
+    "item": "thedulling:repairing_sacrifice",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:gorelick",
+    "thedulling:gorelick_merchant",
+    "thedulling:gorelick_taskmaster",
+    "thedulling:gorelick_healer",
+    "thedulling:gorelick_tumor",
+    "thedulling:goreling"
+  ]
+}

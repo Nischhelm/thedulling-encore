@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:glacial_shard"
+    }
+  },
+  "result": {
+    "item": "thedulling:frigid_power_stone",
+    "count": 1
+  }
+}

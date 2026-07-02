@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "thedulling:block/chiseled_dullstone",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "thedulling:block/chiseled_dullstone"
+    },
+    "axis=z": {
+      "model": "thedulling:block/chiseled_dullstone",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dullstone_bricks"
+    },
+    "b": {
+      "item": "minecraft:powder_snow_bucket"
+    },
+    "c": {
+      "item": "minecraft:blue_ice"
+    },
+    "d": {
+      "item": "thedulling:black_ice_shard"
+    }
+  },
+  "result": {
+    "item": "thedulling:freezing_sacrifice",
+    "count": 1
+  }
+}

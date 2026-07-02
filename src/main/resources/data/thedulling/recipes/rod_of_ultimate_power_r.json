@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcd",
+    "ecf"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:rod_of_radiance"
+    },
+    "b": {
+      "item": "thedulling:rod_of_conviction"
+    },
+    "c": {
+      "item": "thedulling:cosmic_gold_ingot"
+    },
+    "d": {
+      "item": "thedulling:rod_of_chaos"
+    },
+    "e": {
+      "item": "thedulling:rod_of_conjuring"
+    },
+    "f": {
+      "item": "thedulling:rod_of_torment"
+    }
+  },
+  "result": {
+    "item": "thedulling:rod_of_ultimate_power",
+    "count": 1
+  }
+}

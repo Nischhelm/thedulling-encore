@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:watchful_dullstone"
+    }
+  },
+  "result": {
+    "item": "thedulling:watchful_dullstone_pillar",
+    "count": 2
+  }
+}

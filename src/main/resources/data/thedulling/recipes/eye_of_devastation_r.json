@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "abc",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:memory"
+    },
+    "b": {
+      "item": "thedulling:drifter_eye"
+    },
+    "c": {
+      "item": "thedulling:ancient_cogwheel"
+    }
+  },
+  "result": {
+    "item": "thedulling:eye_of_devastation",
+    "count": 1
+  }
+}

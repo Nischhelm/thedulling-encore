@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:huge_fungus",
+  "config": {
+    "valid_base_block": {
+      "Name": "thedulling:eldritch_nylium"
+    },
+    "stem_state": {
+      "Name": "thedulling:eldritch_log"
+    },
+    "hat_state": {
+      "Name": "thedulling:eldritch_wart"
+    },
+    "decor_state": {
+      "Name": "minecraft:shroomlight"
+    },
+    "replaceable_blocks": {
+      "type": "minecraft:matching_blocks",
+      "blocks": "#replaceable_by_trees"
+    }
+  }
+}

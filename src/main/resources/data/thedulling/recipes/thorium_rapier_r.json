@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " a ",
+    "bc "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:raw_thorium"
+    },
+    "b": {
+      "item": "thedulling:gaze_rod"
+    },
+    "c": {
+      "item": "thedulling:ancient_cogwheel"
+    }
+  },
+  "result": {
+    "item": "thedulling:thorium_rapier",
+    "count": 1
+  }
+}

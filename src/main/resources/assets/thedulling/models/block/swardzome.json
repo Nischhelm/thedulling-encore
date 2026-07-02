@@ -1,0 +1,8 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "thedulling:block/swardzome",
+    "particle": "thedulling:block/swardzome"
+  },
+  "render_type": "cutout"
+}

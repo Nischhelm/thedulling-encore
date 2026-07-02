@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:godflesh_brick_wall",
+    "thedulling:spirestone_tile_wall",
+    "thedulling:spirestone_brick_wall",
+    "thedulling:cobbled_spirestone_wall",
+    "thedulling:travertine_brick_wall",
+    "thedulling:endullstone_brick_wall",
+    "thedulling:tenebrite_brick_wall",
+    "thedulling:bloomstone_brick_wall",
+    "thedulling:darkslate_brick_wall",
+    "thedulling:dullstone_brick_wall"
+  ]
+}

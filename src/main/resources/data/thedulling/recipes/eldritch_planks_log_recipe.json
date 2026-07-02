@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "thedulling:eldritch_log"
+    }
+  ],
+  "result": {
+    "item": "thedulling:eldritch_planks",
+    "count": 4
+  }
+}

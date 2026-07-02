@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/birch_log_top",
+    "up": "thedulling:block/birch_log_top",
+    "north": "thedulling:block/burgeoningheart",
+    "east": "thedulling:block/burgeoningheart",
+    "south": "thedulling:block/burgeoningheart",
+    "west": "thedulling:block/burgeoningheart",
+    "particle": "thedulling:block/birch_log_top"
+  },
+  "render_type": "solid"
+}

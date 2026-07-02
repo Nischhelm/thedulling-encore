@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:destroyer",
+    "thedulling:great_devourer",
+    "thedulling:stain",
+    "thedulling:warpmind",
+    "thedulling:bone_hoarder",
+    "thedulling:terraformer",
+    "thedulling:dullwyrm_body",
+    "thedulling:dullwyrm_head",
+    "thedulling:colossus"
+  ]
+}

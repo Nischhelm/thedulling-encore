@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "thedulling:block/mourning_turnip_plant"
+  }
+}

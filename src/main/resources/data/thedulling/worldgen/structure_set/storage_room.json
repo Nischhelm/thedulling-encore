@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "thedulling:storage_room",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 24,
+    "separation": 12,
+    "salt": 341742751
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/barrensand",
+    "up": "thedulling:block/barrensand",
+    "north": "thedulling:block/barrensand",
+    "east": "thedulling:block/barrensand",
+    "south": "thedulling:block/barrensand",
+    "west": "thedulling:block/barrensand",
+    "particle": "thedulling:block/barrensand"
+  },
+  "render_type": "solid"
+}

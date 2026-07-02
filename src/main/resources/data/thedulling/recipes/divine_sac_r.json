@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dullstone_bricks"
+    },
+    "b": {
+      "item": "thedulling:dark_remains"
+    },
+    "c": {
+      "item": "thedulling:sacred_artifact"
+    }
+  },
+  "result": {
+    "item": "thedulling:divine_sacrifice",
+    "count": 1
+  }
+}

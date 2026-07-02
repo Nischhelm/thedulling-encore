@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:oblivion_power_cell"
+    },
+    "b": {
+      "item": "thedulling:dark_remains"
+    },
+    "c": {
+      "item": "thedulling:sacred_artifact"
+    }
+  },
+  "result": {
+    "item": "thedulling:cosmic_gold_ingot",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "thedulling:block/bloombrick",
+    "bottom": "thedulling:block/bloombrick",
+    "top": "thedulling:block/bloombrick",
+    "side": "thedulling:block/bloombrick"
+  },
+  "render_type": "solid"
+}

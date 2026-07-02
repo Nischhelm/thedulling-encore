@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:choir",
+    "thedulling:dull_healer",
+    "thedulling:haruspex",
+    "thedulling:stalker",
+    "thedulling:healing_pylon",
+    "thedulling:kaiser"
+  ]
+}

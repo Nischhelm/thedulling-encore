@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/freezingsacrifice",
+    "up": "thedulling:block/freezingsacrifice",
+    "north": "thedulling:block/freezingsacrifice",
+    "east": "thedulling:block/freezingsacrifice",
+    "south": "thedulling:block/freezingsacrifice",
+    "west": "thedulling:block/freezingsacrifice",
+    "particle": "thedulling:block/freezingsacrifice"
+  },
+  "render_type": "solid"
+}

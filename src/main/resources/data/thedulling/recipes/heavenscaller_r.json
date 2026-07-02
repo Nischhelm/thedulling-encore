@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "thedulling:forgotten_upgrade_template"
+  },
+  "base": {
+    "item": "thedulling:verglasteel_sword"
+  },
+  "addition": {
+    "item": "thedulling:skycaller_core"
+  },
+  "result": {
+    "item": "thedulling:heavenscaller"
+  }
+}

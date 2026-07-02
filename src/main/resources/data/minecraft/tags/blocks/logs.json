@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:wyrd_log",
+    "thedulling:stripped_wyrd_log",
+    "thedulling:stripped_wyrd_wood",
+    "thedulling:wyrd_wood",
+    "thedulling:eldritch_wood",
+    "thedulling:eldritch_log",
+    "thedulling:burgeoning_heart",
+    "thedulling:heart_of_the_matriarch",
+    "thedulling:elderwood_wood",
+    "thedulling:elderwood_log"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/scrapedshit",
+    "up": "thedulling:block/scrapedshit",
+    "north": "thedulling:block/scrapedshit",
+    "east": "thedulling:block/scrapedshit",
+    "south": "thedulling:block/scrapedshit",
+    "west": "thedulling:block/scrapedshit",
+    "particle": "thedulling:block/scrapedshit"
+  },
+  "render_type": "solid"
+}

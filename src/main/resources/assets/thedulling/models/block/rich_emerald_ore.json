@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/dwarvenemerald",
+    "up": "thedulling:block/dwarvenemerald",
+    "north": "thedulling:block/dwarvenemerald",
+    "east": "thedulling:block/dwarvenemerald",
+    "south": "thedulling:block/dwarvenemerald",
+    "west": "thedulling:block/dwarvenemerald",
+    "particle": "thedulling:block/dwarvenemerald"
+  },
+  "render_type": "solid"
+}

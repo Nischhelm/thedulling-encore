@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dullstone_bricks"
+    },
+    "b": {
+      "item": "thedulling:sacred_bronze_ingot"
+    }
+  },
+  "result": {
+    "item": "thedulling:ritual_core",
+    "count": 1
+  }
+}

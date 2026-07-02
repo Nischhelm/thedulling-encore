@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "thedulling:verglasteel_upgrade_template"
+  },
+  "base": {
+    "item": "thedulling:leaf_boots"
+  },
+  "addition": {
+    "item": "thedulling:verglasteel_ingot"
+  },
+  "result": {
+    "item": "thedulling:frostleaf_boots"
+  }
+}

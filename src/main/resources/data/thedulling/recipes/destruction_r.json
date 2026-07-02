@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "thedulling:forgotten_upgrade_template"
+  },
+  "base": {
+    "item": "thedulling:sacred_sword"
+  },
+  "addition": {
+    "item": "thedulling:destroyer_core"
+  },
+  "result": {
+    "item": "thedulling:destruction"
+  }
+}

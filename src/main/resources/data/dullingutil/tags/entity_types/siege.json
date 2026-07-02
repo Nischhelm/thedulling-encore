@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:destroyer",
+    "thedulling:collector",
+    "thedulling:snatcher",
+    "thedulling:sculk_disciple",
+    "thedulling:judgement",
+    "thedulling:gospeler",
+    "thedulling:driller",
+    "thedulling:crusher",
+    "thedulling:kaiser",
+    "thedulling:archon"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:keres_metal_shovel",
+    "thedulling:elderwood_shovel",
+    "thedulling:verglasteel_shovel",
+    "thedulling:shadow_shovel",
+    "thedulling:plangent_shovel",
+    "thedulling:cosmic_gold_shovel",
+    "thedulling:morphing_shovel",
+    "thedulling:sacred_shovel"
+  ]
+}

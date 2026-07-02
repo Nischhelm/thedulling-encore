@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "thedulling:blooming_dulling",
+  "spawners": {
+    "type": "thedulling:stargazer_anchorite",
+    "weight": 4,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

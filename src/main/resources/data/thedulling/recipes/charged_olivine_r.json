@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:raw_olivine"
+    },
+    "b": {
+      "item": "thedulling:condemned_soul"
+    }
+  },
+  "result": {
+    "item": "thedulling:charged_olivine",
+    "count": 1
+  }
+}

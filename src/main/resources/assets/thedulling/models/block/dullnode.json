@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/garantikstone",
+    "up": "thedulling:block/garantikstone",
+    "north": "thedulling:block/garantikstone",
+    "east": "thedulling:block/garantikstone",
+    "south": "thedulling:block/garantikstone",
+    "west": "thedulling:block/garantikstone",
+    "particle": "thedulling:block/garantikstone"
+  },
+  "render_type": "solid"
+}

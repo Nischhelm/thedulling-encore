@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "thedulling:the_heart_of_the_dulling",
+  "spawners": {
+    "type": "thedulling:runner",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 4
+  }
+}

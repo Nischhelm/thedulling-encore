@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/radiantwardnew",
+    "up": "thedulling:block/radiantwardnew",
+    "north": "thedulling:block/radiantwardnew",
+    "east": "thedulling:block/radiantwardnew",
+    "south": "thedulling:block/radiantwardnew",
+    "west": "thedulling:block/radiantwardnew",
+    "particle": "thedulling:block/radiantwardnew"
+  },
+  "render_type": "solid"
+}

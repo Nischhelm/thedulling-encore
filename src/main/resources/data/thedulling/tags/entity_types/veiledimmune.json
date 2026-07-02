@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "ender_dragon",
+    "warden",
+    "thedulling:radiant_golem",
+    "thedulling:yvxz",
+    "thedulling:dispenser_golem",
+    "iron_golem",
+    "snow_golem",
+    "thedulling:gorelick",
+    "thedulling:gorelick_merchant",
+    "thedulling:gorelick_taskmaster",
+    "thedulling:gorelick_healer",
+    "thedulling:gorelick_tumor",
+    "shulker",
+    "elder_guardian",
+    "evoker",
+    "illusioner",
+    "wither",
+    "wolf",
+    "thedulling:stratager",
+    "thedulling:burgeoning",
+    "thedulling:friendly_shattered_construct",
+    "thedulling:shattered_construct",
+    "thedulling:hearthwalker",
+    "thedulling:shattered_titan",
+    "thedulling:thraggager"
+  ]
+}

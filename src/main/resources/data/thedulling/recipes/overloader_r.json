@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "deb",
+    "dda"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:gaze_rod"
+    },
+    "b": {
+      "item": "thedulling:ancient_cogwheel"
+    },
+    "c": {
+      "item": "thedulling:basic_core"
+    },
+    "d": {
+      "item": "thedulling:grieving_rope"
+    },
+    "e": {
+      "item": "minecraft:tripwire_hook"
+    }
+  },
+  "result": {
+    "item": "thedulling:overloader",
+    "count": 1
+  }
+}

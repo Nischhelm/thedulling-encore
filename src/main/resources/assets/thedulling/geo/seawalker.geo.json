@@ -1,0 +1,73 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "full",
+					"pivot": [0, -1, 0]
+				},
+				{
+					"name": "body",
+					"parent": "full",
+					"pivot": [0, 15, 0],
+					"cubes": [
+						{"origin": [-9, 15, -9], "size": [18, 3, 18], "uv": [0, 25]},
+						{"origin": [-5, 14, -7], "size": [10, 1, 14], "uv": [54, 61]},
+						{"origin": [-8, 15.5, -10], "size": [16, 5.5, 20], "uv": [0, 0]},
+						{"origin": [-5, 16.5, -5], "size": [10, 6.5, 17], "pivot": [0, 18, 0], "rotation": [17.5, 0, 0], "uv": [0, 46]},
+						{"origin": [-6, 13, -6], "size": [12, 3, 12], "uv": [54, 46]}
+					]
+				},
+				{
+					"name": "foreleg1",
+					"parent": "full",
+					"pivot": [-5.5, 15, -5.5],
+					"rotation": [-15, 0, 15],
+					"cubes": [
+						{"origin": [-7.65445, -2.98112, -8.89363], "size": [2, 12, 4], "pivot": [-7.15445, -2.98112, -6.89363], "rotation": [0, -45, 0], "uv": [8, 69]},
+						{"origin": [-7.15445, -1.98112, -6.89363], "size": [2.5, 18, 2.5], "uv": [0, 69]}
+					]
+				},
+				{
+					"name": "foreleg2",
+					"parent": "full",
+					"pivot": [5.5, 15, -5.5],
+					"rotation": [-15, 0, -15],
+					"cubes": [
+						{"origin": [5.65445, -2.98112, -8.89363], "size": [2, 12, 4], "pivot": [7.15445, -2.98112, -6.89363], "rotation": [0, 45, 0], "uv": [20, 69]},
+						{"origin": [4.65445, -1.98112, -6.89363], "size": [2.5, 18, 2.5], "uv": [32, 69]}
+					]
+				},
+				{
+					"name": "foreleg3",
+					"parent": "full",
+					"pivot": [-5.5, 15, 5.5],
+					"rotation": [15, 0, 15],
+					"cubes": [
+						{"origin": [-7.65445, -2.98112, 4.89363], "size": [2, 12, 4], "pivot": [-7.15445, -2.98112, 6.89363], "rotation": [0, 45, 0], "uv": [40, 69]},
+						{"origin": [-7.15445, -1.98112, 4.39363], "size": [2.5, 18, 2.5], "uv": [72, 0]}
+					]
+				},
+				{
+					"name": "foreleg4",
+					"parent": "full",
+					"pivot": [5.5, 15, 5.5],
+					"rotation": [15, 0, -15],
+					"cubes": [
+						{"origin": [5.65445, -2.98112, 4.89363], "size": [2, 12, 4], "pivot": [7.15445, -2.98112, 6.89363], "rotation": [0, -45, 0], "uv": [72, 20]},
+						{"origin": [4.65445, -1.98112, 4.39363], "size": [2.5, 18, 2.5], "uv": [52, 76]}
+					]
+				}
+			]
+		}
+	]
+}

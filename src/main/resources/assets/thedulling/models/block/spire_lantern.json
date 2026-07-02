@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/spire_lantern",
+    "up": "thedulling:block/spire_lantern",
+    "north": "thedulling:block/spire_lantern",
+    "east": "thedulling:block/spire_lantern",
+    "south": "thedulling:block/spire_lantern",
+    "west": "thedulling:block/spire_lantern",
+    "particle": "thedulling:block/spire_lantern"
+  },
+  "render_type": "solid"
+}

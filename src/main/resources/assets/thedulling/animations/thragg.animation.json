@@ -1,0 +1,81 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.model.new": {
+			"loop": true,
+			"bones": {
+				"Cape": {
+					"rotation": {
+						"vector": [24.5751, -18.8652, 13.6698]
+					},
+					"position": {
+						"vector": [-2, 2, 0]
+					}
+				},
+				"robe": {
+					"rotation": {
+						"vector": [0, 0, 5]
+					},
+					"position": {
+						"vector": [0, -1, 0]
+					}
+				},
+				"Body": {
+					"rotation": {
+						"vector": [0, 12.5, 0]
+					}
+				},
+				"Chest": {
+					"rotation": {
+						"vector": [12.5, 0, 0]
+					}
+				},
+				"Head": {
+					"rotation": {
+						"vector": [-4.9041, -10.0186, -0.442]
+					}
+				},
+				"Arm": {
+					"rotation": {
+						"vector": [0, 0, -7.5]
+					}
+				},
+				"Leg": {
+					"rotation": {
+						"vector": [-0.9892, 9.9496, -0.079]
+					},
+					"position": {
+						"vector": [-2, -5, 0]
+					}
+				},
+				"all": {
+					"rotation": {
+						"vector": [-10, 0, 0]
+					}
+				},
+				"Arm2": {
+					"rotation": {
+						"vector": [-120.4626, -39.2735, 8.2902]
+					},
+					"position": {
+						"vector": [-9, -15, 5]
+					}
+				},
+				"Leg2": {
+					"rotation": {
+						"vector": [-0.6574, 7.4713, 2.4571]
+					},
+					"position": {
+						"vector": [-2, -4, 0]
+					}
+				}
+			}
+		},
+		"animation.model.new2": {
+			"loop": true
+		},
+		"idle": {
+			"loop": true
+		}
+	}
+}

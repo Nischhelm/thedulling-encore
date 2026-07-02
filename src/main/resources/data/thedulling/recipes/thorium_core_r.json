@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dullstone_bricks"
+    },
+    "b": {
+      "item": "thedulling:raw_thorium"
+    },
+    "c": {
+      "item": "thedulling:basic_core"
+    }
+  },
+  "result": {
+    "item": "thedulling:thorium_core",
+    "count": 1
+  }
+}

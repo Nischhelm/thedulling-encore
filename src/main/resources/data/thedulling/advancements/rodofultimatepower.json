@@ -1,0 +1,25 @@
+{
+  "parent": "thedulling:heavenforged",
+  "display": {
+    "icon": { "item": "thedulling:rod_of_ultimate_power" },
+    "title": { "text": "Infinity Stones" },
+    "description": { "text": "Craft the Rod of Ultimate Power, the pinnacle of Magic Weapons." },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_rod": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["thedulling:rod_of_ultimate_power"] }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["has_rod"]
+  ]
+}

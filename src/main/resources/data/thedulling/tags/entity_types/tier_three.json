@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:summoner",
+    "thedulling:prosecutor",
+    "thedulling:legatus",
+    "thedulling:haruspex",
+    "thedulling:mycofex",
+    "thedulling:missionary",
+    "thedulling:kaiser",
+    "thedulling:archon",
+    "thedulling:blackguard"
+  ]
+}

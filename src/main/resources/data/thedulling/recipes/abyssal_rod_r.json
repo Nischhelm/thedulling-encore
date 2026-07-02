@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "abc",
+    "b c"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:salacian_scale"
+    },
+    "b": {
+      "item": "thedulling:gaze_rod"
+    },
+    "c": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "item": "thedulling:abyssal_fishing_rod",
+    "count": 1
+  }
+}

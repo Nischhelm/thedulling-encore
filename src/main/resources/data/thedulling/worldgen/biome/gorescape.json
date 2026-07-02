@@ -1,0 +1,68 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.6,
+  "downfall": 0,
+  "effects": {
+    "ambient_sound": "thedulling:gorescapewind",
+    "mood_sound": {
+      "sound": "thedulling:gorescapeadditions",
+      "tick_delay": 2000,
+      "offset": 8,
+      "block_search_extent": 2
+    },
+    "music": {
+      "sound": "thedulling:interfoldmusic",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": true
+    },
+    "particle": {
+      "options": {
+        "type": "crimson_spore"
+      },
+      "probability": 0.005
+    },
+    "foliage_color": -10944512,
+    "grass_color": -10944512,
+    "sky_color": -9626853,
+    "fog_color": -10350062,
+    "water_color": -10092538,
+    "water_fog_color": -10092538
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [
+      "minecraft:lake_lava_underground"
+    ],
+    [],
+    [
+      "minecraft:fossil_upper",
+      "minecraft:fossil_lower"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ]
+}

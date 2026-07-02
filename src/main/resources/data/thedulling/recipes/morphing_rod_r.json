@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " b ",
+    "a  "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:raw_entropite"
+    },
+    "b": {
+      "item": "thedulling:savant_core"
+    }
+  },
+  "result": {
+    "item": "thedulling:morphing_rod",
+    "count": 1
+  }
+}

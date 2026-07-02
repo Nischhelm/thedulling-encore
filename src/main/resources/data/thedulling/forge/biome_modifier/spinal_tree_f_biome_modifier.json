@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "thedulling:gorescape",
+  "features": "thedulling:spinal_tree_f",
+  "step": "surface_structures"
+}

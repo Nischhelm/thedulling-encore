@@ -1,0 +1,17 @@
+{
+  "type": "thedulling:ritual_duplicate",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": { "item": "thedulling:ritual_dust" },
+    "b": { "tag": "thedulling:anyritual" }
+  },
+  "result": {
+    "item": "thedulling:ritual_base",
+    "count": 2
+  }
+}

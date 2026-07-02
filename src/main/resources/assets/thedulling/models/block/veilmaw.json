@@ -1,0 +1,8 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "thedulling:block/veilmaw",
+    "particle": "thedulling:block/veilmaw"
+  },
+  "render_type": "cutout"
+}

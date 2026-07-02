@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "b b"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:birch_leaves"
+    },
+    "b": {
+      "item": "thedulling:hallowed_leaf"
+    }
+  },
+  "result": {
+    "item": "thedulling:leaf_boots",
+    "count": 1
+  }
+}

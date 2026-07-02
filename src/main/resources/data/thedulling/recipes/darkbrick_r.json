@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:polished_darkslate"
+    }
+  },
+  "result": {
+    "item": "thedulling:darkslate_bricks",
+    "count": 4
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:interstone_iron_ore",
+    "thedulling:interstone_copper_ore",
+    "thedulling:tenebrite_brick_wall",
+    "thedulling:tenebrite_brick_slab",
+    "thedulling:tenebrite_brick_stairs",
+    "thedulling:angelic_tenebrite",
+    "thedulling:tenebrite_bricks",
+    "thedulling:polished_tenebrite",
+    "thedulling:tenebrite",
+    "thedulling:darkslate_tile_fence_gate",
+    "thedulling:darkslate_tile_fence",
+    "thedulling:darkslate_tile_slab",
+    "thedulling:darkslate_tile_stairs",
+    "thedulling:darkslate_tiles",
+    "thedulling:darkslate_pillar",
+    "thedulling:darkslate_brick_wall",
+    "thedulling:darkslate_brick_stairs",
+    "thedulling:darkslate_brick_slab",
+    "thedulling:watchful_darkslate",
+    "thedulling:chiseled_darkslate",
+    "thedulling:polished_darkslate",
+    "thedulling:darkslate_bricks",
+    "thedulling:bloomstone",
+    "thedulling:rich_lapis_ore",
+    "thedulling:rich_iron_ore",
+    "thedulling:nutrient_casing"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/fossiliferite",
+    "up": "thedulling:block/fossiliferite",
+    "north": "thedulling:block/fossiliferite",
+    "east": "thedulling:block/fossiliferite",
+    "south": "thedulling:block/fossiliferite",
+    "west": "thedulling:block/fossiliferite",
+    "particle": "thedulling:block/fossiliferite"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/divinecrystalcore",
+    "up": "thedulling:block/divinecrystalcore",
+    "north": "thedulling:block/divinecrystalcore",
+    "east": "thedulling:block/divinecrystalcore",
+    "south": "thedulling:block/divinecrystalcore",
+    "west": "thedulling:block/divinecrystalcore",
+    "particle": "thedulling:block/divinecrystalcore"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "thedulling:forlorn_growth",
+    "thedulling:gorescape",
+    "thedulling:lost_dulling",
+    "thedulling:lost_expanse",
+    "thedulling:arcane_abyss",
+    "thedulling:sands_of_desolation",
+    "thedulling:shattered_crags"
+  ],
+  "features": "thedulling:interstone_diamond_ore",
+  "step": "underground_ores"
+}

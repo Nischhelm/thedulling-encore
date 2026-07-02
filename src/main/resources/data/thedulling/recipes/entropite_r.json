@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:raw_entropite"
+    }
+  },
+  "result": {
+    "item": "thedulling:entropite_block",
+    "count": 4
+  }
+}

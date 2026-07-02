@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a b",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:widows_weeping"
+    },
+    "b": {
+      "item": "thedulling:grieving_rope"
+    }
+  },
+  "result": {
+    "item": "thedulling:grieving_hook",
+    "count": 1
+  }
+}

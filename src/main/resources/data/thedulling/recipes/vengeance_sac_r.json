@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:dullstone_bricks"
+    },
+    "b": {
+      "item": "minecraft:lightning_rod"
+    },
+    "c": {
+      "item": "thedulling:widows_weeping"
+    },
+    "d": {
+      "item": "thedulling:ultra_dense_copper_ingot"
+    }
+  },
+  "result": {
+    "item": "thedulling:vengeance_sacrifice",
+    "count": 1
+  }
+}

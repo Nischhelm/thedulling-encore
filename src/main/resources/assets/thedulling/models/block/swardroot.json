@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/swardroot",
+    "up": "thedulling:block/swardroot",
+    "north": "thedulling:block/swardroot",
+    "east": "thedulling:block/swardroot",
+    "south": "thedulling:block/swardroot",
+    "west": "thedulling:block/swardroot",
+    "particle": "thedulling:block/swardroot"
+  },
+  "render_type": "cutout_mipped"
+}

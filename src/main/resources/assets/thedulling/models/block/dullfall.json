@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "thedulling:block/eyestone",
+    "up": "thedulling:block/eyestone",
+    "north": "thedulling:block/eyestone",
+    "east": "thedulling:block/eyestone",
+    "south": "thedulling:block/eyestone",
+    "west": "thedulling:block/eyestone",
+    "particle": "thedulling:block/eyestone"
+  },
+  "render_type": "solid"
+}

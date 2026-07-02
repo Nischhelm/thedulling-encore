@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "thedulling:darkslate"
+    },
+    "b": {
+      "item": "thedulling:basic_core"
+    },
+    "c": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "thedulling:darkslate_hammer",
+    "count": 1
+  }
+}

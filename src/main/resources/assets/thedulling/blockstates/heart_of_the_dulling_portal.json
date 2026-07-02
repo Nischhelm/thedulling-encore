@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "thedulling:block/heart_of_the_dulling_portal_ew"
+    },
+    "axis=x": {
+      "model": "thedulling:block/heart_of_the_dulling_portal_ns"
+    }
+  }
+}

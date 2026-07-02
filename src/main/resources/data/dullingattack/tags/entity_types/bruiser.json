@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "thedulling:crusher",
+    "thedulling:destroyer",
+    "thedulling:umbraphile",
+    "thedulling:conformist",
+    "thedulling:butcher",
+    "thedulling:village_eater"
+  ]
+}

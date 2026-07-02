@@ -1,0 +1,13 @@
+{
+  "type": "thedulling:heart_of_the_dulling",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "thedulling:vertical_split",
+      "top_biome": "thedulling:blooming_dulling",
+      "bottom_biome": "thedulling:the_heart_of_the_dulling",
+      "split_y": 512
+    },
+    "settings": "thedulling:heart_of_the_dulling"
+  }
+}

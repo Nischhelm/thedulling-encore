@@ -1,0 +1,7 @@
+{
+  "parent": "thedulling:custom/breaker_mace",
+  "textures": {
+    "missing": "thedulling:block/breaker_mace2",
+    "particle": "thedulling:item/breaker_mace2"
+  }
+}
