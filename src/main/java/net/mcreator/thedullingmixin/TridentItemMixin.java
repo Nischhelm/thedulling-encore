@@ -57,13 +57,14 @@ public class TridentItemMixin {
             int riptide = EnchantmentHelper.getRiptide(stack);
             if (riptide > 0) {
                if (MaelstromHooks.canUseDryDashNow(stack, level)) {
-                  int usedTicks = ((TridentItem)this).getUseDuration(stack) - timeLeft;
+                  Object self = this;
+                  int usedTicks = ((TridentItem)self).getUseDuration(stack) - timeLeft;
                   if (usedTicks >= 10) {
                      if (!level.isClientSide) {
                         stack.hurtAndBreak(1, player, p -> p.broadcastBreakEvent(living.getUsedItemHand()));
                      }
 
-                     player.awardStat(Stats.ITEM_USED.get((TridentItem)this));
+                     player.awardStat(Stats.ITEM_USED.get((TridentItem)self));
                      float yaw = player.getYRot();
                      float pitch = player.getXRot();
                      float x = -Mth.sin(yaw * (float) (Math.PI / 180.0)) * Mth.cos(pitch * (float) (Math.PI / 180.0));

@@ -16,7 +16,8 @@ public abstract class EntityPigDiscardTraceMixin {
       at = {@At("HEAD")}
    )
    private void thedulling$tracePigDiscard(CallbackInfo ci) {
-      Entity self = (Entity)this;
+      Object ob = this;
+      Entity self = (Entity)ob;
       if (!self.level().isClientSide()) {
          if (self.getType() == EntityType.PIG) {
             ThedullingMod.LOGGER
@@ -36,7 +37,8 @@ public abstract class EntityPigDiscardTraceMixin {
       at = {@At("HEAD")}
    )
    private void thedulling$tracePigRemove(RemovalReason reason, CallbackInfo ci) {
-      Entity self = (Entity)this;
+      Object ob = this;
+      Entity self = (Entity)ob;
       if (!self.level().isClientSide()) {
          if (self.getType() == EntityType.PIG) {
             if (reason == RemovalReason.DISCARDED) {

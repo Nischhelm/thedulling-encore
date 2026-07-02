@@ -24,7 +24,7 @@ public class EnchantedEntityRenderDispatcherMixin {
       )
    )
    private void thedulling$renderEnchanted(
-      EntityRenderer<?> renderer, Entity entity, float yaw, float partialTick, PoseStack poseStack, MultiBufferSource buffer, int packedLight
+           EntityRenderer<Entity> renderer, Entity entity, float yaw, float partialTick, PoseStack poseStack, MultiBufferSource buffer, int packedLight
    ) {
       if (!(entity instanceof LivingEntity)) {
          renderer.render(entity, yaw, partialTick, poseStack, buffer, packedLight);

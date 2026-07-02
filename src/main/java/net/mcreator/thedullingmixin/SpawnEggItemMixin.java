@@ -26,7 +26,8 @@ public abstract class SpawnEggItemMixin {
       cancellable = true
    )
    private void thedulling$neutralizeCustomEggTint(int tintIndex, CallbackInfoReturnable<Integer> cir) {
-      Item self = (Item)this;
+      Object ob = this;
+      Item self = (Item)ob;
       ResourceLocation id = ForgeRegistries.ITEMS.getKey(self);
       if (id != null) {
          if ("thedulling".equals(id.getNamespace())) {

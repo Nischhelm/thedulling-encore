@@ -21,7 +21,8 @@ public abstract class ThrownTridentMixin {
       at = {@At("TAIL")}
    )
    private void thedulling$tridentEntityHitHooks(EntityHitResult hitResult, CallbackInfo ci) {
-      ThrownTrident self = (ThrownTrident)this;
+      Object ob = this;
+      ThrownTrident self = (ThrownTrident)ob;
       ItemStack pickup = this.getPickupItem();
       TempestHooks.onTridentHitEntity(self, hitResult, pickup);
       WarpLoyaltyHooks.tryWarpReturn(self, pickup);
@@ -32,7 +33,8 @@ public abstract class ThrownTridentMixin {
       at = {@At("TAIL")}
    )
    private void thedulling$tridentTickHooks(CallbackInfo ci) {
-      ThrownTrident self = (ThrownTrident)this;
+      Object ob = this;
+      ThrownTrident self = (ThrownTrident)ob;
       if (!self.level().isClientSide()) {
          int inGroundTime = ((AbstractArrowAccessor)self).thedulling$getInGroundTime();
          if (inGroundTime == 1) {

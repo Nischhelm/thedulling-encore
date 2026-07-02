@@ -74,17 +74,19 @@ public class MegaTntTntBlockMixin {
       cancellable = true
    )
    private void thedulling$wasExploded_tag(Level level, BlockPos pos, Explosion explosion, CallbackInfo ci) {
-      if (this == ThedullingModBlocks.MEGA_TNT.get()) {
+      Object self = this;
+      TntBlock tnt = (TntBlock)self;
+      if (tnt == ThedullingModBlocks.MEGA_TNT.get()) {
          if (!level.isClientSide()) {
             level.removeBlock(pos, false);
             Entity src = explosion.getIndirectSourceEntity();
             LivingEntity igniter = src instanceof LivingEntity le ? le : null;
-            PrimedTnt tnt = new PrimedTnt(level, (double)pos.getX() + 0.5, (double)pos.getY(), (double)pos.getZ() + 0.5, igniter);
-            int f = tnt.getFuse();
-            tnt.setFuse(level.random.nextInt(f / 4) + f / 8);
-            tnt.getPersistentData().putBoolean("thedulling_mega_tnt", true);
-            level.addFreshEntity(tnt);
-            level.playSound(null, tnt.getX(), tnt.getY(), tnt.getZ(), SoundEvents.TNT_PRIMED, SoundSource.BLOCKS, 1.0F, 1.0F);
+            PrimedTnt tntp = new PrimedTnt(level, (double)pos.getX() + 0.5, (double)pos.getY(), (double)pos.getZ() + 0.5, igniter);
+            int f = tntp.getFuse();
+            tntp.setFuse(level.random.nextInt(f / 4) + f / 8);
+            tntp.getPersistentData().putBoolean("thedulling_mega_tnt", true);
+            level.addFreshEntity(tntp);
+            level.playSound(null, tntp.getX(), tntp.getY(), tntp.getZ(), SoundEvents.TNT_PRIMED, SoundSource.BLOCKS, 1.0F, 1.0F);
             level.gameEvent(igniter, GameEvent.PRIME_FUSE, pos);
          }
 

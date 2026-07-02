@@ -93,7 +93,8 @@ public class FishingHookDullgelMixin {
    )
    private boolean thedulling$fluidIsWaterInTick(FluidState state, TagKey<Fluid> tag) {
       if (tag == FluidTags.WATER && thedulling$isDullgel(state)) {
-         FishingHook self = (FishingHook)this;
+         Object ob = this;
+         FishingHook self = (FishingHook)ob;
          return thedulling$canDullgelFish(self);
       } else {
          return state.is(tag);
@@ -128,13 +129,13 @@ public class FishingHookDullgelMixin {
    @Unique
    private void thedulling$spawnDullgelCatchMob(ServerLevel sl, FishingHook hook) {
       EntityType<?>[] types = new EntityType[]{
-         (EntityType)ThedullingModEntities.DULLCOPTER.get(),
-         (EntityType)ThedullingModEntities.REVEREND.get(),
-         (EntityType)ThedullingModEntities.DULLGUNNER.get(),
-         (EntityType)ThedullingModEntities.CURSEBRINGER.get(),
-         (EntityType)ThedullingModEntities.GOSPELER.get(),
-         (EntityType)ThedullingModEntities.HEXRINGER.get(),
-         (EntityType)ThedullingModEntities.HARUSPEX.get()
+         ThedullingModEntities.DULLCOPTER.get(),
+         ThedullingModEntities.REVEREND.get(),
+         ThedullingModEntities.DULLGUNNER.get(),
+         ThedullingModEntities.CURSEBRINGER.get(),
+         ThedullingModEntities.GOSPELER.get(),
+         ThedullingModEntities.HEXRINGER.get(),
+         ThedullingModEntities.HARUSPEX.get()
       };
       int[] weights = new int[]{2, 2, 4, 2, 1, 2, 1};
       int total = 0;
@@ -183,13 +184,14 @@ public class FishingHookDullgelMixin {
       require = 0
    )
    private ParticleOptions thedulling$swapServerParticles(ParticleOptions original) {
-      FishingHook self = (FishingHook)this;
+      Object ob = this;
+      FishingHook self = (FishingHook)ob;
       if (!thedulling$isBobberInDullgel(self)) {
          return original;
       } else if (original == ParticleTypes.BUBBLE) {
          return thedulling$eyeOrFallback(original);
       } else {
-         return (ParticleOptions)(original != ParticleTypes.SPLASH && original != ParticleTypes.FISHING ? original : ParticleTypes.MYCELIUM);
+         return original != ParticleTypes.SPLASH && original != ParticleTypes.FISHING ? original : ParticleTypes.MYCELIUM;
       }
    }
 
@@ -203,7 +205,8 @@ public class FishingHookDullgelMixin {
       require = 0
    )
    private ParticleOptions thedulling$swapClientParticles(ParticleOptions original) {
-      FishingHook self = (FishingHook)this;
+      Object ob = this;
+      FishingHook self = (FishingHook)ob;
       if (!thedulling$isBobberInDullgel(self)) {
          return original;
       } else if (original == ParticleTypes.BUBBLE) {
@@ -223,7 +226,8 @@ public class FishingHookDullgelMixin {
       require = 0
    )
    private ParticleOptions thedulling$swapServerParticlesCatchingFish(ParticleOptions original) {
-      FishingHook self = (FishingHook)this;
+      Object ob = this;
+      FishingHook self = (FishingHook)ob;
       if (!thedulling$isBobberInDullgel(self)) {
          return original;
       } else if (original == ParticleTypes.SPLASH || original == ParticleTypes.BUBBLE) {

@@ -20,7 +20,8 @@ public abstract class DullingSuppressAmbientSoundsMobMixin {
       cancellable = true
    )
    private void thedulling$suppressAmbientWhenInfected(CallbackInfo ci) {
-      Mob self = (Mob)this;
+      Object ob = this;
+      Mob self = (Mob)ob;
       if (self.level() instanceof ServerLevel sl) {
          if (InfectionStateData.isInfectionActive(sl)) {
             if (self instanceof Animal || self instanceof AmbientCreature || self instanceof AbstractVillager || self instanceof AbstractIllager) {
