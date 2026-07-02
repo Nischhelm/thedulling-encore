@@ -3223,25 +3223,16 @@ public final class HealingPylonNetworkManager {
       double progress;
 
       private TransportInstance(LivingEntity entity, UUID sourcePylonId, UUID destinationPylonId, List<UUID> path) {
-         boolean var10001;
-         label12: {
-            super();
-            this.progress = 0.0;
-            this.entityId = entity.getUUID();
-            this.sourcePylonId = sourcePylonId;
-            this.destinationPylonId = destinationPylonId;
-            this.path = new ArrayList<>(path);
-            this.oldNoGravity = entity.isNoGravity();
-            this.oldNoPhysics = entity.noPhysics;
-            if (entity instanceof Mob mob && mob.isNoAi()) {
-               var10001 = true;
-               break label12;
-            }
+         this.progress = 0.0;
 
-            var10001 = false;
-         }
+         this.entityId = entity.getUUID();
+         this.sourcePylonId = sourcePylonId;
+         this.destinationPylonId = destinationPylonId;
+         this.path = new ArrayList<>(path);
+         this.oldNoGravity = entity.isNoGravity();
+         this.oldNoPhysics = entity.noPhysics;
 
-         this.oldNoAi = var10001;
+          this.oldNoAi = entity instanceof Mob mob && mob.isNoAi();
          this.oldInvulnerable = entity.isInvulnerable();
       }
    }
