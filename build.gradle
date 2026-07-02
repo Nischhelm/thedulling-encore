@@ -183,6 +183,37 @@ tasks.named('processResources', ProcessResources).configure {
     }
 }
 
+tasks.register('serverJar', Jar) {
+    archiveClassifier.set('server')
+
+    // Extract from the reobfuscated jar and exclude client-only resources
+    from(zipTree(tasks.named('reobfJar'))) {
+        exclude 'assets/thedulling/sounds/**'
+        exclude 'assets/thedulling/models/**'
+        exclude 'assets/thedulling/animations/**'
+        exclude 'assets/thedulling/textures/**'
+        exclude 'assets/thedulling/blockstates/**'
+        exclude 'assets/thedulling/geo/**'
+        exclude 'assets/thedulling/shaders/**'
+    }
+
+    duplicatesStrategy(DuplicatesStrategy.EXCLUDE)
+    manifest.attributes([
+            'Specification-Title'     : mod_id,
+            'Specification-Vendor'    : mod_authors,
+            'Specification-Version'   : '1',
+            'Implementation-Title'    : project.name,
+            'Implementation-Version'  : project.jar.archiveVersion,
+            'Implementation-Vendor'   : mod_authors,
+            'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
+            "MixinConfigs": "mixins.thedulling.json"
+    ])
+}
+// Make the build task depend on serverJar
+tasks.named('build').configure {
+    dependsOn 'serverJar'
+}
+
 // Example for how to get properties into the manifest for reading at runtime.
 tasks.named('jar', Jar).configure {
     manifest {
@@ -233,7 +264,7 @@ repositories {
 dependencies {
     fileTree(include: ['*.jar'], dir: 'libs').each { file ->
         def fileNameWithoutDotJarExtension = file.name.substring(0, file.name.length() - 4)
-        def indexOfLastDash = fileNameWithoutDotJarExtension.lastIndexOf('-');
+        def indexOfLastDash = fileNameWithoutDotJarExtension.lastIndexOf('-')
         project.logger.warn("starting deobfuscating ${file.name}")
         implementation fg.deobf("local_MDG_0:${fileNameWithoutDotJarExtension.substring(0, indexOfLastDash)}:${fileNameWithoutDotJarExtension.substring(indexOfLastDash + 1)}")
     }
