@@ -23,7 +23,7 @@ public class OverloaderItemProperties {
          () -> {
             ItemProperties.register(
                (Item)ThedullingModItems.OVERLOADER.get(),
-               ResourceLocation.fromNamespaceAndPath("pull"),
+               ResourceLocation.fromNamespaceAndPath("minecraft", "pull"),
                (stack, level, entity, seed) -> {
                   if (entity == null) {
                      return 0.0F;
@@ -34,7 +34,7 @@ public class OverloaderItemProperties {
                   }
                }
             );
-            ItemProperties.register((Item)ThedullingModItems.OVERLOADER.get(), ResourceLocation.fromNamespaceAndPath("pulling"), (stack, level, entity, seed) -> {
+            ItemProperties.register((Item)ThedullingModItems.OVERLOADER.get(), ResourceLocation.fromNamespaceAndPath("minecraft", "pulling"), (stack, level, entity, seed) -> {
                if (entity == null) {
                   return 0.0F;
                } else if (entity.getUseItem() != stack) {
@@ -50,10 +50,10 @@ public class OverloaderItemProperties {
             });
             ItemProperties.register(
                (Item)ThedullingModItems.OVERLOADER.get(),
-               ResourceLocation.fromNamespaceAndPath("charged"),
+               ResourceLocation.fromNamespaceAndPath("minecraft", "charged"),
                (stack, level, entity, seed) -> OverloaderItem.getLoadedCount(stack) > 0 ? 1.0F : 0.0F
             );
-            ItemProperties.register((Item)ThedullingModItems.OVERLOADER.get(), ResourceLocation.fromNamespaceAndPath("firework"), (stack, level, entity, seed) -> 0.0F);
+            ItemProperties.register((Item)ThedullingModItems.OVERLOADER.get(), ResourceLocation.fromNamespaceAndPath("minecraft", "firework"), (stack, level, entity, seed) -> 0.0F);
             ItemProperties.register(
                (Item)ThedullingModItems.OVERLOADER.get(),
                ResourceLocation.fromNamespaceAndPath("thedulling", "overload"),
