@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class UmbraphileLayer extends GeoRenderLayer<UmbraphileEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/umbraphileglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/umbraphileglow.png");
 
    public UmbraphileLayer(GeoRenderer<UmbraphileEntity> entityRenderer) {
       super(entityRenderer);

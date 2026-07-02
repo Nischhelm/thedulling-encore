@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class GrasperLayer extends GeoRenderLayer<GrasperEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/grasperglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/grasperglow.png");
 
    public GrasperLayer(GeoRenderer<GrasperEntity> entityRenderer) {
       super(entityRenderer);

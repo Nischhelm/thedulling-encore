@@ -25,7 +25,7 @@ public class UmbralBlackHoleSoundInstance extends AbstractTickableSoundInstance 
    }
 
    private static SoundEvent getSoundEvent() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "black_hole_screams"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "black_hole_screams"));
    }
 
    public void tick() {

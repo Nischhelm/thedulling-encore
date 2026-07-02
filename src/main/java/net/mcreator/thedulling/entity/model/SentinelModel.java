@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class SentinelModel extends GeoModel<SentinelEntity> {
    public ResourceLocation getAnimationResource(SentinelEntity entity) {
-      return new ResourceLocation("thedulling", "animations/sentinel.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/sentinel.animation.json");
    }
 
    public ResourceLocation getModelResource(SentinelEntity entity) {
-      return new ResourceLocation("thedulling", "geo/sentinel.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/sentinel.geo.json");
    }
 
    public ResourceLocation getTextureResource(SentinelEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(SentinelEntity animatable, long instanceId, AnimationState animationState) {

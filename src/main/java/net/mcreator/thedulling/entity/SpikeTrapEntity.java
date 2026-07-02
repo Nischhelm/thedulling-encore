@@ -37,7 +37,7 @@ public class SpikeTrapEntity extends Entity {
    private static final EntityDataAccessor<Float> ORIGIN_Z = SynchedEntityData.defineId(SpikeTrapEntity.class, EntityDataSerializers.FLOAT);
    private static final EntityDataAccessor<Integer> STATE = SynchedEntityData.defineId(SpikeTrapEntity.class, EntityDataSerializers.INT);
    private static final EntityDataAccessor<Integer> STATE_TIME = SynchedEntityData.defineId(SpikeTrapEntity.class, EntityDataSerializers.INT);
-   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "spikeable"));
+   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "spikeable"));
    private static final int STATE_RISING = 0;
    private static final int STATE_WAITING = 1;
    private static final int STATE_TRAPPED = 2;
@@ -116,7 +116,7 @@ public class SpikeTrapEntity extends Entity {
    }
 
    private void playRiseSound() {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "shing"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "shing"));
       if (sound != null) {
          this.level().playSound(null, this.getOriginX(), this.getTopBaseY(), this.getOriginZ(), sound, SoundSource.BLOCKS, 1.0F, 1.0F);
       }

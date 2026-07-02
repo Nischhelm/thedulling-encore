@@ -16,7 +16,7 @@ import net.minecraft.world.phys.AABB;
 
 public class ViralPlagueMobEffect extends MobEffect {
    private static final int BASE_DAMAGE_INTERVAL = 30;
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
 
    public ViralPlagueMobEffect() {
       super(MobEffectCategory.HARMFUL, -6010188);

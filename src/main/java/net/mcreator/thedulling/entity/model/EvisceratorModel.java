@@ -8,15 +8,15 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class EvisceratorModel extends GeoModel<EvisceratorEntity> {
    public ResourceLocation getAnimationResource(EvisceratorEntity entity) {
-      return new ResourceLocation("thedulling", "animations/eviscerator.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/eviscerator.animation.json");
    }
 
    public ResourceLocation getModelResource(EvisceratorEntity entity) {
-      return new ResourceLocation("thedulling", "geo/eviscerator.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/eviscerator.geo.json");
    }
 
    public ResourceLocation getTextureResource(EvisceratorEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(EvisceratorEntity entity, long instanceId, AnimationState<EvisceratorEntity> animationState) {

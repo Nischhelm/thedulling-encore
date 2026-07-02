@@ -54,7 +54,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 
 public class ShredderBlockEntity extends BlockEntity {
    public static final ResourceKey<DamageType> SHREDDER_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "shredderdamage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "shredderdamage")
    );
    public static final String TAG_SHREDDER_ACTIVE = "TheDullingShredderActive";
    public static final String TAG_SHREDDER_LOOT_MULTIPLIER = "TheDullingShredderLootMultiplier";
@@ -66,13 +66,13 @@ public class ShredderBlockEntity extends BlockEntity {
    private static final double ENTITY_LOCK_Y_OFFSET = 0.1;
    private static final int MAX_COLLECTIVE_SHREDDER_SIZE = 8;
    private static final String TAG_SHREDDER_CONTROLLER = "TheDullingShredderController";
-   private static final ResourceLocation SHREDDING_SOUND = new ResourceLocation("thedulling", "shredding");
-   private static final ResourceLocation BLOOD_PARTICLE_ID = new ResourceLocation("thedulling", "blood");
-   private static final ResourceLocation BONE_PARTICLE_ID = new ResourceLocation("thedulling", "bone_particle");
-   private static final ResourceLocation RUBBLE_PARTICLE_ID = new ResourceLocation("thedulling", "rubble");
-   private static final TagKey<EntityType<?>> BOSS_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "boss"));
-   private static final TagKey<EntityType<?>> BONY_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "bony"));
-   private static final TagKey<EntityType<?>> STONY_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "stony"));
+   private static final ResourceLocation SHREDDING_SOUND = ResourceLocation.fromNamespaceAndPath("thedulling", "shredding");
+   private static final ResourceLocation BLOOD_PARTICLE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "blood");
+   private static final ResourceLocation BONE_PARTICLE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "bone_particle");
+   private static final ResourceLocation RUBBLE_PARTICLE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "rubble");
+   private static final TagKey<EntityType<?>> BOSS_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "boss"));
+   private static final TagKey<EntityType<?>> BONY_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "bony"));
+   private static final TagKey<EntityType<?>> STONY_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "stony"));
    private static final Map<ResourceLocation, ResourceLocation> SPECIAL_BLOCK_LOOT = new HashMap<>();
    private static final Map<ResourceLocation, ResourceLocation> SPECIAL_ENTITY_LOOT = new HashMap<>();
    private BlockPos blockTargetPos;
@@ -841,7 +841,7 @@ public class ShredderBlockEntity extends BlockEntity {
    }
 
    private static void awardOverloadAdvancement(ServerPlayer player) {
-      Advancement advancement = player.server.getAdvancements().getAdvancement(new ResourceLocation("thedulling", "shredder_overload"));
+      Advancement advancement = player.server.getAdvancements().getAdvancement(ResourceLocation.fromNamespaceAndPath("thedulling", "shredder_overload"));
       if (advancement != null) {
          player.getAdvancements().award(advancement, "overload");
       }
@@ -882,9 +882,9 @@ public class ShredderBlockEntity extends BlockEntity {
    }
 
    static {
-      registerSpecialBlockLoot(new ResourceLocation("thedulling", "olivine_ore"), new ResourceLocation("thedulling", "gameplay/shredder_olivine"));
-      registerSpecialBlockLoot(new ResourceLocation("thedulling", "carmine_ore"), new ResourceLocation("thedulling", "gameplay/carmine_shredder"));
-      registerSpecialBlockLoot(new ResourceLocation("thedulling", "fossiliferite"), new ResourceLocation("thedulling", "gameplay/fossiliferite_shredder"));
+      registerSpecialBlockLoot(ResourceLocation.fromNamespaceAndPath("thedulling", "olivine_ore"), ResourceLocation.fromNamespaceAndPath("thedulling", "gameplay/shredder_olivine"));
+      registerSpecialBlockLoot(ResourceLocation.fromNamespaceAndPath("thedulling", "carmine_ore"), ResourceLocation.fromNamespaceAndPath("thedulling", "gameplay/carmine_shredder"));
+      registerSpecialBlockLoot(ResourceLocation.fromNamespaceAndPath("thedulling", "fossiliferite"), ResourceLocation.fromNamespaceAndPath("thedulling", "gameplay/fossiliferite_shredder"));
    }
 
    private static record EntityShredTarget(LivingEntity entity, ShredderBlockEntity.ShredderGroup group) {

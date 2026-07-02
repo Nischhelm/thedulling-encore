@@ -118,7 +118,7 @@ public class BishopWarAxeItem extends AxeItem {
 
          player.getCooldowns().addCooldown(this, 5);
          if (!level.isClientSide) {
-            SoundEvent grunt = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "grunt"));
+            SoundEvent grunt = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "grunt"));
             if (grunt != null) {
                level.playSound(null, player.getX(), player.getY(), player.getZ(), grunt, SoundSource.PLAYERS, 1.0F, 1.0F);
             }

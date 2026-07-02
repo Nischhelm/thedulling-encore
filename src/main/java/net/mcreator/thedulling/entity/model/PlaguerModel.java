@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class PlaguerModel extends GeoModel<PlaguerEntity> {
    public ResourceLocation getAnimationResource(PlaguerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/plaguer.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/plaguer.animation.json");
    }
 
    public ResourceLocation getModelResource(PlaguerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/plaguer.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/plaguer.geo.json");
    }
 
    public ResourceLocation getTextureResource(PlaguerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(PlaguerEntity animatable, long instanceId, AnimationState animationState) {

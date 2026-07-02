@@ -36,7 +36,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.registries.ForgeRegistries;
 
 public abstract class AbstractPortalStaffItem extends Item {
-   private static final ResourceLocation PORTAL_ID = new ResourceLocation("thedulling", "seamless_portal");
+   private static final ResourceLocation PORTAL_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "seamless_portal");
    private static final String TAG_OWNED_PORTALS = "PortalStaffOwnedPortals";
    private static final String TAG_PENDING_DIM = "PortalStaffPendingDimension";
    private static final String TAG_PENDING_X = "PortalStaffPendingX";
@@ -247,7 +247,7 @@ public abstract class AbstractPortalStaffItem extends Item {
    }
 
    private static void playPortalSound(ServerLevel level, BlockPos pos) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:portal"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "portal"));
       if (sound != null) {
          float pitch = 0.9F + level.random.nextFloat() * 0.2F;
          level.playSound(null, pos, sound, SoundSource.PLAYERS, 1.0F, pitch);

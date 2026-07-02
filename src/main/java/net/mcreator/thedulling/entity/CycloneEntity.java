@@ -29,7 +29,7 @@ import net.minecraftforge.network.PlayMessages.SpawnEntity;
 
 public class CycloneEntity extends Projectile {
    private static final ResourceKey<DamageType> CYCLONE_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "cyclone_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "cyclone_damage")
    );
    private static final double SPEED = 0.75;
    private static final int LIFETIME_TICKS = 40;

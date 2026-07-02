@@ -176,11 +176,11 @@ public class HolyVassalEntity extends Monster implements GeoEntity, IMergeSizeEn
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean causeFallDamage(float l, float d, DamageSource source) {
@@ -383,7 +383,7 @@ public class HolyVassalEntity extends Monster implements GeoEntity, IMergeSizeEn
 
    private void playVirtueTelegraphSound(LivingEntity target) {
       if (this.level() instanceof ServerLevel serverLevel) {
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "virtuesound"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "virtuesound"));
          if (sound != null) {
             float pitch = 0.92F + this.getRandom().nextFloat() * 0.16F;
             serverLevel.playSound(null, target.blockPosition(), sound, SoundSource.HOSTILE, 1.5F, pitch);
@@ -393,7 +393,7 @@ public class HolyVassalEntity extends Monster implements GeoEntity, IMergeSizeEn
 
    private void spawnSparseEffectParticle() {
       if (this.level() instanceof ServerLevel serverLevel) {
-         ParticleType<?> raw = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling", "effect"));
+         ParticleType<?> raw = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "effect"));
          if (raw instanceof SimpleParticleType particle) {
             double x = this.getX();
             double y = this.getY() + (double)this.getBbHeight() * 0.5;
@@ -405,7 +405,7 @@ public class HolyVassalEntity extends Monster implements GeoEntity, IMergeSizeEn
 
    private void spawnMergeParticles() {
       if (this.level() instanceof ServerLevel serverLevel) {
-         ParticleType<?> raw = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling", "effect"));
+         ParticleType<?> raw = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "effect"));
          if (raw instanceof SimpleParticleType particle) {
             serverLevel.sendParticles(
                particle,

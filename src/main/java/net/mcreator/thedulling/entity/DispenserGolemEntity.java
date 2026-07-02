@@ -221,11 +221,11 @@ public class DispenserGolemEntity extends AbstractGolem implements GeoEntity, Me
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.stone.break"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "block.stone.break"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.stone.break"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "block.stone.break"));
    }
 
    public boolean hurt(DamageSource source, float amount) {

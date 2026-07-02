@@ -19,8 +19,8 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
 
 public final class TerracubeUtil {
-   public static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "dullblock"));
-   public static final TagKey<Block> BLOCK_IMMUNE_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("thedulling", "blockimmune"));
+   public static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("minecraft", "dullblock"));
+   public static final TagKey<Block> BLOCK_IMMUNE_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("thedulling", "blockimmune"));
    public static final int THORIUM_PROTECT_RADIUS = 8;
 
    private TerracubeUtil() {

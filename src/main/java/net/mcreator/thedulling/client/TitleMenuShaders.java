@@ -24,7 +24,7 @@ public final class TitleMenuShaders {
    @SubscribeEvent
    public static void registerShaders(RegisterShadersEvent event) throws IOException {
       event.registerShader(
-         new ShaderInstance(event.getResourceProvider(), new ResourceLocation("thedulling", "menu_darkness"), DefaultVertexFormat.POSITION),
+         new ShaderInstance(event.getResourceProvider(), ResourceLocation.fromNamespaceAndPath("thedulling", "menu_darkness"), DefaultVertexFormat.POSITION),
          shader -> MENU_DARKNESS_SHADER = shader
       );
    }

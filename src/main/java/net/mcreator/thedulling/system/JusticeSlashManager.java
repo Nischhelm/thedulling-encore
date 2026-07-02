@@ -31,7 +31,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public final class JusticeSlashManager {
-   private static final ResourceLocation JUSTICE_DAMAGE_ID = new ResourceLocation("thedulling", "justice_damage");
+   private static final ResourceLocation JUSTICE_DAMAGE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "justice_damage");
    private static final int STEPS = 12;
    private static final double STEP_DIST = 1.0;
    private static final float WAVE_DAMAGE = 5.0F;

@@ -149,7 +149,7 @@ public class VenomSpikeEntity extends AbstractArrow {
 
    private void doLandingBurst(Vec3 impactPos) {
       if (this.level() instanceof ServerLevel serverLevel) {
-         SoundEvent splash = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "acidsplash"));
+         SoundEvent splash = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "acidsplash"));
          if (splash != null) {
             serverLevel.playSound(null, impactPos.x, impactPos.y, impactPos.z, splash, SoundSource.HOSTILE, 1.0F, 0.9F + this.random.nextFloat() * 0.2F);
          }

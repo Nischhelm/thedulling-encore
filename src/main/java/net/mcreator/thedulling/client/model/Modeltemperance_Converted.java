@@ -15,7 +15,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
 
 public class Modeltemperance_Converted<T extends Entity> extends EntityModel<T> {
-   public static final ModelLayerLocation LAYER_LOCATION = new ModelLayerLocation(new ResourceLocation("thedulling", "modeltemperance_converted"), "main");
+   public static final ModelLayerLocation LAYER_LOCATION = new ModelLayerLocation(ResourceLocation.fromNamespaceAndPath("thedulling", "modeltemperance_converted"), "main");
    public final ModelPart all;
 
    public Modeltemperance_Converted(ModelPart root) {

@@ -289,15 +289,15 @@ public class PraefectusEntity extends Monster implements GeoEntity, DelayedMelee
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -377,7 +377,7 @@ public class PraefectusEntity extends Monster implements GeoEntity, DelayedMelee
    }
 
    private void applyShadowcreepAura(ServerLevel level) {
-      MobEffect effect = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("thedulling:shadowcreep"));
+      MobEffect effect = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "shadowcreep"));
       if (effect != null) {
          AABB box = this.getBoundingBox().inflate(16.0);
          int amplifier = 5;
@@ -444,7 +444,7 @@ public class PraefectusEntity extends Monster implements GeoEntity, DelayedMelee
       this.spawnIntroTicks = 0;
       this.setNoAi(false);
       this.entityData.set(HOSTILE_INVIS, false);
-      SoundEvent screech = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:screech"));
+      SoundEvent screech = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "screech"));
       if (screech != null) {
          level.playSound(null, this.getX(), this.getY(), this.getZ(), screech, SoundSource.HOSTILE, 2.0F, 0.5F);
       }

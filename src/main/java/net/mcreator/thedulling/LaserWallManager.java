@@ -38,15 +38,15 @@ import net.minecraftforge.registries.ForgeRegistries;
 )
 public class LaserWallManager {
    private static final Map<ResourceKey<Level>, List<LaserWallManager.ActiveWall>> ACTIVE = new HashMap<>();
-   private static final ResourceLocation ANGELIC_DAMAGE_ID = new ResourceLocation("thedulling", "angelic_damage");
-   private static final TagKey<EntityType<?>> ANGEL_IMMUNE_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "angelimmune"));
+   private static final ResourceLocation ANGELIC_DAMAGE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "angelic_damage");
+   private static final TagKey<EntityType<?>> ANGEL_IMMUNE_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "angelimmune"));
 
    public static void start(ServerLevel level, Vec3 origin, LaserWallManager.Settings settings) {
       if (level != null && origin != null && settings != null) {
          LaserWallManager.Settings s = settings.copy().sanitize();
          LaserWallManager.ActiveWall wall = new LaserWallManager.ActiveWall(origin, s.forward, new Vec3(-s.forward.z, 0.0, s.forward.x), s);
          ACTIVE.computeIfAbsent(level.dimension(), k -> new ArrayList<>()).add(wall);
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "laserwall"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "laserwall"));
          if (sound != null) {
             level.playSound(null, origin.x, origin.y, origin.z, sound, SoundSource.HOSTILE, 1.5F, 0.95F + level.random.nextFloat() * 0.1F);
          }

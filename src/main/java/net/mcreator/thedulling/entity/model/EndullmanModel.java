@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class EndullmanModel extends GeoModel<EndullmanEntity> {
    public ResourceLocation getAnimationResource(EndullmanEntity entity) {
-      return new ResourceLocation("thedulling", "animations/endullman1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/endullman1.animation.json");
    }
 
    public ResourceLocation getModelResource(EndullmanEntity entity) {
-      return new ResourceLocation("thedulling", "geo/endullman1.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/endullman1.geo.json");
    }
 
    public ResourceLocation getTextureResource(EndullmanEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(EndullmanEntity animatable, long instanceId, AnimationState animationState) {

@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class SalacianModel extends GeoModel<SalacianEntity> {
    public ResourceLocation getAnimationResource(SalacianEntity entity) {
-      return new ResourceLocation("thedulling", "animations/abyssoldier.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/abyssoldier.animation.json");
    }
 
    public ResourceLocation getModelResource(SalacianEntity entity) {
-      return new ResourceLocation("thedulling", "geo/abyssoldier.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/abyssoldier.geo.json");
    }
 
    public ResourceLocation getTextureResource(SalacianEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(SalacianEntity animatable, long instanceId, AnimationState animationState) {

@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class GulperModel extends GeoModel<GulperEntity> {
    public ResourceLocation getAnimationResource(GulperEntity entity) {
-      return new ResourceLocation("thedulling", "animations/gulper.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/gulper.animation.json");
    }
 
    public ResourceLocation getModelResource(GulperEntity entity) {
-      return new ResourceLocation("thedulling", "geo/gulper.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/gulper.geo.json");
    }
 
    public ResourceLocation getTextureResource(GulperEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

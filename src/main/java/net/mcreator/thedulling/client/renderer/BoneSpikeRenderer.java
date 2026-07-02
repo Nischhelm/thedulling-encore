@@ -13,7 +13,7 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public class BoneSpikeRenderer extends EntityRenderer<BoneSpikeEntity> {
-   private static final ResourceLocation TEXTURE = new ResourceLocation("thedulling", "textures/entities/bonespike.png");
+   private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/bonespike.png");
 
    public BoneSpikeRenderer(Context context) {
       super(context);

@@ -11,7 +11,7 @@ import net.minecraft.world.item.enchantment.Enchantment.Rarity;
 
 public class RecyclingEnchantment extends Enchantment {
    private static final EnchantmentCategory ENCHANTMENT_CATEGORY = EnchantmentCategory.create(
-      "thedulling_recycling", item -> Ingredient.of(ItemTags.create(new ResourceLocation("minecraft:pickaxes"))).test(new ItemStack(item))
+      "thedulling_recycling", item -> Ingredient.of(ItemTags.create(ResourceLocation.fromNamespaceAndPath("minecraft", "pickaxes"))).test(new ItemStack(item))
    );
 
    public RecyclingEnchantment() {

@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class ChronomancerModel extends GeoModel<ChronomancerEntity> {
    public ResourceLocation getAnimationResource(ChronomancerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/chronomancer.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/chronomancer.animation.json");
    }
 
    public ResourceLocation getModelResource(ChronomancerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/chronomancer.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/chronomancer.geo.json");
    }
 
    public ResourceLocation getTextureResource(ChronomancerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

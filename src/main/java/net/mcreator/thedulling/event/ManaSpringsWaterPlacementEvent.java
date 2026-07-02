@@ -30,7 +30,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class ManaSpringsWaterPlacementEvent {
-   private static final TagKey<Biome> COOL_OFF = TagKey.create(Registries.BIOME, new ResourceLocation("thedulling", "cool_off"));
+   private static final TagKey<Biome> COOL_OFF = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("thedulling", "cool_off"));
 
    @SubscribeEvent
    public static void onRightClickBlock(RightClickBlock event) {

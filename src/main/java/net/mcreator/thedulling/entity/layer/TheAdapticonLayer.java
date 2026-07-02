@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class TheAdapticonLayer extends GeoRenderLayer<TheAdapticonEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/theadapticonmainglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/theadapticonmainglow.png");
 
    public TheAdapticonLayer(GeoRenderer<TheAdapticonEntity> entityRenderer) {
       super(entityRenderer);

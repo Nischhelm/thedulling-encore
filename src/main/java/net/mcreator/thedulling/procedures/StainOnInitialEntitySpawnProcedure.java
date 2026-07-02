@@ -26,14 +26,14 @@ public class StainOnInitialEntitySpawnProcedure {
             _level.playSound(
                null,
                BlockPos.containing(x, y, z),
-               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:church")),
+               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "church")),
                SoundSource.NEUTRAL,
                5000.0F,
                0.8F
             );
          } else {
             _level.playLocalSound(
-               x, y, z, (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:church")), SoundSource.NEUTRAL, 5000.0F, 0.8F, false
+               x, y, z, (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "church")), SoundSource.NEUTRAL, 5000.0F, 0.8F, false
             );
          }
       }

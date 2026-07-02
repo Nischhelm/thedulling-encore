@@ -27,7 +27,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber;
    modid = "thedulling"
 )
 public final class MobLightTargetIndex {
-   public static final TagKey<Block> MOB_LIGHT_TARGETS = TagKey.create(Registries.BLOCK, new ResourceLocation("thedulling", "mob_light_targets"));
+   public static final TagKey<Block> MOB_LIGHT_TARGETS = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("thedulling", "mob_light_targets"));
    private static final Map<ResourceKey<Level>, Map<Long, Set<BlockPos>>> INDEX = new HashMap<>();
    private static final Map<ResourceKey<Level>, Set<Long>> SCANNED_CHUNKS = new HashMap<>();
 

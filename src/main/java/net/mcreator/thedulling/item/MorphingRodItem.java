@@ -61,7 +61,7 @@ public class MorphingRodItem extends Item {
                if (idStr.isEmpty()) {
                   return false;
                } else {
-                  ResourceLocation rl = new ResourceLocation(idStr);
+                  ResourceLocation rl = ResourceLocation.parse(idStr);
                   EntityType<?> type = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(rl);
                   if (type == null) {
                      return false;

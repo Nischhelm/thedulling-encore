@@ -21,7 +21,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class SacredShovelItem extends ShovelItem {
-   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "dullblock"));
+   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("minecraft", "dullblock"));
 
    public SacredShovelItem() {
       super(new Tier() {

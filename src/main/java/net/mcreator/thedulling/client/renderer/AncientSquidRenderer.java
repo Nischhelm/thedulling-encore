@@ -11,7 +11,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 
 public class AncientSquidRenderer extends MobRenderer<AncientSquidEntity, SquidModel<AncientSquidEntity>> {
-   private static final ResourceLocation TEXTURE = new ResourceLocation("thedulling", "textures/entities/ancient_squid.png");
+   private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/ancient_squid.png");
 
    public AncientSquidRenderer(Context context) {
       super(context, new SquidModel(context.bakeLayer(ModelLayers.SQUID)), 0.7F);

@@ -15,7 +15,7 @@ public final class AncientEnchantmentRegistry {
    }
 
    private static Enchantment v(String path) {
-      Enchantment e = (Enchantment)ForgeRegistries.ENCHANTMENTS.getValue(new ResourceLocation("minecraft", path));
+      Enchantment e = (Enchantment)ForgeRegistries.ENCHANTMENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", path));
       if (e == null) {
          throw new IllegalStateException("[TheDulling] Missing vanilla enchantment: minecraft:" + path);
       } else {

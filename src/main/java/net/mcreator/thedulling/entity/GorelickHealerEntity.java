@@ -33,8 +33,8 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.network.PlayMessages.SpawnEntity;
 
 public class GorelickHealerEntity extends GorelickEntity {
-   private static final TagKey<EntityType<?>> GORELICK_KIND_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "gorelick"));
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> GORELICK_KIND_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "gorelick"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final int PLAYER_TRUST_HEAL = 300;
    private static final int PLAYER_TRUST_PRIORITY = 900;
    private static final double SEARCH_R = 16.0;

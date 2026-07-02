@@ -169,19 +169,19 @@ public class InquisitorEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullgrowl"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullgrowl"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -231,7 +231,7 @@ public class InquisitorEntity extends Monster implements GeoEntity {
 
    private void strikeSecondaryScytheTargets(LivingEntity primaryTarget) {
       if (!this.level().isClientSide) {
-         MobEffect bleeding = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("thedulling:bleeding"));
+         MobEffect bleeding = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "bleeding"));
          float halfDamage = (float)this.getAttributeValue(Attributes.ATTACK_DAMAGE) * 0.5F;
 
          for (LivingEntity secondary : this.level()
@@ -267,7 +267,7 @@ public class InquisitorEntity extends Monster implements GeoEntity {
       if (hit && target instanceof LivingEntity livingTarget) {
          if (!this.level().isClientSide) {
             this.spawnMeleeHitEffectParticle(livingTarget);
-            SoundEvent slice = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:scytheslice"));
+            SoundEvent slice = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "scytheslice"));
             if (slice != null) {
                this.level().playSound(null, this.blockPosition(), slice, SoundSource.HOSTILE, 1.0F, 0.92F + this.getRandom().nextFloat() * 0.16F);
             }
@@ -275,7 +275,7 @@ public class InquisitorEntity extends Monster implements GeoEntity {
             this.strikeSecondaryScytheTargets(livingTarget);
          }
 
-         MobEffect bleeding = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("thedulling:bleeding"));
+         MobEffect bleeding = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "bleeding"));
          if (bleeding != null) {
             livingTarget.addEffect(new MobEffectInstance(bleeding, 600, 0, false, false, true));
          }
@@ -575,7 +575,7 @@ public class InquisitorEntity extends Monster implements GeoEntity {
          this.mob.setDeltaMovement(this.mob.getDeltaMovement().multiply(0.0, 1.0, 0.0));
          if (this.mob.level() instanceof ServerLevel serverLevel) {
             Vec3 orbPos = this.getOrbPosition();
-            SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:shadowcharge"));
+            SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "shadowcharge"));
             if (charge != null) {
                serverLevel.playSound(null, orbPos.x, orbPos.y, orbPos.z, charge, SoundSource.HOSTILE, 1.0F, 1.1F + this.mob.getRandom().nextFloat() * 0.1F);
             }
@@ -625,7 +625,7 @@ public class InquisitorEntity extends Monster implements GeoEntity {
             LivingEntity target = this.mob.getTarget();
             if (target != null && target.isAlive()) {
                Vec3 orbPos = this.getOrbPosition();
-               SoundEvent explosion = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:shadowexplosion"));
+               SoundEvent explosion = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "shadowexplosion"));
                if (explosion != null) {
                   serverLevel.playSound(
                      null, orbPos.x, orbPos.y, orbPos.z, explosion, SoundSource.HOSTILE, 1.0F, 1.1F + this.mob.getRandom().nextFloat() * 0.1F
@@ -635,7 +635,7 @@ public class InquisitorEntity extends Monster implements GeoEntity {
                Vec3 baseDirection = target.getEyePosition().subtract(orbPos);
                if (!(baseDirection.lengthSqr() < 1.0E-4)) {
                   baseDirection = baseDirection.normalize();
-                  EntityType<?> projectileType = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(new ResourceLocation("thedulling:tortured_soul"));
+                  EntityType<?> projectileType = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "tortured_soul"));
                   if (projectileType != null) {
                      for (int i = 0; i < 6; i++) {
                         if (projectileType.create(serverLevel) instanceof Projectile projectile) {

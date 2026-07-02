@@ -13,7 +13,7 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public class RootSpikeRenderer extends EntityRenderer<RootSpikeEntity> {
-   private static final ResourceLocation TEXTURE = new ResourceLocation("thedulling", "textures/entities/rootspike.png");
+   private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/rootspike.png");
 
    public RootSpikeRenderer(Context context) {
       super(context);

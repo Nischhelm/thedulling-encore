@@ -16,8 +16,8 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public class GrievingHookRenderer extends EntityRenderer<GrievingHookEntity> {
-   private static final ResourceLocation ROPE_TEX = new ResourceLocation("thedulling", "textures/entities/grieving_hook_line1.png");
-   private static final ResourceLocation TIP_TEX = new ResourceLocation("thedulling", "textures/entities/grieving_hook_line2.png");
+   private static final ResourceLocation ROPE_TEX = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/grieving_hook_line1.png");
+   private static final ResourceLocation TIP_TEX = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/grieving_hook_line2.png");
 
    public GrievingHookRenderer(Context ctx) {
       super(ctx);

@@ -143,15 +143,15 @@ public class WarbleEntity extends Monster implements GeoEntity {
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.chicken.step")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.chicken.step")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -313,19 +313,19 @@ public class WarbleEntity extends Monster implements GeoEntity {
 
    private void startRandomDiscServer() {
       ResourceLocation[] vanilla = new ResourceLocation[]{
-         new ResourceLocation("minecraft", "music_disc.cat"),
-         new ResourceLocation("minecraft", "music_disc.blocks"),
-         new ResourceLocation("minecraft", "music_disc.chirp"),
-         new ResourceLocation("minecraft", "music_disc.far"),
-         new ResourceLocation("minecraft", "music_disc.mall"),
-         new ResourceLocation("minecraft", "music_disc.mellohi"),
-         new ResourceLocation("minecraft", "music_disc.stal"),
-         new ResourceLocation("minecraft", "music_disc.strad"),
-         new ResourceLocation("minecraft", "music_disc.ward"),
-         new ResourceLocation("minecraft", "music_disc.wait"),
-         new ResourceLocation("minecraft", "music_disc.pigstep"),
-         new ResourceLocation("minecraft", "music_disc.otherside"),
-         new ResourceLocation("minecraft", "music_disc.relic")
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.cat"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.blocks"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.chirp"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.far"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.mall"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.mellohi"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.stal"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.strad"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.ward"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.wait"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.pigstep"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.otherside"),
+         ResourceLocation.fromNamespaceAndPath("minecraft", "music_disc.relic")
       };
       int[] dur = new int[]{3700, 6900, 3700, 3480, 3940, 1920, 3000, 3760, 5020, 4760, 2980, 3900, 4380};
       if (vanilla.length != 0) {

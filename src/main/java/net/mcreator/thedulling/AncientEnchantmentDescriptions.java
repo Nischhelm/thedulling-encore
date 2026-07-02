@@ -26,97 +26,97 @@ public final class AncientEnchantmentDescriptions {
    private static void initIfNeeded() {
       if (!initialized) {
          initialized = true;
-         desc(new ResourceLocation("thedulling", "razor_sharpness"), "Same damage boost as Sharpness VII, additionally grants +0.2 attack speed.");
-         desc(new ResourceLocation("thedulling", "scourge_of_arachne"), "4x damage against arthropods, emit a damaging shockwave upon killing an arthropod.");
-         desc(new ResourceLocation("thedulling", "infernal_aspect"), "Applies the Inferno effect for 4s on hit.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "razor_sharpness"), "Same damage boost as Sharpness VII, additionally grants +0.2 attack speed.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "scourge_of_arachne"), "4x damage against arthropods, emit a damaging shockwave upon killing an arthropod.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "infernal_aspect"), "Applies the Inferno effect for 4s on hit.");
          desc(
-            new ResourceLocation("thedulling", "sweeping_storm"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "sweeping_storm"),
             "Same as Sweeping V. On sweep attack, surrounding enemies will be hit by sweep attacks that deal 50% of the attack's damage."
          );
-         desc(new ResourceLocation("thedulling", "midas_touch"), "Same as Looting V, also gain Luck II upon killing a mob.");
-         desc(new ResourceLocation("thedulling", "everlasting"), "Same as Unbreaking V. When taking damage, 5% chance to emit a damaging shockwave.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "midas_touch"), "Same as Looting V, also gain Luck II upon killing a mob.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "everlasting"), "Same as Unbreaking V. When taking damage, 5% chance to emit a damaging shockwave.");
          desc(
-            new ResourceLocation("thedulling", "demonic_reflection"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "demonic_reflection"),
             "Attackers receive 5-10% of their own damage, stacking up to 20-25% damage reflection with a full set of armor. When taking more than 10 damage in a single hit, emit a damaging shockwave."
          );
-         desc(new ResourceLocation("thedulling", "titanfist"), "Titanic knockback, 1.5x block and entity reach.");
-         desc(new ResourceLocation("thedulling", "hadal_respiration"), "Eternal water breathing.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "titanfist"), "Titanic knockback, 1.5x block and entity reach.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "hadal_respiration"), "Eternal water breathing.");
          desc(
-            new ResourceLocation("thedulling", "luck_of_the_seven_seas"), "Same as Luck of the Sea V, additionally has 10% chance to duplicate reeled in loot."
+            ResourceLocation.fromNamespaceAndPath("thedulling", "luck_of_the_seven_seas"), "Same as Luck of the Sea V, additionally has 10% chance to duplicate reeled in loot."
          );
          desc(
-            new ResourceLocation("thedulling", "irresistible_lure"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "irresistible_lure"),
             "It practically falls in their mouths! Additionally, living sea creatures are attracted to you while the rod is held."
          );
          desc(
-            new ResourceLocation("thedulling", "maelstrom"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "maelstrom"),
             "Same as Riptide V, additionally grants one free Riptide dash out of water. The waterless dash has a 4s cooldown."
          );
-         desc(new ResourceLocation("thedulling", "whaling"), "Same as Impaling X, additionally grants +3 base damage and +0.4 attack speed universally.");
-         desc(new ResourceLocation("thedulling", "tempest"), "No longer requires a thunderstorm to summon lightning.");
-         desc(new ResourceLocation("thedulling", "tantivy"), "Same reload speed as Quick Charge IV. 50% chance to heal 1 HP on reload.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "whaling"), "Same as Impaling X, additionally grants +3 base damage and +0.4 attack speed universally.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "tempest"), "No longer requires a thunderstorm to summon lightning.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "tantivy"), "Same reload speed as Quick Charge IV. 50% chance to heal 1 HP on reload.");
          desc(
-            new ResourceLocation("thedulling", "vital_piercing"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "vital_piercing"),
             "Same as Piercing V. Additionally, arrows will apply 10s Bleeding on hit, preventing healing for its duration."
          );
-         desc(new ResourceLocation("thedulling", "warp_loyalty"), "Trident will teleport back into your hand instead of flying to you.");
-         desc(new ResourceLocation("thedulling", "olympian_flame"), "Lightning will strike where the arrow lands.");
-         desc(new ResourceLocation("thedulling", "divine_punch"), "Same as Punch III. Additionally, entities surrounding the victim will be pushed outward.");
-         desc(new ResourceLocation("thedulling", "volant_power"), "Same as Power VII, additionally grants +20% arrow velocity.");
-         desc(new ResourceLocation("thedulling", "void_touch"), "Same as Silk Touch. All block drops are teleported directly into your inventory.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "warp_loyalty"), "Trident will teleport back into your hand instead of flying to you.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "olympian_flame"), "Lightning will strike where the arrow lands.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "divine_punch"), "Same as Punch III. Additionally, entities surrounding the victim will be pushed outward.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "volant_power"), "Same as Power VII, additionally grants +20% arrow velocity.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "void_touch"), "Same as Silk Touch. All block drops are teleported directly into your inventory.");
          desc(
-            new ResourceLocation("thedulling", "glorious_fortune"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "glorious_fortune"),
             "Same as Fortune V, additionally has 50% chance for ALL blocks broken to generate a small amount of XP."
          );
-         desc(new ResourceLocation("thedulling", "industrial_efficiency"), "Same as Efficiency X, additionally grants 1.5x Block Reach.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "industrial_efficiency"), "Same as Efficiency X, additionally grants 1.5x Block Reach.");
          desc(
-            new ResourceLocation("thedulling", "arcane_infinity"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "arcane_infinity"),
             "Same as vanilla Infinity. For ammo that would not be preserved by vanilla Infinity, instead grants 20% chance to preserve such ammo."
          );
          desc(
-            new ResourceLocation("thedulling", "arrow_storm"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "arrow_storm"),
             "Crossbow will fire a trio of arrows like Multishot, but each of the three arrows will duplicate into three more arrows just before contact with a target."
          );
          desc(
-            new ResourceLocation("thedulling", "jotunheim_walker"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "jotunheim_walker"),
             "Same as Frost Walker II, but can also perpetually maintain the ice beneath you, negating the need to keep moving. Also allows walking on Powder Snow, and grants immunity to Magma Block damage."
          );
          desc(
-            new ResourceLocation("thedulling", "wraith_speed"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "wraith_speed"),
             "Blazing Soul Speed, additionally grants Resistance II and Fire Resistance II while speed boost is active."
          );
-         desc(new ResourceLocation("thedulling", "shadow_sneak"), "Shadow Speed + Invisibility while crouching.");
-         desc(new ResourceLocation("thedulling", "convalescence"), "2x the durability repair of Mending, for the same XP cost.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "shadow_sneak"), "Shadow Speed + Invisibility while crouching.");
+         desc(ResourceLocation.fromNamespaceAndPath("thedulling", "convalescence"), "2x the durability repair of Mending, for the same XP cost.");
          desc(
-            new ResourceLocation("thedulling", "shark_strider"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "shark_strider"),
             "Ridiculous underwater speed. Gain Dolphin's Grace II for 10s looping while submerged in water."
          );
          desc(
-            new ResourceLocation("thedulling", "phoenix_falling"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "phoenix_falling"),
             "Flat 90% resistance to Fall Damage. When landing from a height greater than 5 blocks, cast a trio of fireballs."
          );
          desc(
-            new ResourceLocation("thedulling", "abyssal_affinity"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "abyssal_affinity"),
             "Same as Aqua Affinity. Additionally, grants Haste II for 10s looping while submerged in any liquid."
          );
          desc(
-            new ResourceLocation("thedulling", "arcane_protection"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "arcane_protection"),
             "Same as Projectile Protection X, along with flat 50% resistance to Magic Damage, does not stack. Ranged attackers receive 10s Glowing and 5s Slowness II +2s per piece."
          );
          desc(
-            new ResourceLocation("thedulling", "blast_absorption"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "blast_absorption"),
             "Same as Blast Protection X. Restore 5HP +1 per piece and gain 10s Resistance II +2s per piece when taking damage from an explosion."
          );
          desc(
-            new ResourceLocation("thedulling", "draconic_protection"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "draconic_protection"),
             "Same as Fire Protection X. Attackers receive Inferno for 2s, up to 8s with full set. Standing in Fire or Soul Fire grants 3s Regeneration II, up to 12s with full set."
          );
          desc(
-            new ResourceLocation("thedulling", "adaptive_protection"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "adaptive_protection"),
             "Same as Protection V. When consecutively taking damage from a certain type, become adapted to that damage type. Only 1 adaptation allowed at a time, cannot adapt to magic damage."
          );
          desc(
-            new ResourceLocation("thedulling", "radiant_smite"),
+            ResourceLocation.fromNamespaceAndPath("thedulling", "radiant_smite"),
             "4x damage against undead mobs, gain Absorption III and Regeneration II upon killing an undead mob."
          );
       }

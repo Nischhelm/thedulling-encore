@@ -31,7 +31,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.levelgen.structure.Structure;
 
 public class EyeOfTheDarkFortressItem extends Item {
-   private static final ResourceKey<Structure> DARK_FORTRESS = ResourceKey.create(Registries.STRUCTURE, new ResourceLocation("thedulling", "dark_fortress"));
+   private static final ResourceKey<Structure> DARK_FORTRESS = ResourceKey.create(Registries.STRUCTURE, ResourceLocation.fromNamespaceAndPath("thedulling", "dark_fortress"));
    private static final int SEARCH_RADIUS_CHUNKS = 100;
 
    public EyeOfTheDarkFortressItem() {

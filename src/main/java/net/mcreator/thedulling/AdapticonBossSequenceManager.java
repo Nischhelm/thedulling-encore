@@ -542,7 +542,7 @@ public final class AdapticonBossSequenceManager {
    }
 
    private static void playGlobalAdapticonSpeech(MinecraftServer server) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "adapticonspeech"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "adapticonspeech"));
       if (sound != null) {
          for (ServerPlayer player : server.getPlayerList().getPlayers()) {
             player.playNotifySound(sound, SoundSource.MASTER, 1.0F, 1.0F);

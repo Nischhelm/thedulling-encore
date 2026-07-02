@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class WatchfulShamblerLayer extends GeoRenderLayer<WatchfulShamblerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/watchsmaller2.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/watchsmaller2.png");
 
    public WatchfulShamblerLayer(GeoRenderer<WatchfulShamblerEntity> entityRenderer) {
       super(entityRenderer);

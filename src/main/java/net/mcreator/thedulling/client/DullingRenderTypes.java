@@ -9,7 +9,7 @@ import net.minecraft.client.renderer.RenderType.CompositeState;
 import net.minecraft.resources.ResourceLocation;
 
 public final class DullingRenderTypes {
-   private static final ResourceLocation DULLING_GLINT_TEX = new ResourceLocation("thedulling", "textures/dulling_enchanted_glint.png");
+   private static final ResourceLocation DULLING_GLINT_TEX = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/dulling_enchanted_glint.png");
    public static final RenderType DULLING_ENTITY_GLINT_DIRECT = RenderType.create(
       "thedulling_entity_glint_direct",
       DefaultVertexFormat.NEW_ENTITY,

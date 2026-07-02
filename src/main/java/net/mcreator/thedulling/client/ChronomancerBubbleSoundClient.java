@@ -24,7 +24,7 @@ import net.minecraftforge.registries.ForgeRegistries;
    bus = Bus.FORGE
 )
 public final class ChronomancerBubbleSoundClient {
-   private static final ResourceLocation LOOP_ID = new ResourceLocation("thedulling", "beam_loop");
+   private static final ResourceLocation LOOP_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "beam_loop");
    private static final Map<Integer, ChronomancerBubbleLoopSound> ACTIVE = new HashMap<>();
 
    private ChronomancerBubbleSoundClient() {

@@ -18,7 +18,7 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public class EssenceRuneRenderer extends EntityRenderer<EssenceRuneEntity> {
-   private static final ResourceLocation TEXTURE = new ResourceLocation("thedulling", "textures/entities/essence_rune.png");
+   private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/essence_rune.png");
    private static final double TWO_PI = Math.PI * 2;
    private static final int RED = 190;
    private static final int GREEN = 210;

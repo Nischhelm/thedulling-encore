@@ -65,7 +65,7 @@ public class DullcubeEntity extends Monster implements GeoEntity {
    private static final float EXPLOSION_RADIUS = 9.0F;
    private static final int CONVERT_RADIUS = 9;
    private static final float EXPLOSION_DAMAGE = 16.0F;
-   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "dullblock"));
+   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("minecraft", "dullblock"));
 
    public DullcubeEntity(SpawnEntity packet, Level world) {
       this((EntityType<DullcubeEntity>)ThedullingModEntities.DULLCUBE.get(), world);
@@ -106,7 +106,7 @@ public class DullcubeEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {

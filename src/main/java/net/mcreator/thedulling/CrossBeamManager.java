@@ -93,7 +93,7 @@ public class CrossBeamManager {
    }
 
    private static void playCrossBeamSound(ServerLevel level, CrossBeamManager.ActiveCrossBeam active) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "crossbeam"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "crossbeam"));
       if (sound != null) {
          Vec3 anchor = active.owner != null ? active.owner.position() : active.frozenTargetPoint;
          level.playSound(null, anchor.x, anchor.y, anchor.z, sound, SoundSource.HOSTILE, 1.5F, 0.95F + level.random.nextFloat() * 0.1F);

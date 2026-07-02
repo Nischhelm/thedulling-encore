@@ -14,7 +14,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class MycofexLayer extends GeoRenderLayer<MycofexEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/mycofexglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/mycofexglow.png");
 
    public MycofexLayer(GeoRenderer<MycofexEntity> entityRenderer) {
       super(entityRenderer);

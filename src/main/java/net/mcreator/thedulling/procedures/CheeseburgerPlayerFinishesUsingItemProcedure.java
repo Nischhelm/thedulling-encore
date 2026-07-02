@@ -19,7 +19,7 @@ public class CheeseburgerPlayerFinishesUsingItemProcedure {
                   _level.playSound(
                      null,
                      BlockPos.containing(x, y, z),
-                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:burrrrpp")),
+                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "burrrrpp")),
                      SoundSource.MASTER,
                      1.0F,
                      1.0F
@@ -29,7 +29,7 @@ public class CheeseburgerPlayerFinishesUsingItemProcedure {
                      x,
                      y,
                      z,
-                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:burrrrpp")),
+                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "burrrrpp")),
                      SoundSource.MASTER,
                      1.0F,
                      1.0F,

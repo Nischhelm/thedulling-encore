@@ -32,7 +32,7 @@ import net.minecraftforge.server.ServerLifecycleHooks;
    bus = Bus.FORGE
 )
 public final class DullingTacticsDirector {
-   private static final TagKey<EntityType<?>> DULL_ALLY = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_ALLY = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final String[] TEMPLATE_NAMES = new String[]{
       "SWARM_CONTROL", "BUNKER_BREAK", "CHASE_NET", "EXECUTE_DUEL", "BUFF_PURGE", "HOLD_GROUND", "PROGENITOR_FARM", "ARTILLERY_LINE", "DISRUPT_CHAOS"
    };

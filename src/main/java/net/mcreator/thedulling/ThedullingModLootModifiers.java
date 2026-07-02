@@ -15,9 +15,9 @@ public class ThedullingModLootModifiers {
    @SubscribeEvent
    public static void register(RegisterEvent event) {
       event.register(Keys.GLOBAL_LOOT_MODIFIER_SERIALIZERS, helper -> {
-         helper.register(new ResourceLocation("thedulling", "elderwood_birch_leaf"), ElderwoodBirchLeafLootModifier.CODEC.get());
-         helper.register(new ResourceLocation("thedulling", "ghast_torment_shard"), GhastTormentShardLootModifier.CODEC.get());
-         helper.register(new ResourceLocation("thedulling", "end_city_chaos_shard"), EndCityChaosShardLootModifier.CODEC.get());
+         helper.register(ResourceLocation.fromNamespaceAndPath("thedulling", "elderwood_birch_leaf"), ElderwoodBirchLeafLootModifier.CODEC.get());
+         helper.register(ResourceLocation.fromNamespaceAndPath("thedulling", "ghast_torment_shard"), GhastTormentShardLootModifier.CODEC.get());
+         helper.register(ResourceLocation.fromNamespaceAndPath("thedulling", "end_city_chaos_shard"), EndCityChaosShardLootModifier.CODEC.get());
       });
    }
 }

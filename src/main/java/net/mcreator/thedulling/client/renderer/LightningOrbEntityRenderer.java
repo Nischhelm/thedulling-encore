@@ -17,6 +17,6 @@ public class LightningOrbEntityRenderer extends EntityRenderer<LightningOrbEntit
    }
 
    public ResourceLocation getTextureLocation(LightningOrbEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entity/lightning_orb_empty.png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entity/lightning_orb_empty.png");
    }
 }

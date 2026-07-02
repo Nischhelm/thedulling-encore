@@ -34,7 +34,7 @@ import net.minecraft.world.level.chunk.LevelChunk;
 import net.minecraft.world.level.saveddata.SavedData;
 
 public class DullingWorldData extends SavedData {
-   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "dullblock"));
+   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("minecraft", "dullblock"));
    private int highestTierAnnounced = 0;
    private static final String DATA_NAME = "thedulling_world_data";
    private static final String TAG_DIM_CHUNKS = "DimChunks";
@@ -211,7 +211,7 @@ public class DullingWorldData extends SavedData {
                dimStr = (String)var23.next();
 
                try {
-                  dimId = new ResourceLocation(dimStr);
+                  dimId = ResourceLocation.parse(dimStr);
                   break;
                } catch (Exception var18) {
                }
@@ -251,7 +251,7 @@ public class DullingWorldData extends SavedData {
          for (String dimStrx : tierDimsTag.getAllKeys()) {
             ResourceLocation dimIdx;
             try {
-               dimIdx = new ResourceLocation(dimStrx);
+               dimIdx = ResourceLocation.parse(dimStrx);
             } catch (Exception var17) {
                continue;
             }
@@ -281,7 +281,7 @@ public class DullingWorldData extends SavedData {
 
          for (int ixx = 0; ixx < revengeList.size(); ixx++) {
             try {
-               data.keresRevengeUnlockedDimensions.add(new ResourceLocation(revengeList.getString(ixx)));
+               data.keresRevengeUnlockedDimensions.add(ResourceLocation.parse(revengeList.getString(ixx)));
             } catch (Exception var16) {
             }
          }

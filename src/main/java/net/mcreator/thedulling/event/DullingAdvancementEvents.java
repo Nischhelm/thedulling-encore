@@ -17,8 +17,8 @@ import net.minecraftforge.registries.ForgeRegistries;
    bus = Bus.FORGE
 )
 public class DullingAdvancementEvents {
-   private static final ResourceLocation ROOT_ADV = new ResourceLocation("thedulling", "root");
-   private static final ResourceLocation ARMAGEDDON_ADV = new ResourceLocation("thedulling", "armageddon");
+   private static final ResourceLocation ROOT_ADV = ResourceLocation.fromNamespaceAndPath("thedulling", "root");
+   private static final ResourceLocation ARMAGEDDON_ADV = ResourceLocation.fromNamespaceAndPath("thedulling", "armageddon");
    private static final String CRIT = "unlocked";
 
    @SubscribeEvent

@@ -33,7 +33,7 @@ public class SycophantCastingSystem {
                level.playSound(
                   null,
                   mob.blockPosition(),
-                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:sycocast")),
+                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "sycocast")),
                   SoundSource.HOSTILE,
                   5.0F,
                   1.0F

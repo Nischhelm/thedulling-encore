@@ -54,7 +54,7 @@ public abstract class LeafItem extends ArmorItem {
          }
 
          public SoundEvent getEquipSound() {
-            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.big_dripleaf.break"));
+            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft","block.big_dripleaf.break"));
          }
 
          public Ingredient getRepairIngredient() {

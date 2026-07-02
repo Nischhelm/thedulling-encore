@@ -75,7 +75,7 @@ public class HexringerEntity extends Monster implements GeoEntity {
    private long lastSwing;
    public String animationprocedure = "empty";
    String prevAnim = "empty";
-   private static final ResourceLocation DULL_ATTR_ID = new ResourceLocation("thedulling", "dull");
+   private static final ResourceLocation DULL_ATTR_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "dull");
    private static final int HEX_COOLDOWN_TICKS = 140;
    private static final int TELEGRAPH_TICKS = 40;
    private static final int AURA_TICKS = 100;
@@ -169,19 +169,19 @@ public class HexringerEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullgrowl"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullgrowl"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -321,7 +321,7 @@ public class HexringerEntity extends Monster implements GeoEntity {
             hex.x,
             hex.y,
             hex.z,
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hexring")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hexring")),
             SoundSource.HOSTILE,
             1.0F,
             pitch

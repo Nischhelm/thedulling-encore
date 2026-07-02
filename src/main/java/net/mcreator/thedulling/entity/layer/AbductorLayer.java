@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class AbductorLayer extends GeoRenderLayer<AbductorEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/abductorglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/abductorglow.png");
 
    public AbductorLayer(GeoRenderer<AbductorEntity> entityRenderer) {
       super(entityRenderer);

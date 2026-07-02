@@ -49,7 +49,7 @@ import net.minecraftforge.registries.ForgeRegistries;
    bus = Bus.FORGE
 )
 public final class DevastatorNodeSummonSystem {
-   private static final ResourceLocation EYE_PARTICLE_ID = new ResourceLocation("thedulling:eye");
+   private static final ResourceLocation EYE_PARTICLE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "eye");
    private static final int DURATION_TICKS = 200;
    private static final int ROAR_TICK = 60;
    private static final int NODE_MOVE_TICKS = 40;
@@ -315,7 +315,7 @@ public final class DevastatorNodeSummonSystem {
    }
 
    private static void playModSound(ServerLevel level, BlockPos pos, String id, float volume, float pitch) {
-      SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation(id));
+      SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse(id));
       if (s != null) {
          level.playSound(null, pos, s, SoundSource.HOSTILE, volume, pitch);
       }

@@ -109,7 +109,7 @@ public class AnchoriteCrushLineAttack implements AnchoriteAttack {
    private void startRumble(SepulchreAnchoriteEntity mob) {
       if (mob.level() instanceof ServerLevel level) {
          BlockPos var5 = findSolidGroundBelow(level, mob.blockPosition());
-         SoundEvent burrow = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hoarderburrow"));
+         SoundEvent burrow = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hoarderburrow"));
          if (burrow != null) {
             level.playSound(null, mob.getX(), mob.getY(), mob.getZ(), burrow, SoundSource.HOSTILE, 1.4F, 0.92F + mob.getRandom().nextFloat() * 0.16F);
          }
@@ -146,7 +146,7 @@ public class AnchoriteCrushLineAttack implements AnchoriteAttack {
 
    private void playCrushSound(SepulchreAnchoriteEntity mob) {
       if (mob.level() instanceof ServerLevel level) {
-         SoundEvent crush = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:anchorite_crush"));
+         SoundEvent crush = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "anchorite_crush"));
          if (crush != null) {
             level.playSound(null, mob.getX(), mob.getY(), mob.getZ(), crush, SoundSource.HOSTILE, 2.0F, 0.94F + mob.getRandom().nextFloat() * 0.12F);
          }

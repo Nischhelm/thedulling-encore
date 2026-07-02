@@ -14,6 +14,6 @@ public class StratagerRenderer extends MobRenderer<StratagerEntity, ModelStratag
    }
 
    public ResourceLocation getTextureLocation(StratagerEntity entity) {
-      return new ResourceLocation("thedulling:textures/entities/breakager.png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/breakager.png");
    }
 }

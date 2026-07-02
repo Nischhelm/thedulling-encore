@@ -80,7 +80,7 @@ public class LostInterfoldPortalBlock extends NetherPortalBlock {
             (double)pos.getX() + 0.5,
             (double)pos.getY() + 0.5,
             (double)pos.getZ() + 0.5,
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.portal.ambient")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft","block.portal.ambient")),
             SoundSource.BLOCKS,
             0.5F,
             random.nextFloat() * 0.4F + 0.8F
@@ -92,9 +92,9 @@ public class LostInterfoldPortalBlock extends NetherPortalBlock {
       if (entity.canChangeDimensions() && !entity.level().isClientSide()) {
          if (entity.isOnPortalCooldown()) {
             entity.setPortalCooldown();
-         } else if (entity.level().dimension() != ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling:lost_interfold"))) {
+         } else if (entity.level().dimension() != ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "lost_interfold"))) {
             entity.setPortalCooldown();
-            this.teleportToDimension(entity, pos, ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling:lost_interfold")));
+            this.teleportToDimension(entity, pos, ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "lost_interfold")));
          } else {
             entity.setPortalCooldown();
             this.teleportToDimension(entity, pos, Level.OVERWORLD);

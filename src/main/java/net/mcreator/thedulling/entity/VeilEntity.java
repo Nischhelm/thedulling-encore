@@ -72,7 +72,7 @@ public class VeilEntity extends Monster implements GeoEntity {
    private boolean clearedAllyTargetOnce = false;
    private boolean didRecycleCheck = false;
    private static final String HOST_HAD_TARGET_GOALS_TAG = "dulling_veil_had_target_goals";
-   private static final TagKey<EntityType<?>> VEILED_IMMUNE = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "veiledimmune"));
+   private static final TagKey<EntityType<?>> VEILED_IMMUNE = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "veiledimmune"));
    private static final String[] SPECIAL_RECYCLE_KEYWORDS = new String[0];
    private static final Supplier<EntityType<? extends Entity>>[] SPECIAL_RECYCLE_REPLACEMENTS = new Supplier[0];
    private int ticksWithoutHost = 0;
@@ -126,15 +126,15 @@ public class VeilEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullmoan"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullmoan"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public void addAdditionalSaveData(CompoundTag compound) {

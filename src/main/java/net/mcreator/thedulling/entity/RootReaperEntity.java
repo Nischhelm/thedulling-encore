@@ -73,7 +73,7 @@ public class RootReaperEntity extends Monster implements GeoEntity {
    private boolean lastloop;
    private long lastSwing;
    public String animationprocedure = "empty";
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final int ROOT_ATTACK_CAST_TICKS = 50;
    private static final int ROOT_ATTACK_TRIGGER_AT = 10;
    private static final int ROOT_ATTACK_DELAY = 10;
@@ -209,15 +209,15 @@ public class RootReaperEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:rootidle"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "rootidle"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -427,7 +427,7 @@ public class RootReaperEntity extends Monster implements GeoEntity {
       Vec3 deltaMovement = this.getDeltaMovement();
       this.setDeltaMovement(0.0, deltaMovement.y, 0.0);
       this.swing(InteractionHand.MAIN_HAND);
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "rootattack"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "rootattack"));
       if (sound != null) {
          this.level()
             .playSound(null, this.getX(), this.getY(), this.getZ(), sound, SoundSource.HOSTILE, 1.0F, EnragementManager.isEnraged(this) ? 0.78F : 1.0F);

@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class ShadowSearcherModel extends GeoModel<ShadowSearcherEntity> {
    public ResourceLocation getAnimationResource(ShadowSearcherEntity entity) {
-      return new ResourceLocation("thedulling", "animations/shadowsearcher.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/shadowsearcher.animation.json");
    }
 
    public ResourceLocation getModelResource(ShadowSearcherEntity entity) {
-      return new ResourceLocation("thedulling", "geo/shadowsearcher.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/shadowsearcher.geo.json");
    }
 
    public ResourceLocation getTextureResource(ShadowSearcherEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(ShadowSearcherEntity animatable, long instanceId, AnimationState animationState) {

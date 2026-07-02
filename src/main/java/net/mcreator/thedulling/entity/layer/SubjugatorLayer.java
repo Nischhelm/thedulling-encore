@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class SubjugatorLayer extends GeoRenderLayer<SubjugatorEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/subjugatorglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/subjugatorglow.png");
 
    public SubjugatorLayer(GeoRenderer<SubjugatorEntity> entityRenderer) {
       super(entityRenderer);

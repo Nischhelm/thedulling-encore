@@ -37,7 +37,7 @@ import org.joml.Matrix4f;
    bus = Bus.FORGE
 )
 public final class ConvictionChainRenderer {
-   private static final ResourceLocation TEX_CHAIN = new ResourceLocation("thedulling", "textures/entities/stainchain3.png");
+   private static final ResourceLocation TEX_CHAIN = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/stainchain3.png");
    private static final float HALF_WIDTH = 0.25F;
    private static final Map<Integer, ConvictionChainRenderer.ClientBindState> ACTIVE_BINDS = new HashMap<>();
 

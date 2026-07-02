@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class FontanusModel extends GeoModel<FontanusEntity> {
    public ResourceLocation getAnimationResource(FontanusEntity entity) {
-      return new ResourceLocation("thedulling", "animations/fontanus.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/fontanus.animation.json");
    }
 
    public ResourceLocation getModelResource(FontanusEntity entity) {
-      return new ResourceLocation("thedulling", "geo/fontanus.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/fontanus.geo.json");
    }
 
    public ResourceLocation getTextureResource(FontanusEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

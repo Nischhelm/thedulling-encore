@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class TheIncredidullModel extends GeoModel<TheIncredidullEntity> {
    public ResourceLocation getAnimationResource(TheIncredidullEntity entity) {
-      return new ResourceLocation("thedulling", "animations/theincredidull.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/theincredidull.animation.json");
    }
 
    public ResourceLocation getModelResource(TheIncredidullEntity entity) {
-      return new ResourceLocation("thedulling", "geo/theincredidull.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/theincredidull.geo.json");
    }
 
    public ResourceLocation getTextureResource(TheIncredidullEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/incredidullfinal.png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/incredidullfinal.png");
    }
 
    public void setCustomAnimations(TheIncredidullEntity animatable, long instanceId, AnimationState animationState) {

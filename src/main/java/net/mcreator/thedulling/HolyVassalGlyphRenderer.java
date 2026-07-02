@@ -30,8 +30,8 @@ import org.joml.Matrix4f;
    bus = Bus.FORGE
 )
 public final class HolyVassalGlyphRenderer {
-   private static final ResourceLocation SMALL_TEXTURE = new ResourceLocation("thedulling", "textures/entities/glyphsmall.png");
-   private static final ResourceLocation LARGE_TEXTURE = new ResourceLocation("thedulling", "textures/entities/glyphlarge.png");
+   private static final ResourceLocation SMALL_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/glyphsmall.png");
+   private static final ResourceLocation LARGE_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/glyphlarge.png");
    private static final RenderType SMALL_RENDER_TYPE = RenderType.entityTranslucentEmissive(SMALL_TEXTURE);
    private static final RenderType LARGE_RENDER_TYPE = RenderType.entityTranslucentEmissive(LARGE_TEXTURE);
    private static final Map<Integer, HolyVassalGlyphRenderer.GlyphEffect> GLYPHS = new HashMap<>();

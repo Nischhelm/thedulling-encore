@@ -130,7 +130,7 @@ public class ConsumptionItem extends AxeItem {
                vortex.setOwnerUUID(player.getUUID());
                vortex.moveTo(spawnPos.x, spawnPos.y, spawnPos.z, 0.0F, 0.0F);
                serverLevel.addFreshEntity(vortex);
-               SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:consumption"));
+               SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "consumption"));
                if (sound != null) {
                   serverLevel.playSound(null, spawnPos.x, spawnPos.y, spawnPos.z, sound, SoundSource.PLAYERS, 1.5F, 1.0F);
                }

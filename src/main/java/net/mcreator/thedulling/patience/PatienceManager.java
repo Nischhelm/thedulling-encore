@@ -55,8 +55,8 @@ public final class PatienceManager {
    private static final String NBT_LAST_BASE_Y = "thedulling_patience_last_base_y";
    private static final String NBT_LAST_BASE_Z = "thedulling_patience_last_base_z";
    private static final String NBT_LAST_RETGT = "thedulling_patience_last_retarget_time";
-   public static final TagKey<EntityType<?>> DULL_ENTITIES = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "dull"));
-   public static final TagKey<Block> DULLBLOCK_TAG = BlockTags.create(new ResourceLocation("thedulling", "dullblock"));
+   public static final TagKey<EntityType<?>> DULL_ENTITIES = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "dull"));
+   public static final TagKey<Block> DULLBLOCK_TAG = BlockTags.create(ResourceLocation.fromNamespaceAndPath("thedulling", "dullblock"));
 
    private PatienceManager() {
    }

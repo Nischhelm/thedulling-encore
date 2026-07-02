@@ -36,7 +36,7 @@ public class HypernovaExplosionEntity extends Entity {
    private static final int LIFETIME_TICKS = 32;
    private static final double MAX_RADIUS = 24.0;
    private static final ResourceKey<DamageType> HYPERNOVA_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "hypernova_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "hypernova_damage")
    );
    private UUID ownerUUID;
    private boolean burstDone = false;
@@ -108,7 +108,7 @@ public class HypernovaExplosionEntity extends Entity {
             this.getX(),
             this.getY(),
             this.getZ(),
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hypernova")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hypernova")),
             SoundSource.HOSTILE,
             5.0F,
             1.0F

@@ -112,7 +112,7 @@ public class CatalyzerEntity extends Monster implements GeoEntity {
    private static final int CATALYZING_CURSE_DURATION_TICKS = 600;
    private static final int CATALYZING_CURSE_REFRESH_BELOW_TICKS = 560;
    private int enchantedPylonSearchCooldown = 100;
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "stony"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "stony"));
    String prevAnim = "empty";
 
    public CatalyzerEntity(SpawnEntity packet, Level world) {
@@ -293,19 +293,19 @@ public class CatalyzerEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dull_growl_guttural"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dull_growl_guttural"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource damageSource) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -487,7 +487,7 @@ public class CatalyzerEntity extends Monster implements GeoEntity {
          Vec3 from = this.getEyePosition().add(this.getViewVector(1.0F).scale(0.35));
          Vec3 to = target.getEyePosition().subtract(0.0, 0.05, 0.0);
          NebulaChargeEntity.shootAt(serverLevel, this, from, to, 0.45F, 0.75F, 150, 45, 255);
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "laserpew"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "laserpew"));
          if (sound != null) {
             serverLevel.playSound(null, this.getX(), this.getY(), this.getZ(), sound, SoundSource.HOSTILE, 1.0F, 0.6F + this.getRandom().nextFloat() * 0.1F);
          }
@@ -501,7 +501,7 @@ public class CatalyzerEntity extends Monster implements GeoEntity {
       SimpleParticleType ripple = null;
 
       try {
-         ripple = (SimpleParticleType)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling", "ripple"));
+         ripple = (SimpleParticleType)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "ripple"));
       } catch (Exception var4) {
       }
 

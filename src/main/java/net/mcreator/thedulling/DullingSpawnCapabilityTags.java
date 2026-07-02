@@ -10,7 +10,7 @@ public final class DullingSpawnCapabilityTags {
    }
 
    private static TagKey<EntityType<?>> cap(String name) {
-      return TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("dullingcap", name));
+      return TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("dullingcap", name));
    }
 
    public static boolean has(EntityType<?> type, String name) {

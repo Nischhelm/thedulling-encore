@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class GluttonModel extends GeoModel<GluttonEntity> {
    public ResourceLocation getAnimationResource(GluttonEntity entity) {
-      return new ResourceLocation("thedulling", "animations/glutton.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/glutton.animation.json");
    }
 
    public ResourceLocation getModelResource(GluttonEntity entity) {
-      return new ResourceLocation("thedulling", "geo/glutton.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/glutton.geo.json");
    }
 
    public ResourceLocation getTextureResource(GluttonEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

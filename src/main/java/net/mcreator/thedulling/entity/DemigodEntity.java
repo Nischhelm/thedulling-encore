@@ -78,8 +78,8 @@ public class DemigodEntity extends Monster implements GeoEntity {
    private boolean lastloop;
    private long lastSwing;
    public String animationprocedure = "empty";
-   private static final ResourceLocation JUSTICE_DAMAGE_ID = new ResourceLocation("thedulling", "justice_damage");
-   private static final ResourceLocation JUSTICE_ITEM_ID = new ResourceLocation("thedulling", "justice");
+   private static final ResourceLocation JUSTICE_DAMAGE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "justice_damage");
+   private static final ResourceLocation JUSTICE_ITEM_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "justice");
    private static final float MAX_TURN_DEG_PER_TICK = 3.0F;
    private boolean slamLocked = false;
    private boolean allowRealDeath = false;
@@ -259,19 +259,19 @@ public class DemigodEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullmoan"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullmoan"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:colossustep")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "colossustep")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    private boolean isAllowedDamageSource(DamageSource source) {

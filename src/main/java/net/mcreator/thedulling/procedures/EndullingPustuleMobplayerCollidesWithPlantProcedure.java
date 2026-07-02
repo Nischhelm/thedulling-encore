@@ -32,7 +32,7 @@ public class EndullingPustuleMobplayerCollidesWithPlantProcedure {
                   _level.playSound(
                      null,
                      BlockPos.containing(x, y, z),
-                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.bubble_column.bubble_pop")),
+                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "block.bubble_column.bubble_pop")),
                      SoundSource.NEUTRAL,
                      1.0F,
                      1.0F
@@ -42,7 +42,7 @@ public class EndullingPustuleMobplayerCollidesWithPlantProcedure {
                      x,
                      y,
                      z,
-                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.bubble_column.bubble_pop")),
+                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "block.bubble_column.bubble_pop")),
                      SoundSource.NEUTRAL,
                      1.0F,
                      1.0F,

@@ -385,7 +385,7 @@ public class LegatusTetherEntity extends Entity {
    }
 
    private static boolean isDullAlly(LivingEntity entity) {
-      return entity.getType().is(TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull")));
+      return entity.getType().is(TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull")));
    }
 
    private static Vec3 getOrigin(LegatusEntity owner) {

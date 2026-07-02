@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class ObsidianVerdictLayer extends GeoRenderLayer<ObsidianVerdictEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/obsidianverdictglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/obsidianverdictglow.png");
 
    public ObsidianVerdictLayer(GeoRenderer<ObsidianVerdictEntity> entityRenderer) {
       super(entityRenderer);

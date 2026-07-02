@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class HarvesterModel extends GeoModel<HarvesterEntity> {
    public ResourceLocation getAnimationResource(HarvesterEntity entity) {
-      return new ResourceLocation("thedulling", "animations/harvester.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/harvester.animation.json");
    }
 
    public ResourceLocation getModelResource(HarvesterEntity entity) {
-      return new ResourceLocation("thedulling", "geo/harvester.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/harvester.geo.json");
    }
 
    public ResourceLocation getTextureResource(HarvesterEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/harvesterfinal.png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/harvesterfinal.png");
    }
 }

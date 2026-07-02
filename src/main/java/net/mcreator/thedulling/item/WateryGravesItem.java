@@ -20,7 +20,7 @@ public class WateryGravesItem extends RecordItem {
    public WateryGravesItem() {
       super(
          13,
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:waterygraves")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "waterygraves")),
          new Properties().stacksTo(1).rarity(Rarity.RARE),
          180
       );

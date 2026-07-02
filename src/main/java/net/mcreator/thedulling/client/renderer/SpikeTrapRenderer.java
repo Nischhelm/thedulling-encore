@@ -14,7 +14,7 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public class SpikeTrapRenderer extends EntityRenderer<SpikeTrapEntity> {
-   private static final ResourceLocation TEXTURE = new ResourceLocation("thedulling", "textures/entities/spike_trap_entity.png");
+   private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/spike_trap_entity.png");
 
    public SpikeTrapRenderer(Context context) {
       super(context);

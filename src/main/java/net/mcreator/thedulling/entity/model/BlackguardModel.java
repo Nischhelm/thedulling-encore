@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class BlackguardModel extends GeoModel<BlackguardEntity> {
    public ResourceLocation getAnimationResource(BlackguardEntity entity) {
-      return new ResourceLocation("thedulling", "animations/blackguard.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/blackguard.animation.json");
    }
 
    public ResourceLocation getModelResource(BlackguardEntity entity) {
-      return new ResourceLocation("thedulling", "geo/blackguard.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/blackguard.geo.json");
    }
 
    public ResourceLocation getTextureResource(BlackguardEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(BlackguardEntity animatable, long instanceId, AnimationState animationState) {

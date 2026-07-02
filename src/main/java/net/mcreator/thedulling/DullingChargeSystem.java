@@ -64,7 +64,7 @@ public class DullingChargeSystem {
    private static final UUID CHARGED_KNOCKBACK_UUID = UUID.fromString("f49d98cf-19a8-486d-b4e6-d4819de8ccf0");
    private static final Map<ResourceKey<Level>, DullingChargeSystem.CachedChargeState> CACHED_STATES = new HashMap<>();
    private static final ResourceKey<DamageType> ELECTRON_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "electron_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "electron_damage")
    );
 
    public static boolean isCharged(Entity entity) {

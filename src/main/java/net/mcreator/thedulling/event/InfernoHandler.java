@@ -28,7 +28,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
 )
 public class InfernoHandler {
    private static final String INFERNO_TICKS_KEY = "thedulling_inferno_ticks";
-   private static final TagKey<Block> REPLACEABLE_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "replaceable"));
+   private static final TagKey<Block> REPLACEABLE_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("minecraft", "replaceable"));
 
    private InfernoHandler() {
    }

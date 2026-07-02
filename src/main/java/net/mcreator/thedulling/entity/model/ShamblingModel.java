@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class ShamblingModel extends GeoModel<ShamblingEntity> {
    public ResourceLocation getAnimationResource(ShamblingEntity entity) {
-      return new ResourceLocation("thedulling", "animations/flatling.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/flatling.animation.json");
    }
 
    public ResourceLocation getModelResource(ShamblingEntity entity) {
-      return new ResourceLocation("thedulling", "geo/flatling.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/flatling.geo.json");
    }
 
    public ResourceLocation getTextureResource(ShamblingEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

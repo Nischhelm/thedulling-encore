@@ -16,7 +16,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin({LivingEntityRenderer.class})
 public abstract class DullingStatueRendererMixin {
-   private static final ResourceLocation STATUE_TEX = new ResourceLocation("thedulling", "textures/entities/statue_dullstone1.png");
+   private static final ResourceLocation STATUE_TEX = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/statue_dullstone1.png");
 
    @Inject(
       method = {"getRenderType(Lnet/minecraft/world/entity/LivingEntity;ZZZ)Lnet/minecraft/client/renderer/RenderType;"},

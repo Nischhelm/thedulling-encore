@@ -42,11 +42,11 @@ public class SacreligiousCoreBlock extends Block {
    private static final float BREAK_SHAKE_INTENSITY = 0.85F;
    private static final int BREAK_SHAKE_DELAY_TICKS = 100;
    private static final int BREAK_MESSAGE_DELAY_TICKS = 400;
-   private static final ResourceLocation LAMENTATION_ID = new ResourceLocation("thedulling", "lamentation");
+   private static final ResourceLocation LAMENTATION_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "lamentation");
    private static final int LAMENTATION_SERVER_LOCKOUT_TICKS = 3600;
    private static long lastLamentationStartServerTick = Long.MIN_VALUE;
-   private static final ResourceLocation HEART_DIM_ID = new ResourceLocation("thedulling", "the_heart_of_the_dulling");
-   private static final ResourceLocation TENEBRITE_ID = new ResourceLocation("thedulling", "tenebrite");
+   private static final ResourceLocation HEART_DIM_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "the_heart_of_the_dulling");
+   private static final ResourceLocation TENEBRITE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "tenebrite");
 
    public SacreligiousCoreBlock() {
       super(Properties.of().sound(SoundType.LODESTONE).strength(20.0F, 1200.0F).lightLevel(s -> 15).requiresCorrectToolForDrops());

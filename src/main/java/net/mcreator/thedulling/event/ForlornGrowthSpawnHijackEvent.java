@@ -22,7 +22,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class ForlornGrowthSpawnHijackEvent {
-   private static final ResourceLocation FORLORN_GROWTH_ID = new ResourceLocation("thedulling", "forlorn_growth");
+   private static final ResourceLocation FORLORN_GROWTH_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "forlorn_growth");
 
    @SubscribeEvent
    public static void onFinalizeSpawn(FinalizeSpawn event) {

@@ -29,7 +29,7 @@ public class LostInterfoldDimension {
                return true;
             }
          };
-         event.register(new ResourceLocation("thedulling:lost_interfold"), customEffect);
+         event.register(ResourceLocation.fromNamespaceAndPath("thedulling", "lost_interfold"), customEffect);
       }
    }
 }

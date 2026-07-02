@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class SnatcherLayer extends GeoRenderLayer<SnatcherEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/snatchertext2.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/snatchertext2.png");
 
    public SnatcherLayer(GeoRenderer<SnatcherEntity> entityRenderer) {
       super(entityRenderer);

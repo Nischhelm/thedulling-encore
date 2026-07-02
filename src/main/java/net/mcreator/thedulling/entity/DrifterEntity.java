@@ -60,8 +60,8 @@ public class DrifterEntity extends Monster implements GeoEntity {
    public static final EntityDataAccessor<Boolean> SHOOT = SynchedEntityData.defineId(DrifterEntity.class, EntityDataSerializers.BOOLEAN);
    public static final EntityDataAccessor<String> ANIMATION = SynchedEntityData.defineId(DrifterEntity.class, EntityDataSerializers.STRING);
    public static final EntityDataAccessor<String> TEXTURE = SynchedEntityData.defineId(DrifterEntity.class, EntityDataSerializers.STRING);
-   private static final ResourceLocation DRIFTER_WARP_PARTICLE_ID = new ResourceLocation("thedulling", "drifterwarp");
-   private static final ResourceLocation DRIFTER_TELEPORT_SOUND_ID = new ResourceLocation("thedulling", "drifterteleport");
+   private static final ResourceLocation DRIFTER_WARP_PARTICLE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "drifterwarp");
+   private static final ResourceLocation DRIFTER_TELEPORT_SOUND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "drifterteleport");
    private static final int PROJECTILE_DODGE_COOLDOWN = 10;
    private static final double PROJECTILE_DODGE_SCAN_RADIUS = 8.0;
    private static final double PROJECTILE_DODGE_LOOKAHEAD_DISTANCE = 8.0;
@@ -129,15 +129,15 @@ public class DrifterEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:drifteridle"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "drifteridle"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:drifterhurt"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "drifterhurt"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:drifterdeath"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "drifterdeath"));
    }
 
    public void addAdditionalSaveData(CompoundTag compound) {

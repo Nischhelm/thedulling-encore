@@ -98,9 +98,9 @@ public class SpelunkingRitualWorkerEntity extends Entity {
       if (state.is(Blocks.ORES)) {
          return true;
       } else {
-         return state.is(BlockTags.create(new ResourceLocation("minecraft", "ores")))
+         return state.is(BlockTags.create(ResourceLocation.fromNamespaceAndPath("minecraft", "ores")))
             ? true
-            : state.is(BlockTags.create(new ResourceLocation("forge", "ores")));
+            : state.is(BlockTags.create(ResourceLocation.fromNamespaceAndPath("forge", "ores")));
       }
    }
 

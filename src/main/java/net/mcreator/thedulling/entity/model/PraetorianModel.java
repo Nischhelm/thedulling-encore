@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class PraetorianModel extends GeoModel<PraetorianEntity> {
    public ResourceLocation getAnimationResource(PraetorianEntity entity) {
-      return new ResourceLocation("thedulling", "animations/praetorian1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/praetorian1.animation.json");
    }
 
    public ResourceLocation getModelResource(PraetorianEntity entity) {
-      return new ResourceLocation("thedulling", "geo/praetorian1.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/praetorian1.geo.json");
    }
 
    public ResourceLocation getTextureResource(PraetorianEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

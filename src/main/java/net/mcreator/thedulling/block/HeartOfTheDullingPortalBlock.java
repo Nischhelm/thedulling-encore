@@ -230,9 +230,9 @@ public class HeartOfTheDullingPortalBlock extends NetherPortalBlock {
       if (entity.canChangeDimensions() && !entity.level().isClientSide()) {
          if (entity.isOnPortalCooldown()) {
             entity.setPortalCooldown();
-         } else if (entity.level().dimension() != ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling:heart_of_the_dulling"))) {
+         } else if (entity.level().dimension() != ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "heart_of_the_dulling"))) {
             entity.setPortalCooldown();
-            this.teleportToDimension(entity, pos, ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling:heart_of_the_dulling")));
+            this.teleportToDimension(entity, pos, ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "heart_of_the_dulling")));
          } else {
             entity.setPortalCooldown();
             this.teleportToDimension(entity, pos, Level.OVERWORLD);

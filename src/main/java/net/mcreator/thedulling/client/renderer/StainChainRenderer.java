@@ -19,8 +19,8 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public class StainChainRenderer extends EntityRenderer<StainChainEntity> {
-   private static final ResourceLocation TEX_CHAIN = new ResourceLocation("thedulling", "textures/entities/stainchain3.png");
-   private static final ResourceLocation TEX_TIP = new ResourceLocation("thedulling", "textures/entities/stainchain3.png");
+   private static final ResourceLocation TEX_CHAIN = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/stainchain3.png");
+   private static final ResourceLocation TEX_TIP = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/stainchain3.png");
    private static final float HALF_WIDTH = 0.15F;
 
    public StainChainRenderer(Context ctx) {

@@ -158,7 +158,7 @@ public class LanceOfErebusItem extends AxeItem {
    private static void playChargeTelegraph(ServerPlayer player) {
       if (player.level() instanceof ServerLevel level) {
          Vec3 var4 = player.position().add(0.0, (double)player.getBbHeight() * 0.5, 0.0);
-         SoundEvent absorb = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:absorbing"));
+         SoundEvent absorb = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "absorbing"));
          if (absorb != null) {
             level.playSound(null, var4.x, var4.y, var4.z, absorb, player.getSoundSource(), 2.0F, 0.9F + level.random.nextFloat() * 0.2F);
          }

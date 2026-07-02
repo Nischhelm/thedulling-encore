@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class BloomingZealotLayer extends GeoRenderLayer<BloomingZealotEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/zealotglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/zealotglow.png");
 
    public BloomingZealotLayer(GeoRenderer<BloomingZealotEntity> entityRenderer) {
       super(entityRenderer);

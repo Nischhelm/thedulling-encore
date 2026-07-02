@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class PraetorianLayer extends GeoRenderLayer<PraetorianEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/praetglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/praetglow.png");
 
    public PraetorianLayer(GeoRenderer<PraetorianEntity> entityRenderer) {
       super(entityRenderer);

@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class HarvesterLayer extends GeoRenderLayer<HarvesterEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/harvesterglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/harvesterglow.png");
 
    public HarvesterLayer(GeoRenderer<HarvesterEntity> entityRenderer) {
       super(entityRenderer);

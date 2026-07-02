@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class PraefectusModel extends GeoModel<PraefectusEntity> {
    public ResourceLocation getAnimationResource(PraefectusEntity entity) {
-      return new ResourceLocation("thedulling", "animations/praefectus.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/praefectus.animation.json");
    }
 
    public ResourceLocation getModelResource(PraefectusEntity entity) {
-      return new ResourceLocation("thedulling", "geo/praefectus.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/praefectus.geo.json");
    }
 
    public ResourceLocation getTextureResource(PraefectusEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(PraefectusEntity animatable, long instanceId, AnimationState animationState) {

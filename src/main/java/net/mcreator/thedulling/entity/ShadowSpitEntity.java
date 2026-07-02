@@ -35,7 +35,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 )
 public class ShadowSpitEntity extends AbstractArrow implements ItemSupplier {
    public static final ItemStack PROJECTILE_ITEM = new ItemStack((ItemLike)ThedullingModBlocks.YVXZBLOCK.get());
-   private static final ResourceLocation PHANTOM_BITE = new ResourceLocation("minecraft", "entity.phantom.bite");
+   private static final ResourceLocation PHANTOM_BITE = ResourceLocation.fromNamespaceAndPath("minecraft", "entity.phantom.bite");
    private static final float SPIT_VELOCITY = 1.6F;
    private static final float SPIT_INACCURACY = 0.0F;
    private static final double SPIT_BASE_DAMAGE = 6.5;
@@ -83,7 +83,7 @@ public class ShadowSpitEntity extends AbstractArrow implements ItemSupplier {
             .playSound(
                null,
                e.blockPosition(),
-               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft", "entity.phantom.bite")),
+               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.phantom.bite")),
                SoundSource.HOSTILE,
                1.0F,
                1.0F
@@ -166,7 +166,7 @@ public class ShadowSpitEntity extends AbstractArrow implements ItemSupplier {
          shooter.getX(),
          shooter.getY(),
          shooter.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:whispering")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "whispering")),
          SoundSource.PLAYERS,
          0.8F,
          0.95F + rng.nextFloat() * 0.1F
@@ -191,7 +191,7 @@ public class ShadowSpitEntity extends AbstractArrow implements ItemSupplier {
             shooter.getX(),
             shooter.getY(),
             shooter.getZ(),
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:whispering")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "whispering")),
             SoundSource.PLAYERS,
             0.8F,
             0.95F + RandomSource.create().nextFloat() * 0.1F

@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class CursebringerLayer extends GeoRenderLayer<CursebringerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/cursebringerglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/cursebringerglow.png");
 
    public CursebringerLayer(GeoRenderer<CursebringerEntity> entityRenderer) {
       super(entityRenderer);

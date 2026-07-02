@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class SkycallerModel extends GeoModel<SkycallerEntity> {
    public ResourceLocation getAnimationResource(SkycallerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/theskycaller.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/theskycaller.animation.json");
    }
 
    public ResourceLocation getModelResource(SkycallerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/theskycaller.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/theskycaller.geo.json");
    }
 
    public ResourceLocation getTextureResource(SkycallerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(SkycallerEntity animatable, long instanceId, AnimationState animationState) {

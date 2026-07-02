@@ -364,7 +364,7 @@ public final class FirstbornVortexTendrilManager {
    }
 
    private static void playSound(ServerLevel level, Vec3 pos, String soundName, float volume, float pitch) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", soundName));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", soundName));
       if (sound != null) {
          level.playSound(null, pos.x, pos.y, pos.z, sound, SoundSource.HOSTILE, volume, pitch);
       }

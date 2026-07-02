@@ -363,7 +363,7 @@ public class KaiserEntity extends Monster implements GeoEntity {
 
    private void playKaiserChargeSound(ServerLevel server, LivingEntity ally) {
       if (server != null && ally != null) {
-         SoundEvent electricSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:electricity"));
+         SoundEvent electricSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "electricity"));
          if (electricSound != null) {
             server.playSound(
                null,
@@ -589,21 +589,21 @@ public class KaiserEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return this.isDancing() ? null : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dull_growl_guttural"));
+      return this.isDancing() ? null : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dull_growl_guttural"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
       if (!this.isDancing()) {
-         this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp")), 0.15F, 1.0F);
+         this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp")), 0.15F, 1.0F);
       }
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -928,7 +928,7 @@ public class KaiserEntity extends Monster implements GeoEntity {
       }
 
       private static void playNebulaShootSound(ServerLevel server, KaiserEntity kaiser) {
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "laserpew"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "laserpew"));
          if (sound != null) {
             float pitch = 0.92F + kaiser.random.nextFloat() * 0.16F;
             server.playSound(null, kaiser.getX(), kaiser.getY() + 0.5, kaiser.getZ(), sound, SoundSource.HOSTILE, 1.0F, pitch);

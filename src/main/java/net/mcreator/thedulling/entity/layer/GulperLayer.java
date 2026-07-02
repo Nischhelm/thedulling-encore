@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class GulperLayer extends GeoRenderLayer<GulperEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/gulperglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/gulperglow.png");
 
    public GulperLayer(GeoRenderer<GulperEntity> entityRenderer) {
       super(entityRenderer);

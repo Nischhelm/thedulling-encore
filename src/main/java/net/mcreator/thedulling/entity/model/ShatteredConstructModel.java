@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class ShatteredConstructModel extends GeoModel<ShatteredConstructEntity> {
    public ResourceLocation getAnimationResource(ShatteredConstructEntity entity) {
-      return new ResourceLocation("thedulling", "animations/shatteredconstruct.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/shatteredconstruct.animation.json");
    }
 
    public ResourceLocation getModelResource(ShatteredConstructEntity entity) {
-      return new ResourceLocation("thedulling", "geo/shatteredconstruct.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/shatteredconstruct.geo.json");
    }
 
    public ResourceLocation getTextureResource(ShatteredConstructEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

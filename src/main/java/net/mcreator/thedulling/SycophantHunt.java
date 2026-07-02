@@ -132,7 +132,7 @@ public class SycophantHunt {
    }
 
    private static boolean trySpawnSycophantForPlayer(ServerLevel level, ServerPlayer player) {
-      EntityType<?> type = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(new ResourceLocation("thedulling", "sycophant"));
+      EntityType<?> type = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "sycophant"));
       if (type == null) {
          return false;
       } else {
@@ -194,7 +194,7 @@ public class SycophantHunt {
    }
 
    private static boolean hasSycophantNearby(ServerLevel level, ServerPlayer player, double radius) {
-      EntityType<?> type = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(new ResourceLocation("thedulling", "sycophant"));
+      EntityType<?> type = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "sycophant"));
       if (type == null) {
          return false;
       } else {

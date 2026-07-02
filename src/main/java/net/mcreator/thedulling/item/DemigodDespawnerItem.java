@@ -21,7 +21,7 @@ import net.minecraft.world.level.Level;
 import net.minecraftforge.registries.ForgeRegistries;
 
 public class DemigodDespawnerItem extends Item {
-   private static final ResourceLocation DEMIGOD_ID = new ResourceLocation("thedulling", "demigod");
+   private static final ResourceLocation DEMIGOD_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "demigod");
 
    public DemigodDespawnerItem() {
       super(new Properties().stacksTo(1).rarity(Rarity.COMMON));

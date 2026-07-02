@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class GoliathModel extends GeoModel<GoliathEntity> {
    public ResourceLocation getAnimationResource(GoliathEntity entity) {
-      return new ResourceLocation("thedulling", "animations/goliath.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/goliath.animation.json");
    }
 
    public ResourceLocation getModelResource(GoliathEntity entity) {
-      return new ResourceLocation("thedulling", "geo/goliath.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/goliath.geo.json");
    }
 
    public ResourceLocation getTextureResource(GoliathEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

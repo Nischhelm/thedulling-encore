@@ -37,7 +37,7 @@ public class BloodVortexEntity extends Entity {
    public static final float DAMAGE_PER_PULSE = 4.0F;
    public static final float REQUIRED_DAMAGE = 40.0F;
    private static final ResourceKey<DamageType> TORTURE_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "torture_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "torture_damage")
    );
    private UUID ownerUuid;
    private float totalDamageDealt = 0.0F;
@@ -120,7 +120,7 @@ public class BloodVortexEntity extends Entity {
    }
 
    private void spawnBloodParticles(ServerLevel level) {
-      ParticleType<?> raw = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling", "blood"));
+      ParticleType<?> raw = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "blood"));
       if (raw instanceof SimpleParticleType particle) {
          for (int i = 0; i < 10; i++) {
             double vx = (level.random.nextDouble() - 0.5) * 0.42;
@@ -146,7 +146,7 @@ public class BloodVortexEntity extends Entity {
       AABB box = this.getBoundingBox().inflate((double)currentRadius);
       List<LivingEntity> victims = level.getEntitiesOfClass(LivingEntity.class, box, e -> e.isAlive() && !e.isRemoved());
       DamageSource source = this.tortureDamage(level);
-      MobEffect bleeding = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("thedulling", "bleeding"));
+      MobEffect bleeding = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "bleeding"));
 
       for (LivingEntity target : victims) {
          if (this.ownerUuid == null || !this.ownerUuid.equals(target.getUUID())) {

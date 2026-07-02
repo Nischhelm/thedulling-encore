@@ -124,15 +124,15 @@ public class DarkCauldronEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:cauldron"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "cauldron"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.phantom.hurt"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.phantom.hurt"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.phantom.death"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.phantom.death"));
    }
 
    public void addAdditionalSaveData(CompoundTag tag) {
@@ -209,7 +209,7 @@ public class DarkCauldronEntity extends Monster implements GeoEntity {
                   swarmer.getPersistentData().putInt("thedulling_cauldron_smoke", 1);
                   sl.addFreshEntity(swarmer);
                   this.spawnedSwarmers.add(swarmer.getUUID());
-                  SoundEvent splat = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:splat"));
+                  SoundEvent splat = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "splat"));
                   if (splat != null) {
                      sl.playSound(null, candidate, splat, SoundSource.HOSTILE, 1.0F, 1.0F);
                   }

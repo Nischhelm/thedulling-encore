@@ -23,7 +23,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class LlwydRootContactEvents {
-   private static final TagKey<EntityType<?>> LLWYD_IMMUNE = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "llwydimmune"));
+   private static final TagKey<EntityType<?>> LLWYD_IMMUNE = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "llwydimmune"));
 
    @SubscribeEvent
    public static void onLivingTick(LivingTickEvent event) {

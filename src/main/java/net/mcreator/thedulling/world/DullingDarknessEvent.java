@@ -76,7 +76,7 @@ public class DullingDarknessEvent {
 
    private static void triggerDarkness(ServerLevel overworld, long now) {
       pendingNyctoPlayers.clear();
-      SoundEvent imposing = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "imposing"));
+      SoundEvent imposing = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "imposing"));
 
       for (ServerPlayer sp : overworld.players()) {
          pendingNyctoPlayers.add(sp.getUUID());

@@ -41,7 +41,7 @@ public class DullingNetwork {
 
    public static void init() {
       if (CHANNEL == null) {
-         CHANNEL = NetworkRegistry.newSimpleChannel(new ResourceLocation("thedulling", "main"), () -> "1", "1"::equals, "1"::equals);
+         CHANNEL = NetworkRegistry.newSimpleChannel(ResourceLocation.fromNamespaceAndPath("thedulling", "main"), () -> "1", "1"::equals, "1"::equals);
          CHANNEL.registerMessage(id++, ScreenShakeS2CPacket.class, ScreenShakeS2CPacket::encode, ScreenShakeS2CPacket::decode, ScreenShakeS2CPacket::handle);
          CHANNEL.registerMessage(id++, ColdSyncS2CPacket.class, ColdSyncS2CPacket::encode, ColdSyncS2CPacket::decode, ColdSyncS2CPacket::handle);
          CHANNEL.registerMessage(id++, DullingFogS2CPacket.class, DullingFogS2CPacket::encode, DullingFogS2CPacket::decode, DullingFogS2CPacket::handle);

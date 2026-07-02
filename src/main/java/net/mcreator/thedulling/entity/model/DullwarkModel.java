@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class DullwarkModel extends GeoModel<DullwarkEntity> {
    public ResourceLocation getAnimationResource(DullwarkEntity entity) {
-      return new ResourceLocation("thedulling", "animations/dullwarkshield.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/dullwarkshield.animation.json");
    }
 
    public ResourceLocation getModelResource(DullwarkEntity entity) {
-      return new ResourceLocation("thedulling", "geo/dullwarkshield.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/dullwarkshield.geo.json");
    }
 
    public ResourceLocation getTextureResource(DullwarkEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(DullwarkEntity animatable, long instanceId, AnimationState animationState) {

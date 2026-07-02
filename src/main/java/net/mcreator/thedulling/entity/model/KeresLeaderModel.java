@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class KeresLeaderModel extends GeoModel<KeresLeaderEntity> {
    public ResourceLocation getAnimationResource(KeresLeaderEntity entity) {
-      return new ResourceLocation("thedulling", "animations/kerleader.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/kerleader.animation.json");
    }
 
    public ResourceLocation getModelResource(KeresLeaderEntity entity) {
-      return new ResourceLocation("thedulling", "geo/kerleader.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/kerleader.geo.json");
    }
 
    public ResourceLocation getTextureResource(KeresLeaderEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(KeresLeaderEntity animatable, long instanceId, AnimationState animationState) {

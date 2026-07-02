@@ -37,11 +37,11 @@ public class BoneSpikeEntity extends Entity {
    private static final EntityDataAccessor<Integer> GROUND_Y = SynchedEntityData.defineId(BoneSpikeEntity.class, EntityDataSerializers.INT);
    private static final EntityDataAccessor<Float> ORIGIN_Z = SynchedEntityData.defineId(BoneSpikeEntity.class, EntityDataSerializers.FLOAT);
    private static final EntityDataAccessor<Boolean> DULLING_OWNED = SynchedEntityData.defineId(BoneSpikeEntity.class, EntityDataSerializers.BOOLEAN);
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final int RISE_TICKS = 10;
    private static final int STAY_AFTER_RISE_TICKS = 5;
    private static final int DESCEND_TICKS = 5;
-   private static final ResourceKey<DamageType> BONE_DAMAGE_KEY = ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "bone_damage"));
+   private static final ResourceKey<DamageType> BONE_DAMAGE_KEY = ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "bone_damage"));
    private final Set<UUID> hitEntities = new HashSet<>();
    private UUID ownerUUID;
 
@@ -187,9 +187,9 @@ public class BoneSpikeEntity extends Entity {
                return;
             }
 
-            SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "bonespike"));
+            SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "bonespike"));
             if (sound == null) {
-               sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "rootspike"));
+               sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "rootspike"));
             }
 
             if (sound != null) {

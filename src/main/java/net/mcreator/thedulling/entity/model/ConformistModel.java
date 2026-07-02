@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class ConformistModel extends GeoModel<ConformistEntity> {
    public ResourceLocation getAnimationResource(ConformistEntity entity) {
-      return new ResourceLocation("thedulling", "animations/conformist.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/conformist.animation.json");
    }
 
    public ResourceLocation getModelResource(ConformistEntity entity) {
-      return new ResourceLocation("thedulling", "geo/conformist.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/conformist.geo.json");
    }
 
    public ResourceLocation getTextureResource(ConformistEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(ConformistEntity animatable, long instanceId, AnimationState animationState) {

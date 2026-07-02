@@ -24,7 +24,7 @@ public class AbyssalFishingRodItemProperties {
       event.enqueueWork(
          () -> ItemProperties.register(
                (Item)ThedullingModItems.ABYSSAL_FISHING_ROD.get(),
-               new ResourceLocation("cast"),
+               ResourceLocation.fromNamespaceAndPath("minecraft", "cast"),
                (stack, level, entity, seed) -> {
                   if (entity instanceof Player player) {
                      if (level == null) {

@@ -33,7 +33,7 @@ public class AnvilRBrewingRecipe implements IBrewingRecipe {
    }
 
    public boolean isIngredient(ItemStack ingredient) {
-      return Ingredient.of(ItemTags.create(new ResourceLocation("minecraft:anvil"))).test(ingredient);
+      return Ingredient.of(ItemTags.create(ResourceLocation.fromNamespaceAndPath("minecraft", "anvil"))).test(ingredient);
    }
 
    public ItemStack getOutput(ItemStack input, ItemStack ingredient) {

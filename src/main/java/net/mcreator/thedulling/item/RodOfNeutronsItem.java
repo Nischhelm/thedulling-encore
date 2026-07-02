@@ -82,7 +82,7 @@ public class RodOfNeutronsItem extends Item {
             stack.hurtAndBreak(1, serverPlayer, broken -> broken.broadcastBreakEvent(hand));
             player.getCooldowns().addCooldown(this, 200);
             player.awardStat(Stats.ITEM_USED.get(this));
-            SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "geigercounter"));
+            SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "geigercounter"));
             if (sound != null) {
                serverLevel.playSound(null, player.getX(), player.getY(), player.getZ(), sound, SoundSource.PLAYERS, 1.0F, 1.0F);
             }

@@ -11,7 +11,7 @@ import net.minecraftforge.client.gui.overlay.IGuiOverlay;
 
 @OnlyIn(Dist.CLIENT)
 public class ManaHudOverlay {
-   private static final ResourceLocation TEXTURE = new ResourceLocation("thedulling", "textures/screens/mana_bar.png");
+   private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/screens/mana_bar.png");
    private static final int ICON_WIDTH = 9;
    private static final int ICON_HEIGHT = 9;
    private static final int TEXTURE_WIDTH = 27;

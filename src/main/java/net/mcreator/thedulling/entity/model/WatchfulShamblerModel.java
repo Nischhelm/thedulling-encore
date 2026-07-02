@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class WatchfulShamblerModel extends GeoModel<WatchfulShamblerEntity> {
    public ResourceLocation getAnimationResource(WatchfulShamblerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/watchsmaller1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/watchsmaller1.animation.json");
    }
 
    public ResourceLocation getModelResource(WatchfulShamblerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/watchsmaller1.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/watchsmaller1.geo.json");
    }
 
    public ResourceLocation getTextureResource(WatchfulShamblerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

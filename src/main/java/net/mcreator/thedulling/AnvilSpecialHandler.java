@@ -94,7 +94,7 @@ public class AnvilSpecialHandler {
                CompoundTag tag = enchList.getCompound(i);
                String idStr = tag.getString("id");
                int oldLvl = tag.getShort("lvl");
-               Enchantment oldEnch = (Enchantment)ForgeRegistries.ENCHANTMENTS.getValue(new ResourceLocation(idStr));
+               Enchantment oldEnch = (Enchantment)ForgeRegistries.ENCHANTMENTS.getValue(ResourceLocation.parse(idStr));
                if (oldEnch != null) {
                   Enchantment newEnch;
                   if (pool.size() == 1) {

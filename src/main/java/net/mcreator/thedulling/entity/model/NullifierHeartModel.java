@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class NullifierHeartModel extends GeoModel<NullifierHeartEntity> {
    public ResourceLocation getAnimationResource(NullifierHeartEntity entity) {
-      return new ResourceLocation("thedulling", "animations/nullifierheart.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/nullifierheart.animation.json");
    }
 
    public ResourceLocation getModelResource(NullifierHeartEntity entity) {
-      return new ResourceLocation("thedulling", "geo/nullifierheart.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/nullifierheart.geo.json");
    }
 
    public ResourceLocation getTextureResource(NullifierHeartEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

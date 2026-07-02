@@ -32,7 +32,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class BreakerMaceItem extends Item {
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final UUID BREAKER_MACE_KNOCKBACK_UUID = UUID.fromString("7a6ecf38-5d6d-4d9e-a2df-8d0b0d7dc2b1");
 
    public BreakerMaceItem() {

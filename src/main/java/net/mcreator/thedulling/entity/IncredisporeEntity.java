@@ -109,7 +109,7 @@ public class IncredisporeEntity extends AbstractArrow implements ItemSupplier {
          level.playSound(
             null,
             new BlockPos((int)at.x, (int)at.y, (int)at.z),
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft:block.campfire.crackle")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "block.campfire.crackle")),
             SoundSource.AMBIENT,
             0.5F,
             1.0F
@@ -139,7 +139,7 @@ public class IncredisporeEntity extends AbstractArrow implements ItemSupplier {
          shooter.getX(),
          shooter.getY(),
          shooter.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullshot")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullshot")),
          SoundSource.PLAYERS,
          1.0F,
          1.0F / (rand.nextFloat() * 0.5F + 1.0F) + power / 2.0F
@@ -166,7 +166,7 @@ public class IncredisporeEntity extends AbstractArrow implements ItemSupplier {
             shooter.getX(),
             shooter.getY(),
             shooter.getZ(),
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullshot")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullshot")),
             SoundSource.PLAYERS,
             1.0F,
             1.0F / (RandomSource.create().nextFloat() * 0.5F + 1.0F)

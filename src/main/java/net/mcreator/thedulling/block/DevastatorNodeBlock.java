@@ -69,7 +69,7 @@ public class DevastatorNodeBlock extends Block {
 
    private static boolean isCatalyst(ItemStack stack) {
       if (stack != null && !stack.isEmpty()) {
-         Item catalyst = (Item)ForgeRegistries.ITEMS.getValue(new ResourceLocation("thedulling:catalyst"));
+         Item catalyst = (Item)ForgeRegistries.ITEMS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "catalyst"));
          return catalyst != null && stack.getItem() == catalyst;
       } else {
          return false;

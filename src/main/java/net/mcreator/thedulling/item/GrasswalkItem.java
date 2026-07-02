@@ -20,7 +20,7 @@ public class GrasswalkItem extends RecordItem {
    public GrasswalkItem() {
       super(
          12,
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:grasswalk")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "grasswalk")),
          new Properties().stacksTo(1).rarity(Rarity.RARE),
          180
       );

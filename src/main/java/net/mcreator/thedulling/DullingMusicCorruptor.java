@@ -24,7 +24,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class DullingMusicCorruptor {
-   private static final ResourceLocation LAMENTATION = new ResourceLocation("thedulling", "lamentation");
+   private static final ResourceLocation LAMENTATION = ResourceLocation.fromNamespaceAndPath("thedulling", "lamentation");
    private static final int CUT_MIN = 100;
    private static final int CUT_MAX = 400;
    private static final int RESUME_MIN = 100;

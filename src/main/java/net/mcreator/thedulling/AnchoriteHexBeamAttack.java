@@ -67,7 +67,7 @@ public class AnchoriteHexBeamAttack implements AnchoriteAttack {
             level.sendParticles(ParticleTypes.END_ROD, x, y, z, 1, 0.0, 0.02, 0.0, 0.01);
          }
 
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hexring"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hexring"));
          if (sound != null) {
             level.playSound(
                null,

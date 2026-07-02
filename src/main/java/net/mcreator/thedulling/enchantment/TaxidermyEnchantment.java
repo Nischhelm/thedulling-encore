@@ -11,7 +11,7 @@ import net.minecraft.world.item.enchantment.Enchantment.Rarity;
 
 public class TaxidermyEnchantment extends Enchantment {
    private static final EnchantmentCategory ENCHANTMENT_CATEGORY = EnchantmentCategory.create(
-      "thedulling_taxidermy", item -> Ingredient.of(ItemTags.create(new ResourceLocation("minecraft:swords"))).test(new ItemStack(item))
+      "thedulling_taxidermy", item -> Ingredient.of(ItemTags.create(ResourceLocation.fromNamespaceAndPath("minecraft", "swords"))).test(new ItemStack(item))
    );
 
    public TaxidermyEnchantment() {

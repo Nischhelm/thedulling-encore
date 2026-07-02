@@ -15,7 +15,7 @@ public class MatriarchTravelFlags {
    private static final String FLAG_PREFIX = "thedulling_matriarch_flag_";
    private static final String VISITED_LOST_INTERFOLD_KEY = "thedulling_matriarch_flag_visited_lost_interfold";
    private static final String PLANTED_BURGEONING_SEED_KEY = "thedulling_matriarch_flag_planted_burgeoning_seed";
-   private static final ResourceLocation LOST_INTERFOLD = new ResourceLocation("thedulling", "lost_interfold");
+   private static final ResourceLocation LOST_INTERFOLD = ResourceLocation.fromNamespaceAndPath("thedulling", "lost_interfold");
 
    public static boolean hasVisitedLostInterfold(ServerPlayer player) {
       return player.getPersistentData().getBoolean("thedulling_matriarch_flag_visited_lost_interfold");

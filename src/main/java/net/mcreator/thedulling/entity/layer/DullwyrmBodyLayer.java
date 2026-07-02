@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class DullwyrmBodyLayer extends GeoRenderLayer<DullwyrmBodyEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/dullwyrmglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/dullwyrmglow.png");
 
    public DullwyrmBodyLayer(GeoRenderer<DullwyrmBodyEntity> entityRenderer) {
       super(entityRenderer);

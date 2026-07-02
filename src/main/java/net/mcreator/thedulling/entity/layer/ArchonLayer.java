@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class ArchonLayer extends GeoRenderLayer<ArchonEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/trespasserglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/trespasserglow.png");
 
    public ArchonLayer(GeoRenderer<ArchonEntity> entityRenderer) {
       super(entityRenderer);

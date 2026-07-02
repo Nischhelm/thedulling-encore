@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class CrusherLayer extends GeoRenderLayer<CrusherEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/crusherfixedglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/crusherfixedglow.png");
 
    public CrusherLayer(GeoRenderer<CrusherEntity> entityRenderer) {
       super(entityRenderer);

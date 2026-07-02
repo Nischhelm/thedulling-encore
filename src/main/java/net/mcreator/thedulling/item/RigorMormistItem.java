@@ -20,7 +20,7 @@ public class RigorMormistItem extends RecordItem {
    public RigorMormistItem() {
       super(
          13,
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:rigormormist")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "rigormormist")),
          new Properties().stacksTo(1).rarity(Rarity.RARE),
          180
       );

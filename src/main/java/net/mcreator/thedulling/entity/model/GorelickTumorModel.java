@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class GorelickTumorModel extends GeoModel<GorelickTumorEntity> {
    public ResourceLocation getAnimationResource(GorelickTumorEntity entity) {
-      return new ResourceLocation("thedulling", "animations/gorelicktumor.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/gorelicktumor.animation.json");
    }
 
    public ResourceLocation getModelResource(GorelickTumorEntity entity) {
-      return new ResourceLocation("thedulling", "geo/gorelicktumor.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/gorelicktumor.geo.json");
    }
 
    public ResourceLocation getTextureResource(GorelickTumorEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

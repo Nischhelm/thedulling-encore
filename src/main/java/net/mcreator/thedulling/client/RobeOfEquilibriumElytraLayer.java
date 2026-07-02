@@ -19,7 +19,7 @@ import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.ItemStack;
 
 public class RobeOfEquilibriumElytraLayer extends RenderLayer<AbstractClientPlayer, PlayerModel<AbstractClientPlayer>> {
-   private static final ResourceLocation TEXTURE = new ResourceLocation("thedulling", "textures/entities/robe_of_equilibrium_elytra.png");
+   private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/robe_of_equilibrium_elytra.png");
    private final ElytraModel<AbstractClientPlayer> elytraModel;
 
    public RobeOfEquilibriumElytraLayer(RenderLayerParent<AbstractClientPlayer, PlayerModel<AbstractClientPlayer>> parent, EntityModelSet modelSet) {

@@ -69,7 +69,7 @@ public class EclipseSunOverlay {
       value = {Dist.CLIENT}
    )
    public static class ClientEvents {
-      private static final ResourceLocation UMBRAL_BLACK_HOLE_TEXTURE = new ResourceLocation("thedulling", "textures/umbral_black_hole.png");
+      private static final ResourceLocation UMBRAL_BLACK_HOLE_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/umbral_black_hole.png");
 
       @SubscribeEvent
       public static void onRenderLevelStage(RenderLevelStageEvent event) {

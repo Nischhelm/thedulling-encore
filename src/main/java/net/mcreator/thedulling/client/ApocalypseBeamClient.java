@@ -63,7 +63,7 @@ public final class ApocalypseBeamClient {
          beam.beamTopRadius = msg.beamTopRadius;
          beam.startNano = System.nanoTime();
          ACTIVE.put(msg.id, beam);
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "apocalypsenew"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "apocalypsenew"));
          if (sound != null) {
             mc.level.playLocalSound(msg.originX, msg.originY, msg.originZ, sound, SoundSource.HOSTILE, 2.0F, 1.0F, false);
          }

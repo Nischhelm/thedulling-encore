@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class ProtectorLayer extends GeoRenderLayer<ProtectorEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/protecctextglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/protecctextglow.png");
 
    public ProtectorLayer(GeoRenderer<ProtectorEntity> entityRenderer) {
       super(entityRenderer);

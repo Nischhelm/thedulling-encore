@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class SentinelLayer extends GeoRenderLayer<SentinelEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/sentinelglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/sentinelglow.png");
 
    public SentinelLayer(GeoRenderer<SentinelEntity> entityRenderer) {
       super(entityRenderer);

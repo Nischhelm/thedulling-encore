@@ -147,7 +147,7 @@ public class DemigodAttackMeteorShowerProcedure {
    private static void playFX(ServerLevel level, BlockPos soundPos, double x, double y, double z) {
       level.playSound(null, soundPos, SoundEvents.ENDERMAN_TELEPORT, SoundSource.HOSTILE, 5.0F, 0.5F);
       level.sendParticles(ParticleTypes.SQUID_INK, x, y, z, 24, 0.45, 0.45, 0.45, 0.06);
-      ParticleType<?> pt = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling", "eye"));
+      ParticleType<?> pt = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "eye"));
       if (pt instanceof SimpleParticleType eye) {
          level.sendParticles(eye, x, y, z, 18, 0.35, 0.35, 0.35, 0.05);
       }

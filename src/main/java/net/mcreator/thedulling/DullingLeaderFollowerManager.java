@@ -32,16 +32,16 @@ import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 
 public class DullingLeaderFollowerManager {
-   private static final TagKey<EntityType<?>> TIER_FOUR_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "tier_four"));
-   private static final TagKey<EntityType<?>> TIER_THREE_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "tier_three"));
-   private static final TagKey<EntityType<?>> TIER_TWO_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "tier_two"));
-   private static final TagKey<EntityType<?>> STATIONARY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("dullingcap", "stationary"));
+   private static final TagKey<EntityType<?>> TIER_FOUR_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "tier_four"));
+   private static final TagKey<EntityType<?>> TIER_THREE_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "tier_three"));
+   private static final TagKey<EntityType<?>> TIER_TWO_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "tier_two"));
+   private static final TagKey<EntityType<?>> STATIONARY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("dullingcap", "stationary"));
    private static final TagKey<EntityType<?>> DEFENSE_OBJECTIVE_TAG = TagKey.create(
-      Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "defense_objective")
+      Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "defense_objective")
    );
-   private static final ResourceLocation PROPHET_ID = new ResourceLocation("thedulling", "prophet");
-   private static final ResourceLocation STAIN_ID = new ResourceLocation("thedulling", "stain");
-   private static final ResourceLocation PROBE_ID = new ResourceLocation("thedulling", "probe");
+   private static final ResourceLocation PROPHET_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "prophet");
+   private static final ResourceLocation STAIN_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "stain");
+   private static final ResourceLocation PROBE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "probe");
    private static final int REFRESH_INTERVAL_TICKS = 40;
    private static final int DANCE_REFRESH_INTERVAL_TICKS = 10;
    private static final int INACCESSIBLE_DANCE_TARGET_RETRY_TICKS = 80;

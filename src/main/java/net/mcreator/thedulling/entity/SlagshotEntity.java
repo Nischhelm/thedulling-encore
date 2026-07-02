@@ -40,7 +40,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 )
 public class SlagshotEntity extends ThrowableItemProjectile {
    public static final ItemStack PROJECTILE_ITEM = new ItemStack((ItemLike)ThedullingModBlocks.DULLSLAG.get());
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private double baseDamage = 5.0;
    private int knockback = 0;
    private static final int DESPAWN_TICKS = 100;
@@ -169,7 +169,7 @@ public class SlagshotEntity extends ThrowableItemProjectile {
          entity.getX(),
          entity.getY(),
          entity.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.blaze.shoot")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.blaze.shoot")),
          SoundSource.PLAYERS,
          1.0F,
          1.0F / (random.nextFloat() * 0.5F + 1.0F) + power / 2.0F
@@ -194,7 +194,7 @@ public class SlagshotEntity extends ThrowableItemProjectile {
             entity.getX(),
             entity.getY(),
             entity.getZ(),
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.blaze.shoot")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.blaze.shoot")),
             SoundSource.PLAYERS,
             1.0F,
             1.0F / (RandomSource.create().nextFloat() * 0.5F + 1.0F)

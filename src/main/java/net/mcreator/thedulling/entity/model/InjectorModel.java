@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class InjectorModel extends GeoModel<InjectorEntity> {
    public ResourceLocation getAnimationResource(InjectorEntity entity) {
-      return new ResourceLocation("thedulling", "animations/injector.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/injector.animation.json");
    }
 
    public ResourceLocation getModelResource(InjectorEntity entity) {
-      return new ResourceLocation("thedulling", "geo/injector.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/injector.geo.json");
    }
 
    public ResourceLocation getTextureResource(InjectorEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

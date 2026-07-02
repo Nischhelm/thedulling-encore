@@ -18,8 +18,8 @@ import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 import net.minecraftforge.common.IPlantable;
 
 public class DullstoneBlock extends Block {
-   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "dullblock"));
-   private static final TagKey<Block> BLOCKIMMUNE_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("thedulling", "blockimmune"));
+   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("minecraft", "dullblock"));
+   private static final TagKey<Block> BLOCKIMMUNE_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("thedulling", "blockimmune"));
    private static final float MAX_CONVERT_HARDNESS = 9.0F;
    private static final int SPREAD_CHANCE = 2;
 

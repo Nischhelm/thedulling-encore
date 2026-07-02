@@ -21,16 +21,16 @@ public final class TerracubeNbtPlacement {
    private static final int CHANCE_DENOM = 8;
    private static final int MAX_ATTEMPTS = 64;
    private static final ResourceLocation[] STRUCTURES = new ResourceLocation[]{
-      new ResourceLocation("thedulling", "bishop_sanctuary"),
-      new ResourceLocation("thedulling", "apostle_spawner"),
-      new ResourceLocation("thedulling", "dullingshrine"),
-      new ResourceLocation("thedulling", "dulling_portal"),
-      new ResourceLocation("thedulling", "dullnode_platform"),
-      new ResourceLocation("thedulling", "diamond_pyramid"),
-      new ResourceLocation("thedulling", "darkslate_vault"),
-      new ResourceLocation("thedulling", "darkslate_pillar"),
-      new ResourceLocation("thedulling", "reverend_spawner"),
-      new ResourceLocation("thedulling", "prosecutor_temple")
+      ResourceLocation.fromNamespaceAndPath("thedulling", "bishop_sanctuary"),
+      ResourceLocation.fromNamespaceAndPath("thedulling", "apostle_spawner"),
+      ResourceLocation.fromNamespaceAndPath("thedulling", "dullingshrine"),
+      ResourceLocation.fromNamespaceAndPath("thedulling", "dulling_portal"),
+      ResourceLocation.fromNamespaceAndPath("thedulling", "dullnode_platform"),
+      ResourceLocation.fromNamespaceAndPath("thedulling", "diamond_pyramid"),
+      ResourceLocation.fromNamespaceAndPath("thedulling", "darkslate_vault"),
+      ResourceLocation.fromNamespaceAndPath("thedulling", "darkslate_pillar"),
+      ResourceLocation.fromNamespaceAndPath("thedulling", "reverend_spawner"),
+      ResourceLocation.fromNamespaceAndPath("thedulling", "prosecutor_temple")
    };
 
    private TerracubeNbtPlacement() {

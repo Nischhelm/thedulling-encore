@@ -27,7 +27,7 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class BlackIceShardItem extends Item {
-   private static final ResourceKey<Level> LOST_INTERFOLD_DIM = ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling", "lost_interfold"));
+   private static final ResourceKey<Level> LOST_INTERFOLD_DIM = ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "lost_interfold"));
    private static final String NBT_CD = "thedulling_black_ice_tp_cd";
    private static final int COOLDOWN_TICKS = 60;
    private static final int SLOW_FALLING_TICKS = 400;

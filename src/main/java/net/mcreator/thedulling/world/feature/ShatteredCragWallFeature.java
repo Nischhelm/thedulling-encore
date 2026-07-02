@@ -20,7 +20,7 @@ import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConf
 import net.minecraft.world.phys.Vec3;
 
 public class ShatteredCragWallFeature extends Feature<NoneFeatureConfiguration> {
-   private static final ResourceKey<Biome> SHATTERED_CRAGS = ResourceKey.create(Registries.BIOME, new ResourceLocation("thedulling", "shattered_crags"));
+   private static final ResourceKey<Biome> SHATTERED_CRAGS = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("thedulling", "shattered_crags"));
    private static final int CELL_SIZE = 88;
    private static final int CELL_MARGIN = 14;
    private static final int CELL_SEARCH_RADIUS = 2;

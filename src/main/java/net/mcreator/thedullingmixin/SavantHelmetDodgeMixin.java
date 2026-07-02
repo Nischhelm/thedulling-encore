@@ -60,7 +60,7 @@ public abstract class SavantHelmetDodgeMixin {
                               self.getPersistentData().putLong("thedulling_savant_dodge_until", now + 5L);
                               if (self.level() instanceof ServerLevel sl) {
                                  SimpleParticleType eye = (SimpleParticleType)ForgeRegistries.PARTICLE_TYPES
-                                    .getValue(new ResourceLocation("thedulling", "eye"));
+                                    .getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "eye"));
                                  if (eye != null) {
                                     sl.sendParticles(eye, self.getX(), self.getEyeY() - 0.1, self.getZ(), 10, 0.25, 0.25, 0.25, 0.01);
                                  }

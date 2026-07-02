@@ -25,7 +25,7 @@ public class DullingChunkAmbientSoundInstance extends AbstractTickableSoundInsta
    }
 
    private static SoundEvent getSoundEvent() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "dullingchunkambience"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullingchunkambience"));
    }
 
    public void tick() {

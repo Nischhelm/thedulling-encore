@@ -43,7 +43,7 @@ public final class AdapticonFirePlasmaXAttack {
          }
 
          forward = forward.normalize();
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:laserpew"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "laserpew"));
          if (sound != null) {
             level.playSound(null, spawn.x, spawn.y, spawn.z, sound, SoundSource.HOSTILE, 2.0F, Mth.nextFloat(self.getRandom(), 0.95F, 1.05F));
          }

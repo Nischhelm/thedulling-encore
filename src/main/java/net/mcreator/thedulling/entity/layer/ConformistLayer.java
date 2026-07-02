@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class ConformistLayer extends GeoRenderLayer<ConformistEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/conformistglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/conformistglow.png");
 
    public ConformistLayer(GeoRenderer<ConformistEntity> entityRenderer) {
       super(entityRenderer);

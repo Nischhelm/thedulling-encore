@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class NullifierLayer extends GeoRenderLayer<NullifierEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/nullifierglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/nullifierglow.png");
 
    public NullifierLayer(GeoRenderer<NullifierEntity> entityRenderer) {
       super(entityRenderer);

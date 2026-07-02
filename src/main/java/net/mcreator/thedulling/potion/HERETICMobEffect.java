@@ -20,7 +20,7 @@ import net.minecraft.world.item.ItemStack;
 
 public class HERETICMobEffect extends MobEffect {
    private static final ResourceKey<DamageType> HERETIC_DAMAGE_TYPE_KEY = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "heretic_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "heretic_damage")
    );
 
    public HERETICMobEffect() {

@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class BishopModel extends GeoModel<BishopEntity> {
    public ResourceLocation getAnimationResource(BishopEntity entity) {
-      return new ResourceLocation("thedulling", "animations/bishop.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/bishop.animation.json");
    }
 
    public ResourceLocation getModelResource(BishopEntity entity) {
-      return new ResourceLocation("thedulling", "geo/bishop.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/bishop.geo.json");
    }
 
    public ResourceLocation getTextureResource(BishopEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

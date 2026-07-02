@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class DemigodModel extends GeoModel<DemigodEntity> {
    public ResourceLocation getAnimationResource(DemigodEntity entity) {
-      return new ResourceLocation("thedulling", "animations/demigodrev.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/demigodrev.animation.json");
    }
 
    public ResourceLocation getModelResource(DemigodEntity entity) {
-      return new ResourceLocation("thedulling", "geo/demigodrev.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/demigodrev.geo.json");
    }
 
    public ResourceLocation getTextureResource(DemigodEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(DemigodEntity animatable, long instanceId, AnimationState animationState) {

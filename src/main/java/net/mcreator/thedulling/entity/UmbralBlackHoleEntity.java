@@ -47,7 +47,7 @@ public class UmbralBlackHoleEntity extends Entity {
    private static final double BLOCK_DISPLAY_RADIUS_SHRINK = 0.68;
    private static final double BLOCK_DISPLAY_Y_SHRINK = 0.72;
    private static final double BLOCK_DISPLAY_DELETE_RADIUS = 0.35;
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final String TAG_DISPLAY_OWNER = "UmbralBHOwner";
    private static final String TAG_DISPLAY_LIFE = "UmbralBHLife";
    private static final String TAG_DISPLAY_RADIUS = "UmbralBHRadius";

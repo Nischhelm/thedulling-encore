@@ -25,14 +25,14 @@ public class ExplodingPillarOnInitialEntitySpawnProcedure {
                _level.playSound(
                   null,
                   BlockPos.containing(x, y, z),
-                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:pillar")),
+                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "pillar")),
                   SoundSource.HOSTILE,
                   0.5F,
                   1.0F
                );
             } else {
                _level.playLocalSound(
-                  x, y, z, (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:pillar")), SoundSource.HOSTILE, 0.5F, 1.0F, false
+                  x, y, z, (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "pillar")), SoundSource.HOSTILE, 0.5F, 1.0F, false
                );
             }
          }

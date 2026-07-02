@@ -13,7 +13,7 @@ import net.minecraftforge.network.simple.SimpleChannel;
 public final class SeamlessPortalNetwork {
    private static final String PROTOCOL_VERSION = "1";
    public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
-      new ResourceLocation("thedulling", "seamless_portals"), () -> "1", "1"::equals, "1"::equals
+      ResourceLocation.fromNamespaceAndPath("thedulling", "seamless_portals"), () -> "1", "1"::equals, "1"::equals
    );
    private static int packetId = 0;
    private static boolean registered = false;

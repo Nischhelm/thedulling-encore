@@ -97,7 +97,7 @@ public class DarkEnergyProjectileEntity extends ThrowableProjectile {
       if (!super.canHitEntity(entity)) {
          return false;
       } else {
-         return entity == this.getOwner() ? false : !entity.getType().is(TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull")));
+         return entity == this.getOwner() ? false : !entity.getType().is(TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull")));
       }
    }
 

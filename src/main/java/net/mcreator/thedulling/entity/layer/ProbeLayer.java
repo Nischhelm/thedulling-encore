@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class ProbeLayer extends GeoRenderLayer<ProbeEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/dullingprobeglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/dullingprobeglow.png");
 
    public ProbeLayer(GeoRenderer<ProbeEntity> entityRenderer) {
       super(entityRenderer);
