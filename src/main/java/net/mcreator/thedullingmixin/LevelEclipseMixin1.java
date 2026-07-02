@@ -8,7 +8,8 @@ import org.spongepowered.asm.mixin.Mixin;
 @Mixin({Level.class})
 public abstract class LevelEclipseMixin1 {
    public int getMaxLocalRawBrightness(BlockPos pos) {
-      Level level = (Level)this;
+      Object self = this;
+      Level level = (Level)self;
       int original = level.getLightEngine().getRawBrightness(pos, level.getSkyDarken());
       if (!DullingEclipseState.shouldClamp(level)) {
          return original;
@@ -19,7 +20,8 @@ public abstract class LevelEclipseMixin1 {
    }
 
    public int getMaxLocalRawBrightness(BlockPos pos, int ambientDarkness) {
-      Level level = (Level)this;
+      Object self = this;
+      Level level = (Level)self;
       int original = level.getLightEngine().getRawBrightness(pos, ambientDarkness);
       if (!DullingEclipseState.shouldClamp(level)) {
          return original;

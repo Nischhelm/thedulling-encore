@@ -1,6 +1,5 @@
 package net.mcreator.thedullingmixin;
 
-import java.util.Locale;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.MoverType;
@@ -11,6 +10,8 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+import java.util.Locale;
 
 @Mixin({Entity.class})
 public abstract class EntityMoveProfilerMixin {
@@ -23,9 +24,10 @@ public abstract class EntityMoveProfilerMixin {
       at = {@At("HEAD")}
    )
    private void thedulling$moveStart(MoverType type, Vec3 movement, CallbackInfo ci) {
+      Object ob = this;
       this.thedulling$moveStartNanos = System.nanoTime();
       this.thedulling$moveVec = movement;
-      this.thedulling$boxBefore = ((Entity)this).getBoundingBox();
+      this.thedulling$boxBefore = ((Entity)ob).getBoundingBox();
    }
 
    @Inject(
@@ -33,9 +35,10 @@ public abstract class EntityMoveProfilerMixin {
       at = {@At("RETURN")}
    )
    private void thedulling$moveEnd(MoverType type, Vec3 movement, CallbackInfo ci) {
+      Object ob = this;
       long elapsedMs = (System.nanoTime() - this.thedulling$moveStartNanos) / 1000000L;
       if (elapsedMs >= 100L) {
-         Entity e = (Entity)this;
+         Entity e = (Entity)ob;
          ResourceLocation id = ForgeRegistries.ENTITY_TYPES.getKey(e.getType());
          AABB before = this.thedulling$boxBefore;
          AABB after = e.getBoundingBox();

@@ -20,12 +20,12 @@ public class AbstractArrowMixin {
       at = {@At("HEAD")}
    )
    private void thedulling$ancientArrowHooks(CallbackInfo ci) {
-      AbstractArrow self = (AbstractArrow)this;
-      ArrowStormHooks.onAbstractArrowTick(self);
-      VolantPowerHooks.onAbstractArrowTick(self);
-      DivinePunchHooks.onAbstractArrowTick(self);
-      OlympianFlameHooks.onAbstractArrowTick(self);
-      VitalPiercingHooks.onAbstractArrowTick(self);
+      Object self = (Object)this;
+      ArrowStormHooks.onAbstractArrowTick((AbstractArrow) self);
+      VolantPowerHooks.onAbstractArrowTick((AbstractArrow) self);
+      DivinePunchHooks.onAbstractArrowTick((AbstractArrow) self);
+      OlympianFlameHooks.onAbstractArrowTick((AbstractArrow) self);
+      VitalPiercingHooks.onAbstractArrowTick((AbstractArrow) self);
    }
 
    @Inject(
@@ -33,10 +33,10 @@ public class AbstractArrowMixin {
       at = {@At("TAIL")}
    )
    private void thedulling$arrowEntityHitHooks(EntityHitResult hitResult, CallbackInfo ci) {
-      AbstractArrow self = (AbstractArrow)this;
-      DivinePunchHooks.onAbstractArrowHitEntity(self, hitResult);
-      OlympianFlameHooks.onAbstractArrowHitEntity(self, hitResult);
-      VitalPiercingHooks.onAbstractArrowHitEntity(self, hitResult);
+      Object self = (Object)this;
+      DivinePunchHooks.onAbstractArrowHitEntity((AbstractArrow) self, hitResult);
+      OlympianFlameHooks.onAbstractArrowHitEntity((AbstractArrow) self, hitResult);
+      VitalPiercingHooks.onAbstractArrowHitEntity((AbstractArrow) self, hitResult);
    }
 
    @Inject(
@@ -44,6 +44,7 @@ public class AbstractArrowMixin {
       at = {@At("TAIL")}
    )
    private void thedulling$arrowBlockHitHooks(BlockHitResult hitResult, CallbackInfo ci) {
-      OlympianFlameHooks.onAbstractArrowHitBlock((AbstractArrow)this, hitResult);
+      Object self = (Object)this;
+      OlympianFlameHooks.onAbstractArrowHitBlock((AbstractArrow) self, hitResult);
    }
 }

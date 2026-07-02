@@ -1,7 +1,6 @@
 package net.mcreator.thedullingmixin;
 
 import net.mcreator.thedulling.init.ThedullingModMobEffects;
-import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import org.spongepowered.asm.mixin.Mixin;
@@ -17,8 +16,8 @@ public abstract class MuffledVibrationMixin {
       cancellable = true
    )
    private void thedulling$muffledDampensVibrations(CallbackInfoReturnable<Boolean> cir) {
-      Entity self = (Entity)this;
-      if (self instanceof LivingEntity le && le.hasEffect((MobEffect)ThedullingModMobEffects.MUFFLED.get())) {
+      Object self = this;
+      if (self instanceof LivingEntity le && le.hasEffect(ThedullingModMobEffects.MUFFLED.get())) {
          cir.setReturnValue(true);
       }
    }

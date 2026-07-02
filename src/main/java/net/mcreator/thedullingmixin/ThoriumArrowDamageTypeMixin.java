@@ -23,7 +23,8 @@ public abstract class ThoriumArrowDamageTypeMixin {
       index = 0
    )
    private DamageSource thedulling$thoriumArrowUsesRadiation(DamageSource original) {
-      AbstractArrow self = (AbstractArrow)this;
+      Object ob = this;
+      AbstractArrow self = (AbstractArrow)ob;
       if (!(self instanceof ThoriumArrowProjectileEntity)) {
          return original;
       } else {

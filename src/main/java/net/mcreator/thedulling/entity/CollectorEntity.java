@@ -1,9 +1,5 @@
 package net.mcreator.thedulling.entity;
 
-import java.util.ArrayDeque;
-import java.util.Arrays;
-import java.util.EnumSet;
-import java.util.HashSet;
 import net.mcreator.thedulling.NoTargetNamespaceData;
 import net.mcreator.thedulling.VeilMindControl;
 import net.mcreator.thedulling.init.ThedullingModAttributes;
@@ -23,25 +19,17 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.Difficulty;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
-import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.MobType;
-import net.minecraft.world.entity.SpawnPlacements;
-import net.minecraft.world.entity.TamableAnimal;
-import net.minecraft.world.entity.Entity.RemovalReason;
+import net.minecraft.world.entity.*;
 import net.minecraft.world.entity.SpawnPlacements.Type;
 import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
-import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier.Builder;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.control.FlyingMoveControl;
 import net.minecraft.world.entity.ai.goal.Goal;
 import net.minecraft.world.entity.ai.goal.MeleeAttackGoal;
 import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
 import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
-import net.minecraft.world.entity.ai.goal.Goal.Flag;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.entity.ai.navigation.FlyingPathNavigation;
@@ -59,13 +47,18 @@ import net.minecraftforge.network.PlayMessages.SpawnEntity;
 import net.minecraftforge.registries.ForgeRegistries;
 import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache;
+import software.bernie.geckolib.core.animation.AnimatableManager.ControllerRegistrar;
 import software.bernie.geckolib.core.animation.AnimationController;
+import software.bernie.geckolib.core.animation.AnimationController.State;
 import software.bernie.geckolib.core.animation.AnimationState;
 import software.bernie.geckolib.core.animation.RawAnimation;
-import software.bernie.geckolib.core.animation.AnimatableManager.ControllerRegistrar;
-import software.bernie.geckolib.core.animation.AnimationController.State;
 import software.bernie.geckolib.core.object.PlayState;
 import software.bernie.geckolib.util.GeckoLibUtil;
+
+import java.util.ArrayDeque;
+import java.util.Arrays;
+import java.util.EnumSet;
+import java.util.HashSet;
 
 public class CollectorEntity extends Monster implements GeoEntity {
    public static final EntityDataAccessor<Boolean> SHOOT = SynchedEntityData.defineId(CollectorEntity.class, EntityDataSerializers.BOOLEAN);
@@ -180,13 +173,13 @@ public class CollectorEntity extends Monster implements GeoEntity {
       this.goalSelector.addGoal(8, new RandomStrollGoal(this, 1.0));
       this.goalSelector.addGoal(9, new RandomLookAroundGoal(this));
       this.targetSelector.addGoal(1, new HurtByTargetGoal(this, new Class[0]).setAlertOthers(new Class[0]));
-      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, Animal.class, false, false));
-      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, TamableAnimal.class, false, false));
-      this.targetSelector.addGoal(4, new NearestAttackableTargetGoal(this, Villager.class, false, false));
+      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, Animal.class, false, false));
+      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, TamableAnimal.class, false, false));
+      this.targetSelector.addGoal(4, new NearestAttackableTargetGoal<>(this, Villager.class, false, false));
       this.targetSelector
          .addGoal(
             5,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

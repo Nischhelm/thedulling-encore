@@ -1,9 +1,5 @@
 package net.mcreator.thedullingmixin;
 
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Map;
-import javax.annotation.Nullable;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -19,6 +15,11 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+
+import javax.annotation.Nullable;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
 
 @Mixin({ItemStack.class})
 public class ItemStackAncientNameMixin {
@@ -49,7 +50,8 @@ public class ItemStackAncientNameMixin {
       cancellable = true
    )
    private void thedulling$ancientGoldName(@Nullable Player player, TooltipFlag flag, CallbackInfoReturnable<List<Component>> cir) {
-      ItemStack self = (ItemStack)this;
+      Object ob = this;
+      ItemStack self = (ItemStack)ob;
       if (!self.isEmpty()) {
          if (hasAnyAncientEnchant(self)) {
             List<Component> original = (List<Component>)cir.getReturnValue();

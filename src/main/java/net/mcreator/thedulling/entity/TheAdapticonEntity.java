@@ -1,16 +1,6 @@
 package net.mcreator.thedulling.entity;
 
-import java.util.ArrayList;
-import java.util.List;
-import net.mcreator.thedulling.AdapticonBossBarStateS2CPacket;
-import net.mcreator.thedulling.AdapticonBossSequenceManager;
-import net.mcreator.thedulling.AdapticonDeathAttackManager;
-import net.mcreator.thedulling.AdapticonDeathAttackScheduler;
-import net.mcreator.thedulling.DaySpeedHandler;
-import net.mcreator.thedulling.DullingNetwork;
-import net.mcreator.thedulling.NoTargetNamespaceData;
-import net.mcreator.thedulling.ScreenShakeS2CPacket;
-import net.mcreator.thedulling.VeilMindControl;
+import net.mcreator.thedulling.*;
 import net.mcreator.thedulling.init.ThedullingModAttributes;
 import net.mcreator.thedulling.init.ThedullingModEntities;
 import net.mcreator.thedulling.init.ThedullingModGameRules;
@@ -29,21 +19,15 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.Mth;
-import net.minecraft.world.InteractionHand;
 import net.minecraft.world.BossEvent.BossBarColor;
 import net.minecraft.world.BossEvent.BossBarOverlay;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
-import net.minecraft.world.entity.EntityDimensions;
-import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.MobType;
-import net.minecraft.world.entity.Pose;
-import net.minecraft.world.entity.Entity.RemovalReason;
+import net.minecraft.world.entity.*;
 import net.minecraft.world.entity.ai.attributes.Attribute;
-import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier.Builder;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.navigation.FlyingPathNavigation;
 import net.minecraft.world.entity.ai.navigation.PathNavigation;
 import net.minecraft.world.entity.monster.Monster;
@@ -57,13 +41,16 @@ import net.minecraftforge.network.PlayMessages.SpawnEntity;
 import net.minecraftforge.registries.ForgeRegistries;
 import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache;
+import software.bernie.geckolib.core.animation.AnimatableManager.ControllerRegistrar;
 import software.bernie.geckolib.core.animation.AnimationController;
+import software.bernie.geckolib.core.animation.AnimationController.State;
 import software.bernie.geckolib.core.animation.AnimationState;
 import software.bernie.geckolib.core.animation.RawAnimation;
-import software.bernie.geckolib.core.animation.AnimatableManager.ControllerRegistrar;
-import software.bernie.geckolib.core.animation.AnimationController.State;
 import software.bernie.geckolib.core.object.PlayState;
 import software.bernie.geckolib.util.GeckoLibUtil;
+
+import java.util.ArrayList;
+import java.util.List;
 
 public class TheAdapticonEntity extends Monster implements GeoEntity {
    public static final EntityDataAccessor<Boolean> SHOOT = SynchedEntityData.defineId(TheAdapticonEntity.class, EntityDataSerializers.BOOLEAN);
@@ -274,13 +261,13 @@ public class TheAdapticonEntity extends Monster implements GeoEntity {
    }
 
    private void broadcastBossBarState() {
-      for (ServerPlayer player : new ArrayList(this.bossInfo.getPlayers())) {
+      for (ServerPlayer player : new ArrayList<>(this.bossInfo.getPlayers())) {
          this.sendBossBarState(player);
       }
    }
 
    private void broadcastBossBarRemove() {
-      for (ServerPlayer player : new ArrayList(this.bossInfo.getPlayers())) {
+      for (ServerPlayer player : new ArrayList<>(this.bossInfo.getPlayers())) {
          this.sendBossBarRemove(player);
       }
    }

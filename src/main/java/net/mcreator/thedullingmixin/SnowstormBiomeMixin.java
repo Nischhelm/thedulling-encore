@@ -18,7 +18,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin({Biome.class})
 public abstract class SnowstormBiomeMixin {
    private boolean thedulling$isOverworldBiome() {
-      return OverworldBiomeCache.isOverworldBiome((Biome)this);
+      Object self = this;
+      return OverworldBiomeCache.isOverworldBiome((Biome) self);
    }
 
    @Inject(
@@ -27,7 +28,8 @@ public abstract class SnowstormBiomeMixin {
       cancellable = true
    )
    private void thedulling$forceHasPrecipitation(CallbackInfoReturnable<Boolean> cir) {
-      if (SnowstormState.isActive() && OverworldBiomeCache.isOverworldBiome((Biome)this)) {
+      Object self = (Object)this;
+      if (SnowstormState.isActive() && OverworldBiomeCache.isOverworldBiome((Biome)self)) {
          cir.setReturnValue(true);
       }
    }
@@ -38,7 +40,8 @@ public abstract class SnowstormBiomeMixin {
       cancellable = true
    )
    private void thedulling$forceSnowEverywhere(BlockPos pos, CallbackInfoReturnable<Precipitation> cir) {
-      if (SnowstormState.isActive() && OverworldBiomeCache.isOverworldBiome((Biome)this)) {
+      Object self = this;
+      if (SnowstormState.isActive() && OverworldBiomeCache.isOverworldBiome((Biome)self)) {
          cir.setReturnValue(Precipitation.SNOW);
       }
    }
@@ -49,7 +52,8 @@ public abstract class SnowstormBiomeMixin {
       cancellable = true
    )
    private void thedulling$forceColdEverywhere(BlockPos pos, CallbackInfoReturnable<Boolean> cir) {
-      if (SnowstormState.isActive() && OverworldBiomeCache.isOverworldBiome((Biome)this)) {
+      Object self = this;
+      if (SnowstormState.isActive() && OverworldBiomeCache.isOverworldBiome((Biome)self)) {
          cir.setReturnValue(true);
       }
    }
@@ -60,7 +64,8 @@ public abstract class SnowstormBiomeMixin {
       cancellable = true
    )
    private void thedulling$forceNotWarmEnoughToRain(BlockPos pos, CallbackInfoReturnable<Boolean> cir) {
-      if (SnowstormState.isActive() && OverworldBiomeCache.isOverworldBiome((Biome)this)) {
+      Object self = this;
+      if (SnowstormState.isActive() && OverworldBiomeCache.isOverworldBiome((Biome)self)) {
          cir.setReturnValue(false);
       }
    }

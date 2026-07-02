@@ -1,7 +1,5 @@
 package net.mcreator.thedulling.entity;
 
-import java.util.EnumSet;
-import java.util.UUID;
 import net.mcreator.thedulling.EnragementManager;
 import net.mcreator.thedulling.NoTargetNamespaceData;
 import net.mcreator.thedulling.VeilMindControl;
@@ -21,21 +19,12 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.Mth;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
-import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EntityDimensions;
-import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.MobType;
-import net.minecraft.world.entity.MoverType;
-import net.minecraft.world.entity.Pose;
-import net.minecraft.world.entity.Entity.RemovalReason;
+import net.minecraft.world.entity.*;
 import net.minecraft.world.entity.ai.attributes.Attribute;
-import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier.Builder;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.goal.Goal;
 import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
-import net.minecraft.world.entity.ai.goal.Goal.Flag;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.entity.monster.Monster;
@@ -48,13 +37,16 @@ import net.minecraftforge.network.PlayMessages.SpawnEntity;
 import net.minecraftforge.registries.ForgeRegistries;
 import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache;
+import software.bernie.geckolib.core.animation.AnimatableManager.ControllerRegistrar;
 import software.bernie.geckolib.core.animation.AnimationController;
+import software.bernie.geckolib.core.animation.AnimationController.State;
 import software.bernie.geckolib.core.animation.AnimationState;
 import software.bernie.geckolib.core.animation.RawAnimation;
-import software.bernie.geckolib.core.animation.AnimatableManager.ControllerRegistrar;
-import software.bernie.geckolib.core.animation.AnimationController.State;
 import software.bernie.geckolib.core.object.PlayState;
 import software.bernie.geckolib.util.GeckoLibUtil;
+
+import java.util.EnumSet;
+import java.util.UUID;
 
 public class RollerEntity extends Monster implements GeoEntity {
    public static final EntityDataAccessor<Boolean> SHOOT = SynchedEntityData.defineId(RollerEntity.class, EntityDataSerializers.BOOLEAN);
@@ -278,7 +270,7 @@ public class RollerEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             5,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,
@@ -296,8 +288,8 @@ public class RollerEntity extends Monster implements GeoEntity {
                         return false;
                      }
 
-                     return entity.getAttributes().hasAttribute((Attribute)ThedullingModAttributes.DULL.get())
-                        ? entity.getAttribute((Attribute)ThedullingModAttributes.DULL.get()).getValue() <= 0.0
+                     return entity.getAttributes().hasAttribute(ThedullingModAttributes.DULL.get())
+                        ? entity.getAttribute(ThedullingModAttributes.DULL.get()).getValue() <= 0.0
                         : true;
                   }
                }
@@ -318,8 +310,8 @@ public class RollerEntity extends Monster implements GeoEntity {
                      return entity.getAttributes() != null
                            && ThedullingModAttributes.DULL != null
                            && ThedullingModAttributes.DULL.get() != null
-                           && entity.getAttributes().hasAttribute((Attribute)ThedullingModAttributes.DULL.get())
-                        ? entity.getAttribute((Attribute)ThedullingModAttributes.DULL.get()).getValue() > 0.0
+                           && entity.getAttributes().hasAttribute(ThedullingModAttributes.DULL.get())
+                        ? entity.getAttribute(ThedullingModAttributes.DULL.get()).getValue() > 0.0
                         : false;
                   }
                }

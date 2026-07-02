@@ -15,6 +15,8 @@ public class LevelRendererBloodRainMixin {
       at = {@At("HEAD")}
    )
    private void thedulling$renderBloodRain(LightTexture lightTexture, float partialTick, double cameraX, double cameraY, double cameraZ, CallbackInfo ci) {
-      BloodRainRenderer.renderBloodRainInVanillaWeatherPass((LevelRenderer)this, lightTexture, partialTick, cameraX, cameraY, cameraZ);
+      Object ob = this;
+      LevelRenderer self = (LevelRenderer)ob;
+      BloodRainRenderer.renderBloodRainInVanillaWeatherPass(self, lightTexture, partialTick, cameraX, cameraY, cameraZ);
    }
 }

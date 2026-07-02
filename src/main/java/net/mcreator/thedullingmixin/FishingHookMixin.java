@@ -29,7 +29,8 @@ public abstract class FishingHookMixin {
       at = {@At("TAIL")}
    )
    private void thedulling$irresistibleLureSafeLureX(CallbackInfo ci) {
-      FishingHook self = (FishingHook)this;
+      Object ob = this;
+      FishingHook self = (FishingHook)ob;
       if (!self.level().isClientSide()) {
          Player player = this.getPlayerOwner();
          if (player != null && player.isAlive()) {

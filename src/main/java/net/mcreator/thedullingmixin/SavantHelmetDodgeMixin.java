@@ -31,7 +31,8 @@ public abstract class SavantHelmetDodgeMixin {
       cancellable = true
    )
    private void thedulling$savantHelmetDodge(DamageSource source, float amount, CallbackInfoReturnable<Boolean> cir) {
-      LivingEntity self = (LivingEntity)this;
+      Object ob = this;
+      LivingEntity self = (LivingEntity)ob;
       if (!self.level().isClientSide()) {
          if (!(amount <= 0.0F)) {
             ItemStack head = self.getItemBySlot(EquipmentSlot.HEAD);
