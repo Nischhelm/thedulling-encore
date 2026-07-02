@@ -269,7 +269,7 @@ public class DeceiverEntity extends Monster implements GeoEntity {
          }
       });
       this.goalSelector.addGoal(2, new RandomStrollGoal(this, 1.0));
-      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, LivingEntity.class, 10, true, false, entity -> {
+      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, LivingEntity.class, 10, true, false, entity -> {
          if (this.isDisguised()) {
             return false;
          } else {

@@ -218,7 +218,7 @@ public class WarpmindEntity extends Monster implements GeoEntity {
       AABB box = this.getBoundingBox().inflate(24.0);
 
       for (LivingEntity le : server.getEntitiesOfClass(LivingEntity.class, box, e -> e.isAlive() && this.isDull(e))) {
-         for (MobEffectInstance inst : new ArrayList(le.getActiveEffects())) {
+         for (MobEffectInstance inst : new ArrayList<>(le.getActiveEffects())) {
             try {
                if (!inst.getEffect().isBeneficial()) {
                   le.removeEffect(inst.getEffect());

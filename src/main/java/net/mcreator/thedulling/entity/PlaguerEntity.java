@@ -116,7 +116,7 @@ public class PlaguerEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             4,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,
@@ -205,7 +205,7 @@ public class PlaguerEntity extends Monster implements GeoEntity {
       super.aiStep();
       if (!this.level().isClientSide) {
          if (this.tickCount % 10 == 0) {
-            for (MobEffectInstance inst : new ArrayList(this.getActiveEffects())) {
+            for (MobEffectInstance inst : new ArrayList<>(this.getActiveEffects())) {
                MobEffect effect = inst.getEffect();
                if (effect.getCategory() == MobEffectCategory.HARMFUL) {
                   this.removeEffect(effect);

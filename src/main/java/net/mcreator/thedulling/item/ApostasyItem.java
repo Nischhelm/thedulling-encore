@@ -368,11 +368,15 @@ public class ApostasyItem extends Item {
    private static BlockState copySharedProperties(BlockState from, BlockState to) {
       for (Property<?> prop : to.getProperties()) {
          if (from.hasProperty(prop)) {
-            to = (BlockState)to.setValue(prop, from.getValue(prop));
+            to = copyProperty(from, to, prop);
          }
       }
 
       return to;
+   }
+
+   private static <T extends Comparable<T>> BlockState copyProperty(BlockState from, BlockState to, Property<T> prop) {
+      return to.setValue(prop, from.getValue(prop));
    }
 
    @OnlyIn(Dist.CLIENT)

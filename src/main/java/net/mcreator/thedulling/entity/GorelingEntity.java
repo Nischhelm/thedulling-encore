@@ -99,7 +99,7 @@ public class GorelingEntity extends Monster implements GeoEntity {
       int COOLDOWN_TICKS = 21;
       this.goalSelector.addGoal(1, new DestroyerDelayedMeleeGoal(this, 0.6, false, 20, 13, 21));
       this.goalSelector.addGoal(2, new RandomStrollGoal(this, 1.0));
-      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, Player.class, false, false));
+      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, Player.class, false, false));
       this.targetSelector.addGoal(4, new HurtByTargetGoal(this, new Class[0]).setAlertOthers(new Class[0]));
       this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
       this.goalSelector.addGoal(6, new FloatGoal(this));

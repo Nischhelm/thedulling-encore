@@ -114,7 +114,7 @@ public class ButcherEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             4,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

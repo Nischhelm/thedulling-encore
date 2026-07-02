@@ -107,13 +107,13 @@ public class SnatcherEntity extends Monster implements GeoEntity {
       this.goalSelector.addGoal(8, new RandomStrollGoal(this, 1.0));
       this.goalSelector.addGoal(9, new RandomLookAroundGoal(this));
       this.targetSelector.addGoal(1, new HurtByTargetGoal(this, new Class[0]).setAlertOthers(new Class[0]));
-      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, Animal.class, false, false));
-      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, TamableAnimal.class, false, false));
-      this.targetSelector.addGoal(4, new NearestAttackableTargetGoal(this, Villager.class, false, false));
+      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, Animal.class, false, false));
+      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, TamableAnimal.class, false, false));
+      this.targetSelector.addGoal(4, new NearestAttackableTargetGoal<>(this, Villager.class, false, false));
       this.targetSelector
          .addGoal(
             5,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

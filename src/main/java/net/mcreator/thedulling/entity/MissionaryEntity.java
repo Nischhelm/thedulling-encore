@@ -301,7 +301,7 @@ public class MissionaryEntity extends Monster implements GeoEntity {
    private void applyKillSurvivalBonuses() {
       this.heal(this.getMaxHealth() * 0.25F);
 
-      for (MobEffectInstance effect : new ArrayList(this.getActiveEffects())) {
+      for (MobEffectInstance effect : new ArrayList<>(this.getActiveEffects())) {
          if (effect.getEffect().getCategory() == MobEffectCategory.HARMFUL) {
             this.removeEffect(effect.getEffect());
          }

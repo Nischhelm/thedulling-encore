@@ -251,7 +251,7 @@ public class PraefectusEntity extends Monster implements GeoEntity, DelayedMelee
       this.targetSelector
          .addGoal(
             3,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

@@ -98,7 +98,7 @@ public class LegatusEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             1,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

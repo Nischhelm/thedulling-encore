@@ -197,7 +197,7 @@ public class BoneHoarderEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             1,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,
@@ -720,7 +720,7 @@ public class BoneHoarderEntity extends Monster implements GeoEntity {
       if (!(this.level() instanceof ServerLevel server)) {
          return 0;
       } else {
-         HashMap var28 = new HashMap();
+         HashMap<Integer, Integer> var28 = new HashMap<>();
          int maxDelay = 0;
          double centerX = this.getX();
          double centerY = this.getY();

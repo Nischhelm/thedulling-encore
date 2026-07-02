@@ -154,7 +154,7 @@ public class RampartEntity extends Monster implements GeoEntity {
    protected void registerGoals() {
       super.registerGoals();
       this.goalSelector.addGoal(0, new RampartEntity.RampartTurretAttackGoal(this));
-      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, LivingEntity.class, 10, true, false, entity -> this.isValidRampartEnemy(entity)));
+      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, LivingEntity.class, 10, true, false, entity -> this.isValidRampartEnemy(entity)));
       this.targetSelector.addGoal(1, new HurtByTargetGoal(this, new Class[0]).setAlertOthers(new Class[0]));
       this.goalSelector.addGoal(3, new RandomLookAroundGoal(this));
    }

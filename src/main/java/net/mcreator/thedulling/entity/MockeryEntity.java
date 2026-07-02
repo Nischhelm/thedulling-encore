@@ -123,7 +123,7 @@ public class MockeryEntity extends Monster implements GeoEntity, DelayedMeleeSta
       this.targetSelector
          .addGoal(
             3,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

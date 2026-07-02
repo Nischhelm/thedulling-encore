@@ -157,7 +157,7 @@ public class ChronomancerEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             2,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

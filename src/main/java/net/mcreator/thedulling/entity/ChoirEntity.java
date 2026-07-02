@@ -331,7 +331,7 @@ public class ChoirEntity extends Monster implements GeoEntity {
    }
 
    private void stripHarmfulEffects(LivingEntity entity) {
-      for (MobEffectInstance inst : new ArrayList(entity.getActiveEffects())) {
+      for (MobEffectInstance inst : new ArrayList<>(entity.getActiveEffects())) {
          try {
             if (!inst.getEffect().isBeneficial()) {
                entity.removeEffect(inst.getEffect());

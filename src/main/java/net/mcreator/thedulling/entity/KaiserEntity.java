@@ -173,7 +173,7 @@ public class KaiserEntity extends Monster implements GeoEntity {
       this.goalSelector.addGoal(4, new RandomStrollGoal(this, 1.0));
       this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
       this.targetSelector.addGoal(3, new HurtByTargetGoal(this, new Class[0]));
-      this.targetSelector.addGoal(4, new NearestAttackableTargetGoal(this, LivingEntity.class, 10, true, false, entity -> {
+      this.targetSelector.addGoal(4, new NearestAttackableTargetGoal<>(this, LivingEntity.class, 10, true, false, entity -> {
          if (entity == null) {
             return false;
          } else if (entity.getType() == this.getType()) {

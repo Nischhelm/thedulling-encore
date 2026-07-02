@@ -147,7 +147,8 @@ public class SkycallerQuasarBombAttack implements SkycallerAttackManager.Skycall
    private void tryRipNextBlock(ServerLevel level, BlockPos pos) {
       BlockState state = level.getBlockState(pos);
       if (this.isRippableBlock(level, pos, state)) {
-         if (EntityType.BLOCK_DISPLAY.create(level) instanceof BlockDisplay display) {
+         BlockDisplay display = EntityType.BLOCK_DISPLAY.create(level);
+         if (display instanceof BlockDisplay) {
             Vec3 spawnPos = Vec3.atCenterOf(pos);
             this.initRippedBlockDisplay(display, state);
             display.moveTo(spawnPos.x, spawnPos.y, spawnPos.z, 0.0F, 0.0F);

@@ -556,7 +556,8 @@ public class TerraformerEntity extends Monster implements GeoEntity {
    private void maybeSpawnSuctionDisplay(ServerLevel serverLevel, BlockPos pos, BlockState state) {
       this.suctionCounter++;
       if ((this.suctionCounter & 7) == 0) {
-         if (EntityType.BLOCK_DISPLAY.create(serverLevel) instanceof BlockDisplay bd) {
+         BlockDisplay bd = EntityType.BLOCK_DISPLAY.create(serverLevel);
+         if (bd instanceof BlockDisplay) {
             bd.moveTo((double)pos.getX() + 0.5, (double)pos.getY() + 0.5, (double)pos.getZ() + 0.5, 0.0F, 0.0F);
             bd.setNoGravity(true);
             this.initSuctionBlockDisplay(bd, state);

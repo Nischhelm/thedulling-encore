@@ -173,7 +173,7 @@ public class VenomSpikeEntity extends AbstractArrow {
    }
 
    private void halveBeneficialEffects(LivingEntity living) {
-      for (MobEffectInstance instance : new ArrayList(living.getActiveEffects())) {
+      for (MobEffectInstance instance : new ArrayList<>(living.getActiveEffects())) {
          if (instance.getEffect().getCategory() == MobEffectCategory.BENEFICIAL) {
             int halvedDuration = Math.max(1, instance.getDuration() / 2);
             living.removeEffect(instance.getEffect());

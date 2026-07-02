@@ -120,7 +120,7 @@ public class DullcopterEntity extends Monster implements RangedAttackMob, GeoEnt
       this.targetSelector
          .addGoal(
             3,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

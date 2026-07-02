@@ -161,7 +161,7 @@ public class HexringerEntity extends Monster implements GeoEntity {
       this.goalSelector.addGoal(2, new RandomStrollGoal(this, 1.0));
       this.goalSelector.addGoal(4, new RandomLookAroundGoal(this));
       this.targetSelector.addGoal(3, new HurtByTargetGoal(this, new Class[0]));
-      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, LivingEntity.class, 10, true, false, this.targetPredicateNonDull()));
+      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, LivingEntity.class, 10, true, false, this.targetPredicateNonDull()));
    }
 
    public MobType getMobType() {

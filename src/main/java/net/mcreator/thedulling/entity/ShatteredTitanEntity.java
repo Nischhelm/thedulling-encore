@@ -179,7 +179,7 @@ public class ShatteredTitanEntity extends Monster implements GeoEntity {
       this.goalSelector.addGoal(0, new FloatGoal(this));
       this.goalSelector.addGoal(1, new ShatteredTitanEntity.ShatteredTitanBossGoal(this, 1.05));
       this.targetSelector.addGoal(1, new HurtByTargetGoal(this, new Class[0]));
-      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, Player.class, true, true));
+      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, Player.class, true, true));
    }
 
    public MobType getMobType() {

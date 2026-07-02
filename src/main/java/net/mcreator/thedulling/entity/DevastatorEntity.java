@@ -195,7 +195,7 @@ public class DevastatorEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             5,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

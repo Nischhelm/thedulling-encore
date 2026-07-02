@@ -117,7 +117,7 @@ public class DullPriestEntity extends Monster implements GeoEntity {
       this.targetSelector
          .addGoal(
             5,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

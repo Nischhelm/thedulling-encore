@@ -392,7 +392,7 @@ public class GorelickEntity extends Monster implements GeoEntity {
       this.targetSelector.addGoal(6, new GorelickEntity.TrustAwarePlayerTargetGoal(this));
       this.targetSelector
          .addGoal(
-            7, new NearestAttackableTargetGoal(this, LivingEntity.class, 10, true, false, e -> e != null && !(e instanceof Player) && isInnatelyHostile(e))
+            7, new NearestAttackableTargetGoal<>(this, LivingEntity.class, 10, true, false, e -> e != null && !(e instanceof Player) && isInnatelyHostile(e))
          );
       HurtByTargetGoal retaliate = new HurtByTargetGoal(this) {
          public boolean canUse() {

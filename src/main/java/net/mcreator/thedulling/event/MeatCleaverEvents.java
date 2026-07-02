@@ -26,7 +26,7 @@ public class MeatCleaverEvents {
             if (isMeatCleaver(main) || isMeatCleaver(off)) {
                Level level = event.getEntity().level();
 
-               for (ItemEntity original : new ArrayList(event.getDrops())) {
+               for (ItemEntity original : new ArrayList<>(event.getDrops())) {
                   for (int i = 0; i < 3; i++) {
                      ItemEntity extra = new ItemEntity(level, original.getX(), original.getY(), original.getZ(), original.getItem().copy());
                      extra.setDeltaMovement(original.getDeltaMovement());

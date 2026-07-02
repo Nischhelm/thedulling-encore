@@ -126,7 +126,7 @@ public class GluttonEntity extends Monster implements GeoEntity {
 
    protected void registerGoals() {
       super.registerGoals();
-      this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false));
+      this.targetSelector.addGoal(1, new NearestAttackableTargetGoal<>(this, LivingEntity.class, false, false));
       this.targetSelector.addGoal(2, new HurtByTargetGoal(this, new Class[0]).setAlertOthers(new Class[0]));
       this.goalSelector.addGoal(3, new RandomLookAroundGoal(this));
    }

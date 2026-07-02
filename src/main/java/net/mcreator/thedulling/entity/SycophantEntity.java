@@ -110,11 +110,11 @@ public class SycophantEntity extends Monster implements GeoEntity {
       super.registerGoals();
       this.goalSelector.addGoal(1, new SycophantOrbitTargetGoal(this, 1.0));
       this.goalSelector.addGoal(2, new WaterAvoidingRandomFlyingGoal(this, 1.0));
-      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, Player.class, false, false));
+      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, Player.class, false, false));
       this.targetSelector
          .addGoal(
             4,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,

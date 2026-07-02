@@ -148,7 +148,7 @@ public class TheSilenceEntity extends Monster implements GeoEntity {
       this.goalSelector.addGoal(2, new SilenceSpiderMeleeGoal(this));
       this.goalSelector.addGoal(2, new SilenceSpiderRangedGoal(this));
       this.targetSelector.addGoal(1, new HurtByTargetGoal(this, new Class[0]));
-      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, Player.class, true));
+      this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, Player.class, true));
    }
 
    public MobType getMobType() {

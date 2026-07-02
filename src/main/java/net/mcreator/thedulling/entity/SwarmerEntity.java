@@ -96,7 +96,7 @@ public class SwarmerEntity extends Monster implements GeoEntity {
          }
       });
       this.goalSelector.addGoal(2, new RandomStrollGoal(this, 1.0));
-      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, Player.class, false, false));
+      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, Player.class, false, false));
       this.targetSelector.addGoal(4, new HurtByTargetGoal(this, new Class[0]).setAlertOthers(new Class[0]));
       this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
       this.goalSelector.addGoal(6, new FloatGoal(this));

@@ -189,7 +189,7 @@ public class SepulchreAnchoriteEntity extends Monster implements GeoEntity {
       });
       this.targetSelector
          .addGoal(
-            2, new NearestAttackableTargetGoal(this, LivingEntity.class, 10, true, false, entity -> entity != null && this.isValidAnchoriteTarget(entity))
+            2, new NearestAttackableTargetGoal<>(this, LivingEntity.class, 10, true, false, entity -> entity != null && this.isValidAnchoriteTarget(entity))
          );
    }
 

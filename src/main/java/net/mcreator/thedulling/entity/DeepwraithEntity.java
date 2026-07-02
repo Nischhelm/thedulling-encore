@@ -105,7 +105,7 @@ public class DeepwraithEntity extends Monster {
       this.goalSelector.addGoal(3, new RandomStrollGoal(this, 1.0));
       this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
       this.goalSelector.addGoal(6, new FloatGoal(this));
-      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, Player.class, 10, true, false, null));
+      this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, Player.class, 10, true, false, null));
       this.targetSelector.addGoal(4, new HurtByTargetGoal(this, new Class[0]));
    }
 

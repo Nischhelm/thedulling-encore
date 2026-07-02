@@ -129,7 +129,7 @@ public class DullhoverEntity extends Monster implements GeoEntity, IMergeSizeEnt
       this.targetSelector
          .addGoal(
             5,
-            new NearestAttackableTargetGoal(
+            new NearestAttackableTargetGoal<>(
                this,
                LivingEntity.class,
                10,
