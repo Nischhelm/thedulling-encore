@@ -34,7 +34,7 @@ public abstract class ProfaneSkullItem extends ArmorItem {
          }
 
          public SoundEvent getEquipSound() {
-            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("item.armor.equip_turtle"));
+            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "item.armor.equip_turtle"));
          }
 
          public Ingredient getRepairIngredient() {

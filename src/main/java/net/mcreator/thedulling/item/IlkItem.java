@@ -97,7 +97,7 @@ public class IlkItem extends Item {
    @Nullable
    public static EntityType<?> getStoredEntityType(ItemStack stack) {
       String id = getStoredEntityId(stack);
-      return id.isEmpty() ? null : (EntityType)ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.fromNamespaceAndPath(id));
+      return id.isEmpty() ? null : (EntityType)ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.parse(id));
    }
 
    public void appendHoverText(ItemStack stack, Level level, List<Component> list, TooltipFlag flag) {

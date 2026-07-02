@@ -179,7 +179,7 @@ public class AlchemicalSwordItem extends SwordItem {
 
    private static Optional<MobEffect> getEffect(ItemStack sword) {
       String id = sword.getOrCreateTag().getString("alch_effect");
-      return id != null && !id.isEmpty() ? Optional.ofNullable((MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath(id))) : Optional.empty();
+      return id != null && !id.isEmpty() ? Optional.ofNullable((MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.parse(id))) : Optional.empty();
    }
 
    public UseAnim getUseAnimation(ItemStack stack) {

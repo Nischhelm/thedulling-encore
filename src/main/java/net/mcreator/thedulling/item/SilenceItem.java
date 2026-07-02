@@ -37,7 +37,7 @@ public abstract class SilenceItem extends ArmorItem {
          }
 
          public SoundEvent getEquipSound() {
-            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.sculk_vein.place"));
+            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "block.sculk_vein.place"));
          }
 
          public Ingredient getRepairIngredient() {

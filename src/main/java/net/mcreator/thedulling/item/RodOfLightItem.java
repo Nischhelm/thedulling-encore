@@ -116,7 +116,7 @@ public class RodOfLightItem extends Item {
             if (hitEntity && entityHit != null && entityHit.getEntity() != null) {
                Entity target = entityHit.getEntity();
                if (isHorrorDwellerEntity(target)) {
-                  SoundEvent bell = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.bell.use"));
+                  SoundEvent bell = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft","block.bell.use"));
                   if (bell != null) {
                      s.playSound(null, target.blockPosition(), bell, SoundSource.PLAYERS, 1.0F, 1.0F);
                   }

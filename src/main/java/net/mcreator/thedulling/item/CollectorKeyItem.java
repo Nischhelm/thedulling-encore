@@ -251,7 +251,7 @@ public class CollectorKeyItem extends Item {
          int y = stack.getTag().getInt("thedulling_collector_y");
          int z = stack.getTag().getInt("thedulling_collector_z");
          if (dimId != null && !dimId.isEmpty()) {
-            ResourceKey<Level> key = ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath(dimId));
+            ResourceKey<Level> key = ResourceKey.create(Registries.DIMENSION, ResourceLocation.parse(dimId));
             return GlobalPos.of(key, new BlockPos(x, y, z));
          } else {
             return null;
@@ -319,7 +319,7 @@ public class CollectorKeyItem extends Item {
                            int z = player.getPersistentData().getInt("thedulling_collector_z");
                            ServerLevel srvLevel = ((ServerLevel)level)
                               .getServer()
-                              .getLevel(ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath(dimId)));
+                              .getLevel(ResourceKey.create(Registries.DIMENSION, ResourceLocation.parse(dimId)));
                            if (srvLevel != null && srvLevel.isLoaded(new BlockPos(x, y, z))) {
                               BlockEntity be = srvLevel.getBlockEntity(new BlockPos(x, y, z));
                               if (be == null || !be.getCapability(ForgeCapabilities.ITEM_HANDLER, null).isPresent()) {

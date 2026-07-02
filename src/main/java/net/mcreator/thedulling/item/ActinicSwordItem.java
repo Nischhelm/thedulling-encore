@@ -422,7 +422,7 @@ public class ActinicSwordItem extends SwordItem {
 
    private static Optional<MobEffect> getEffect(ItemStack stack, int slot) {
       String id = getEffectId(stack, slot);
-      return id != null && !id.isEmpty() ? Optional.ofNullable((MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath(id))) : Optional.empty();
+      return id != null && !id.isEmpty() ? Optional.ofNullable((MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.parse(id))) : Optional.empty();
    }
 
    private static void setOrReplacePotion(ItemStack sword, MobEffect effect, int amplifier, int hits, int colorRGB) {

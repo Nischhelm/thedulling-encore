@@ -80,7 +80,7 @@ public class LostInterfoldPortalBlock extends NetherPortalBlock {
             (double)pos.getX() + 0.5,
             (double)pos.getY() + 0.5,
             (double)pos.getZ() + 0.5,
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.portal.ambient")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft","block.portal.ambient")),
             SoundSource.BLOCKS,
             0.5F,
             random.nextFloat() * 0.4F + 0.8F

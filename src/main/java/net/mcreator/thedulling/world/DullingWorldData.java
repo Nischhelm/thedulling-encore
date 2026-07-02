@@ -211,7 +211,7 @@ public class DullingWorldData extends SavedData {
                dimStr = (String)var23.next();
 
                try {
-                  dimId = ResourceLocation.fromNamespaceAndPath(dimStr);
+                  dimId = ResourceLocation.parse(dimStr);
                   break;
                } catch (Exception var18) {
                }
@@ -251,7 +251,7 @@ public class DullingWorldData extends SavedData {
          for (String dimStrx : tierDimsTag.getAllKeys()) {
             ResourceLocation dimIdx;
             try {
-               dimIdx = ResourceLocation.fromNamespaceAndPath(dimStrx);
+               dimIdx = ResourceLocation.parse(dimStrx);
             } catch (Exception var17) {
                continue;
             }
@@ -281,7 +281,7 @@ public class DullingWorldData extends SavedData {
 
          for (int ixx = 0; ixx < revengeList.size(); ixx++) {
             try {
-               data.keresRevengeUnlockedDimensions.add(ResourceLocation.fromNamespaceAndPath(revengeList.getString(ixx)));
+               data.keresRevengeUnlockedDimensions.add(ResourceLocation.parse(revengeList.getString(ixx)));
             } catch (Exception var16) {
             }
          }

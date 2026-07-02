@@ -213,7 +213,7 @@ public class DullchestEntity extends PathfinderMob implements GeoEntity, MenuPro
       }
 
       if (compound.contains("LootTable")) {
-         this.lootTable = ResourceLocation.fromNamespaceAndPath(compound.getString("LootTable"));
+         this.lootTable = ResourceLocation.parse(compound.getString("LootTable"));
          this.lootTableSeed = compound.getLong("LootTableSeed");
       }
    }
