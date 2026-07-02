@@ -31,8 +31,8 @@ import net.minecraftforge.network.NetworkHooks;
 import net.minecraftforge.registries.ForgeRegistries;
 
 public class DrifterEyeProjectileEntity extends ThrowableItemProjectile {
-   private static final ResourceLocation DRIFTER_WARP_PARTICLE_ID = new ResourceLocation("thedulling", "drifterwarp");
-   private static final ResourceLocation DRIFTER_TELEPORT_SOUND_ID = new ResourceLocation("thedulling", "drifterteleport");
+   private static final ResourceLocation DRIFTER_WARP_PARTICLE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "drifterwarp");
+   private static final ResourceLocation DRIFTER_TELEPORT_SOUND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "drifterteleport");
    private boolean returnToOwner = true;
    private boolean thrownFromOffhand = false;
 

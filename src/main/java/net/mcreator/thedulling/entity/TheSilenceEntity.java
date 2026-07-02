@@ -156,11 +156,11 @@ public class TheSilenceEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft", "entity.phantom.hurt"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.phantom.hurt"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft", "entity.phantom.death"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.phantom.death"));
    }
 
    public void addAdditionalSaveData(CompoundTag compound) {
@@ -293,7 +293,7 @@ public class TheSilenceEntity extends Monster implements GeoEntity {
             if (!this.burstTriggered) {
                this.burstTriggered = true;
                if (this.level() instanceof ServerLevel server) {
-                  SoundEvent exhale = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "exhale"));
+                  SoundEvent exhale = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "exhale"));
                   if (exhale != null) {
                      server.playSound(null, this.blockPosition(), exhale, SoundSource.HOSTILE, 2.0F, 0.9F + this.random.nextFloat() * 0.2F);
                   }
@@ -542,7 +542,7 @@ public class TheSilenceEntity extends Monster implements GeoEntity {
             server.playSound(
                null,
                this.blockPosition(),
-               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft", "entity.player.attack.sweep")),
+               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.player.attack.sweep")),
                SoundSource.HOSTILE,
                2.0F,
                0.6F
@@ -590,7 +590,7 @@ public class TheSilenceEntity extends Monster implements GeoEntity {
 
    public void summonKnightSwarmersPair() {
       if (this.level() instanceof ServerLevel server) {
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft", "entity.phantom.death"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.phantom.death"));
          if (sound != null) {
             server.playSound(null, this.blockPosition(), sound, SoundSource.HOSTILE, 1.0F, 0.4F);
          }

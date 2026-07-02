@@ -692,7 +692,7 @@ public class PortalTacticsGoal extends Goal {
    }
 
    protected void playPortalSound(ServerLevel level, BlockPos pos) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:portal"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "portal"));
       if (sound != null) {
          float pitch = 0.9F + this.mob.getRandom().nextFloat() * 0.2F;
          level.playSound(null, pos, sound, SoundSource.HOSTILE, 1.25F, pitch);

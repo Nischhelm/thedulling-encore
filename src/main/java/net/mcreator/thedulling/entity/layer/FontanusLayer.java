@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class FontanusLayer extends GeoRenderLayer<FontanusEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/fontanusglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/fontanusglow.png");
 
    public FontanusLayer(GeoRenderer<FontanusEntity> entityRenderer) {
       super(entityRenderer);

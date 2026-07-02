@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class DullhoverModel extends GeoModel<DullhoverEntity> {
    public ResourceLocation getAnimationResource(DullhoverEntity entity) {
-      return new ResourceLocation("thedulling", "animations/dullhover.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/dullhover.animation.json");
    }
 
    public ResourceLocation getModelResource(DullhoverEntity entity) {
-      return new ResourceLocation("thedulling", "geo/dullhover.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/dullhover.geo.json");
    }
 
    public ResourceLocation getTextureResource(DullhoverEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

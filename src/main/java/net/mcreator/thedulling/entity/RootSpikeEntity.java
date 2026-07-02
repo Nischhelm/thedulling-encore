@@ -39,11 +39,11 @@ public class RootSpikeEntity extends Entity {
    private static final EntityDataAccessor<Integer> GROUND_Y = SynchedEntityData.defineId(RootSpikeEntity.class, EntityDataSerializers.INT);
    private static final EntityDataAccessor<Float> ORIGIN_Z = SynchedEntityData.defineId(RootSpikeEntity.class, EntityDataSerializers.FLOAT);
    private static final EntityDataAccessor<Boolean> DULLING_OWNED = SynchedEntityData.defineId(RootSpikeEntity.class, EntityDataSerializers.BOOLEAN);
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final int RISE_TICKS = 10;
    private static final int STAY_AFTER_RISE_TICKS = 5;
    private static final int DESCEND_TICKS = 5;
-   private static final ResourceKey<DamageType> ROOT_DAMAGE_KEY = ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "root_damage"));
+   private static final ResourceKey<DamageType> ROOT_DAMAGE_KEY = ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "root_damage"));
    private final Set<UUID> hitEntities = new HashSet<>();
    private UUID ownerUUID;
 
@@ -190,7 +190,7 @@ public class RootSpikeEntity extends Entity {
                return;
             }
 
-            SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "rootspike"));
+            SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "rootspike"));
             if (sound != null) {
                this.level().playSound(null, this.getX(), this.getY(), this.getZ(), sound, SoundSource.HOSTILE, 1.0F, 1.0F);
             }

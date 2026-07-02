@@ -61,7 +61,7 @@ public class ThedullingModBiomes {
                         Parameter.span(0.0F, 1.0E-4F),
                         0L
                      ),
-                     biomeRegistry.getHolderOrThrow(ResourceKey.create(Registries.BIOME, new ResourceLocation("thedulling", "mana_springs")))
+                     biomeRegistry.getHolderOrThrow(ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("thedulling", "mana_springs")))
                   )
                );
                addParameterPoint(
@@ -76,7 +76,7 @@ public class ThedullingModBiomes {
                         Parameter.span(0.0F, 1.0E-4F),
                         0L
                      ),
-                     biomeRegistry.getHolderOrThrow(ResourceKey.create(Registries.BIOME, new ResourceLocation("thedulling", "mana_springs")))
+                     biomeRegistry.getHolderOrThrow(ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("thedulling", "mana_springs")))
                   )
                );
                chunkGenerator.biomeSource = MultiNoiseBiomeSource.createFromList(new ParameterList(parameters));
@@ -98,7 +98,7 @@ public class ThedullingModBiomes {
                      surfaceRules,
                      2,
                      anySurfaceRule(
-                        ResourceKey.create(Registries.BIOME, new ResourceLocation("thedulling", "mana_springs")),
+                        ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("thedulling", "mana_springs")),
                         ((Block)ThedullingModBlocks.ELDRITCH_NYLIUM.get()).defaultBlockState(),
                         ((Block)ThedullingModBlocks.TRAVERTINE.get()).defaultBlockState(),
                         ((Block)ThedullingModBlocks.TRAVERTINE.get()).defaultBlockState()

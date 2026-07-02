@@ -31,7 +31,7 @@ import net.minecraftforge.registries.ForgeRegistries;
    bus = Bus.FORGE
 )
 public class PraetorChestplateAbilities {
-   private static final ResourceLocation DEFLECT_SND_ID = new ResourceLocation("thedulling", "praetordeflect");
+   private static final ResourceLocation DEFLECT_SND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "praetordeflect");
    private static final double MELEE_KNOCKBACK_STRENGTH = 2.5;
    private static final float DEFLECT_CHANCE = 0.5F;
 

@@ -191,15 +191,15 @@ public class ShatteredTitanEntity extends Monster implements GeoEntity {
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.iron_golem.step")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.iron_golem.step")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.glass.hit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.glass.hit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.glass.break"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.glass.break"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -902,7 +902,7 @@ public class ShatteredTitanEntity extends Monster implements GeoEntity {
 
       private void fireIceSpikeRings() {
          if (this.mob.level() instanceof ServerLevel level) {
-            SoundEvent impact = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "impact"));
+            SoundEvent impact = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "impact"));
             if (impact != null) {
                level.playSound(null, this.mob.getX(), this.mob.getY(), this.mob.getZ(), impact, SoundSource.HOSTILE, 2.0F, 1.0F);
             }

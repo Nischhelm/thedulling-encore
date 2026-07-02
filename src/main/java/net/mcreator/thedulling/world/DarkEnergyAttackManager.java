@@ -49,8 +49,8 @@ public class DarkEnergyAttackManager {
    public static final Vec3 DEFAULT_DOWN = new Vec3(0.0, -1.0, 0.0);
    public static final Vec3 WORLD_UP = new Vec3(0.0, 1.0, 0.0);
    public static final Vec3 WORLD_X = new Vec3(1.0, 0.0, 0.0);
-   private static final ResourceLocation ENERGY_CHARGE_SOUND_ID = new ResourceLocation("thedulling", "energycharge");
-   private static final ResourceLocation LASER_PEW_SOUND_ID = new ResourceLocation("thedulling", "laserpew");
+   private static final ResourceLocation ENERGY_CHARGE_SOUND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "energycharge");
+   private static final ResourceLocation LASER_PEW_SOUND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "laserpew");
 
    public static DarkEnergyAttackManager.OrbInstance start(ServerLevel level, Vec3 initialOrigin, DarkEnergyAttackManager.Settings settings) {
       DarkEnergyAttackManager.Settings built = settings == null ? new DarkEnergyAttackManager.Settings() : settings;

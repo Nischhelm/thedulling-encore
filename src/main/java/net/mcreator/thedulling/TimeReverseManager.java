@@ -64,7 +64,7 @@ public final class TimeReverseManager {
    private static final int MAX_BLOCK_RECORDS = 512;
    private static final int MAX_DEATH_NBT_STRING_CHARS = 32768;
    private static final TagKey<EntityType<?>> TIME_REVERSAL_BLACKLIST = TagKey.create(
-      Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "time_reversal_blacklist")
+      Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "time_reversal_blacklist")
    );
    private static final Map<UUID, TimeReverseManager.Session> SESSIONS = new HashMap<>();
 
@@ -710,7 +710,7 @@ public final class TimeReverseManager {
    }
 
    private static void playSoundAtPlayer(ServerPlayer player, String soundName, float volume) {
-      ResourceLocation id = new ResourceLocation("thedulling", soundName);
+      ResourceLocation id = ResourceLocation.fromNamespaceAndPath("thedulling", soundName);
       SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(id);
       if (sound != null) {
          float pitch = 0.92F + player.getRandom().nextFloat() * 0.16F;

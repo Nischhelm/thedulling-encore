@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class DimensionalEnergyLayer extends GeoRenderLayer<DimensionalEnergyEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/arcaneenergy.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/arcaneenergy.png");
 
    public DimensionalEnergyLayer(GeoRenderer<DimensionalEnergyEntity> entityRenderer) {
       super(entityRenderer);

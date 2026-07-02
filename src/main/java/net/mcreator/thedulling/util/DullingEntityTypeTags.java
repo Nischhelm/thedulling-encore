@@ -7,7 +7,7 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 
 public final class DullingEntityTypeTags {
-   public static final TagKey<EntityType<?>> SPECIAL = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "special"));
+   public static final TagKey<EntityType<?>> SPECIAL = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "special"));
 
    private DullingEntityTypeTags() {
    }

@@ -21,7 +21,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class ProfaneSkullNoGorelickDamage {
-   private static final TagKey<EntityType<?>> GORELICK_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "gorelick"));
+   private static final TagKey<EntityType<?>> GORELICK_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "gorelick"));
 
    private static boolean isWearingProfaneSkull(Player player) {
       ItemStack head = player.getItemBySlot(EquipmentSlot.HEAD);

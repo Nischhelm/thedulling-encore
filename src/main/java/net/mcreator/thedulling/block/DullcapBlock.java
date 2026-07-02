@@ -53,7 +53,7 @@ public class DullcapBlock extends FallingBlock {
             );
          }
 
-         SoundEvent boing = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "boing"));
+         SoundEvent boing = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "boing"));
          if (boing != null) {
             float pitch = 0.9F + level.random.nextFloat() * 0.2F;
             level.playSound(null, pos, boing, SoundSource.BLOCKS, 0.8F, pitch);

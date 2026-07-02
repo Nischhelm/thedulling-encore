@@ -101,7 +101,7 @@ public class AbyssabreItem extends SwordItem {
    }
 
    private static void playElectricitySound(ServerLevel level, Player player) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:electricity"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "electricity"));
       if (sound != null) {
          level.playSound(null, player.getX(), player.getY(), player.getZ(), sound, SoundSource.PLAYERS, 1.35F, 0.85F + level.getRandom().nextFloat() * 0.35F);
       }

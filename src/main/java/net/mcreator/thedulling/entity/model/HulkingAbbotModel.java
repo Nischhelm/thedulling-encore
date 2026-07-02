@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class HulkingAbbotModel extends GeoModel<HulkingAbbotEntity> {
    public ResourceLocation getAnimationResource(HulkingAbbotEntity entity) {
-      return new ResourceLocation("thedulling", "animations/hulkingabbot.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/hulkingabbot.animation.json");
    }
 
    public ResourceLocation getModelResource(HulkingAbbotEntity entity) {
-      return new ResourceLocation("thedulling", "geo/hulkingabbot.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/hulkingabbot.geo.json");
    }
 
    public ResourceLocation getTextureResource(HulkingAbbotEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(HulkingAbbotEntity animatable, long instanceId, AnimationState animationState) {

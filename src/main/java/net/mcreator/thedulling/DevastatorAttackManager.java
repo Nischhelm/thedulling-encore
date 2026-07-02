@@ -58,14 +58,14 @@ public final class DevastatorAttackManager {
    private static final String A6_DZ = "thedulling_dev_a6_dz";
    private static final String A6_WAS_AIR = "thedulling_dev_a6_was_air";
    private static final String A7_SPAWNED = "thedulling_dev_a7_spawned";
-   private static final ResourceLocation EYE_PARTICLE_ID = new ResourceLocation("thedulling:eye");
+   private static final ResourceLocation EYE_PARTICLE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "eye");
    private static final int COOLDOWN_MIN = 20;
    private static final int COOLDOWN_MAX = 30;
    private static final double MAX_SPECIAL_ATTACK_DISTANCE = 16.0;
    private static final double MAX_SPECIAL_ATTACK_DISTANCE_SQR = 256.0;
    private static final double SHOCKWAVE_START_RANGE = 8.0;
    private static final double SHOCKWAVE_START_RANGE_SQR = 64.0;
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
 
    private DevastatorAttackManager() {
    }
@@ -900,7 +900,7 @@ public final class DevastatorAttackManager {
    }
 
    private static void playModSound(ServerLevel level, BlockPos pos, String id, float volume, float pitch) {
-      SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation(id));
+      SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath(id));
       if (s != null) {
          level.playSound(null, pos, s, SoundSource.HOSTILE, volume, pitch);
       }

@@ -144,11 +144,11 @@ public class ColossusEyeEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.amethyst_cluster.break"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.amethyst_cluster.break"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.amethyst_cluster.break"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.amethyst_cluster.break"));
    }
 
    public boolean causeFallDamage(float l, float d, DamageSource source) {
@@ -184,7 +184,7 @@ public class ColossusEyeEntity extends Monster implements GeoEntity {
    }
 
    private static boolean hasDullAttribute(LivingEntity e) {
-      Attribute dull = (Attribute)ForgeRegistries.ATTRIBUTES.getValue(new ResourceLocation("thedulling", "dull"));
+      Attribute dull = (Attribute)ForgeRegistries.ATTRIBUTES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dull"));
       return dull == null ? false : e.getAttributes().hasAttribute(dull);
    }
 

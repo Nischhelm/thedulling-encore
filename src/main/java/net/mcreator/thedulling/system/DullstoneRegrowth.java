@@ -32,7 +32,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public final class DullstoneRegrowth {
-   private static final ResourceKey<Level> DIM_HEART = ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling", "heart_of_the_dulling"));
+   private static final ResourceKey<Level> DIM_HEART = ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "heart_of_the_dulling"));
    private static final int DELAY_MIN_T = 2400;
    private static final int DELAY_MAX_T = 3200;
    private static final int REQUEUE_T = 200;

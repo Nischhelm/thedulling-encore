@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class ReverendModel extends GeoModel<ReverendEntity> {
    public ResourceLocation getAnimationResource(ReverendEntity entity) {
-      return new ResourceLocation("thedulling", "animations/reverend.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/reverend.animation.json");
    }
 
    public ResourceLocation getModelResource(ReverendEntity entity) {
-      return new ResourceLocation("thedulling", "geo/reverend.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/reverend.geo.json");
    }
 
    public ResourceLocation getTextureResource(ReverendEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(ReverendEntity animatable, long instanceId, AnimationState animationState) {

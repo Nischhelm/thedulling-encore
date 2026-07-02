@@ -32,7 +32,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 public class EnragementManager {
    private static final String TAG_ENRAGED = "DullingEnraged";
    private static final String TAG_UNTIL = "DullingEnragedUntil";
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final Map<UUID, EnragementManager.TrackedEnraged> TRACKED = new HashMap<>();
    public static final int PERMANENT = -1;
 
@@ -126,7 +126,7 @@ public class EnragementManager {
 
    private static void playRageGrowl(Entity entity) {
       if (entity.level() instanceof ServerLevel serverLevel) {
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "rage_growl"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "rage_growl"));
          if (sound != null) {
             float pitch = 0.85F + entity.level().getRandom().nextFloat() * 0.3F;
             serverLevel.playSound(null, entity.getX(), entity.getY(), entity.getZ(), sound, SoundSource.HOSTILE, 1.5F, pitch);

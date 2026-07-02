@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class NovaculaLayer extends GeoRenderLayer<NovaculaEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/novaculaglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/novaculaglow.png");
 
    public NovaculaLayer(GeoRenderer<NovaculaEntity> entityRenderer) {
       super(entityRenderer);

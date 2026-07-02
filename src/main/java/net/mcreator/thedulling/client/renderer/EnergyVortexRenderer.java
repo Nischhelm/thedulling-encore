@@ -15,7 +15,7 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public class EnergyVortexRenderer extends EntityRenderer<EnergyVortexEntity> {
-   private static final ResourceLocation DUMMY_TEXTURE = new ResourceLocation("minecraft", "textures/misc/white.png");
+   private static final ResourceLocation DUMMY_TEXTURE = ResourceLocation.fromNamespaceAndPath("minecraft", "textures/misc/white.png");
 
    public EnergyVortexRenderer(Context context) {
       super(context);

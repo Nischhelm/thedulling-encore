@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class SeawalkerModel extends GeoModel<SeawalkerEntity> {
    public ResourceLocation getAnimationResource(SeawalkerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/seawalker.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/seawalker.animation.json");
    }
 
    public ResourceLocation getModelResource(SeawalkerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/seawalker.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/seawalker.geo.json");
    }
 
    public ResourceLocation getTextureResource(SeawalkerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

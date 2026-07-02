@@ -14,7 +14,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber;
    modid = "thedulling"
 )
 public class OneTimeStructurePlacer {
-   private static final ResourceLocation NBT_ID = new ResourceLocation("thedulling", "sacreligious_fortress");
+   private static final ResourceLocation NBT_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "sacreligious_fortress");
    private static final BlockPos TARGET_POS = new BlockPos(0, 0, 0);
 
    @SubscribeEvent

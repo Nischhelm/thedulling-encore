@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class LegatusLayer extends GeoRenderLayer<LegatusEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/legatusglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/legatusglow.png");
 
    public LegatusLayer(GeoRenderer<LegatusEntity> entityRenderer) {
       super(entityRenderer);

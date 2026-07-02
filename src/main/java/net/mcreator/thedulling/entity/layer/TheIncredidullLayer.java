@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class TheIncredidullLayer extends GeoRenderLayer<TheIncredidullEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/incredibleglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/incredibleglow.png");
 
    public TheIncredidullLayer(GeoRenderer<TheIncredidullEntity> entityRenderer) {
       super(entityRenderer);

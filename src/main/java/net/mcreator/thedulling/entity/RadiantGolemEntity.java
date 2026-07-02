@@ -79,7 +79,7 @@ public class RadiantGolemEntity extends Monster implements GeoEntity {
    public String animationprocedure = "empty";
    private boolean swinging;
    private long lastSwing;
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final int FIRE_SECONDS = 4;
    private static final float HEAL_AMOUNT = 20.0F;
    private String prevAnim = "empty";
@@ -457,15 +457,15 @@ public class RadiantGolemEntity extends Monster implements GeoEntity {
    }
 
    public void playStepSound(BlockPos pos, BlockState state) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.iron_golem.step")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.iron_golem.step")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.iron_golem.hurt"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.iron_golem.hurt"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.iron_golem.death"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.iron_golem.death"));
    }
 
    public void addAdditionalSaveData(CompoundTag nbt) {

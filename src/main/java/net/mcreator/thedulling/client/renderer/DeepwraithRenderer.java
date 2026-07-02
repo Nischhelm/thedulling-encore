@@ -29,7 +29,7 @@ public class DeepwraithRenderer extends HumanoidMobRenderer<DeepwraithEntity, Hu
    }
 
    public ResourceLocation getTextureLocation(DeepwraithEntity entity) {
-      return new ResourceLocation("thedulling:textures/entities/7e041f80a4107e8d.png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/7e041f80a4107e8d.png");
    }
 
    protected boolean isBodyVisible(DeepwraithEntity entity) {

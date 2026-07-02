@@ -24,7 +24,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class ProphetDeathDullnodeHandler {
-   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final int DULLNODE_POINT_COST = 15;
    private static final double MIN_DEAD_MAX_HEALTH = 10.0;
    private static final double PROPHET_RANGE = 16.0;

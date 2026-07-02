@@ -41,7 +41,7 @@ public class HolyBladeEntity extends Entity {
    public static final float DAMAGE_PER_PULSE = 10.0F;
    private static final double BLADE_HIT_RADIUS = 0.24000000715255737;
    private static final ResourceKey<DamageType> ANGELIC_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "angelic_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "angelic_damage")
    );
    private UUID ownerUuid;
    private final Map<Integer, Integer> lastHitTickByEntity = new HashMap<>();

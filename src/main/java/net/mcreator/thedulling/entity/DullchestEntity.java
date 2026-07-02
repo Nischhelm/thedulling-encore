@@ -130,11 +130,11 @@ public class DullchestEntity extends PathfinderMob implements GeoEntity, MenuPro
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean removeWhenFarAway(double distanceToClosestPlayer) {
@@ -213,7 +213,7 @@ public class DullchestEntity extends PathfinderMob implements GeoEntity, MenuPro
       }
 
       if (compound.contains("LootTable")) {
-         this.lootTable = new ResourceLocation(compound.getString("LootTable"));
+         this.lootTable = ResourceLocation.fromNamespaceAndPath(compound.getString("LootTable"));
          this.lootTableSeed = compound.getLong("LootTableSeed");
       }
    }

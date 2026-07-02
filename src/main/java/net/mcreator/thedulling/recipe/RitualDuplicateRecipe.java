@@ -140,7 +140,7 @@ public class RitualDuplicateRecipe implements CraftingRecipe {
             count = GsonHelper.getAsInt(res, "count", 2);
             String itemId = GsonHelper.getAsString(res, "item", "");
             if (!itemId.isEmpty()) {
-               Item item = (Item)ForgeRegistries.ITEMS.getValue(new ResourceLocation(itemId));
+               Item item = (Item)ForgeRegistries.ITEMS.getValue(ResourceLocation.fromNamespaceAndPath(itemId));
                if (item != null) {
                   display = new ItemStack(item, count);
                }

@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class GelbombModel extends GeoModel<GelbombEntity> {
    public ResourceLocation getAnimationResource(GelbombEntity entity) {
-      return new ResourceLocation("thedulling", "animations/gelbomb.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/gelbomb.animation.json");
    }
 
    public ResourceLocation getModelResource(GelbombEntity entity) {
-      return new ResourceLocation("thedulling", "geo/gelbomb.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/gelbomb.geo.json");
    }
 
    public ResourceLocation getTextureResource(GelbombEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

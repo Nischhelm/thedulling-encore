@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class YVXZModel extends GeoModel<YVXZEntity> {
    public ResourceLocation getAnimationResource(YVXZEntity entity) {
-      return new ResourceLocation("thedulling", "animations/yvxz.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/yvxz.animation.json");
    }
 
    public ResourceLocation getModelResource(YVXZEntity entity) {
-      return new ResourceLocation("thedulling", "geo/yvxz.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/yvxz.geo.json");
    }
 
    public ResourceLocation getTextureResource(YVXZEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

@@ -29,7 +29,7 @@ import net.minecraftforge.registries.ForgeRegistries;
    value = {Dist.CLIENT}
 )
 public class KaiserClientSoundHandler {
-   private static final ResourceLocation KAZOTSKY_SOUND = new ResourceLocation("thedulling", "kazotsky_kick_mono");
+   private static final ResourceLocation KAZOTSKY_SOUND = ResourceLocation.fromNamespaceAndPath("thedulling", "kazotsky_kick_mono");
    private static final float KAZOTSKY_VOLUME = 4.0F;
    private static final float KAZOTSKY_PITCH = 1.0F;
    private static final double MUSIC_SUPPRESSION_DISTANCE = 64.0;

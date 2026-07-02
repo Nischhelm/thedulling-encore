@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class ProsecutorModel extends GeoModel<ProsecutorEntity> {
    public ResourceLocation getAnimationResource(ProsecutorEntity entity) {
-      return new ResourceLocation("thedulling", "animations/prosecutor_revamp.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/prosecutor_revamp.animation.json");
    }
 
    public ResourceLocation getModelResource(ProsecutorEntity entity) {
-      return new ResourceLocation("thedulling", "geo/prosecutor_revamp.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/prosecutor_revamp.geo.json");
    }
 
    public ResourceLocation getTextureResource(ProsecutorEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(ProsecutorEntity animatable, long instanceId, AnimationState animationState) {

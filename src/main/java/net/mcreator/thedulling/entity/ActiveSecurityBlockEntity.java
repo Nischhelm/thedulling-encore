@@ -43,12 +43,12 @@ import org.jetbrains.annotations.Nullable;
 
 public class ActiveSecurityBlockEntity extends PathfinderMob {
    private static final EntityDataAccessor<Boolean> DATA_FRIENDLY = SynchedEntityData.defineId(ActiveSecurityBlockEntity.class, EntityDataSerializers.BOOLEAN);
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final double MOVE_SPEED = 0.18;
    private static final double ATTACK_RANGE = 8.0;
    private static final double DEACTIVATE_RANGE = 16.0;
    private static final int FIRE_INTERVAL_TICKS = 40;
-   private static final ResourceLocation LASERPEW_ID = new ResourceLocation("thedulling", "laserpew");
+   private static final ResourceLocation LASERPEW_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "laserpew");
    private static final int AXIS_NONE = 0;
    private static final int AXIS_X = 1;
    private static final int AXIS_Y = 2;

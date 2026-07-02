@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class ChoirLayer extends GeoRenderLayer<ChoirEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/choirglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/choirglow.png");
 
    public ChoirLayer(GeoRenderer<ChoirEntity> entityRenderer) {
       super(entityRenderer);

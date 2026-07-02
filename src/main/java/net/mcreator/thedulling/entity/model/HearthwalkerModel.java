@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class HearthwalkerModel extends GeoModel<HearthwalkerEntity> {
    public ResourceLocation getAnimationResource(HearthwalkerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/hearthwalker1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/hearthwalker1.animation.json");
    }
 
    public ResourceLocation getModelResource(HearthwalkerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/hearthwalker1.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/hearthwalker1.geo.json");
    }
 
    public ResourceLocation getTextureResource(HearthwalkerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(HearthwalkerEntity animatable, long instanceId, AnimationState animationState) {

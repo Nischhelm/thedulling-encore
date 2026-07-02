@@ -25,7 +25,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber;
 import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
 
 public final class DullingEvolutionManager {
-   public static final TagKey<EntityType<?>> DULL_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft:dull"));
+   public static final TagKey<EntityType<?>> DULL_TYPE_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    public static final String EVO_FIRE = "fire_adapted";
    public static final String EVO_SCULK = "sculk_mastery";
    public static final String EVO_SHADOW_SHELL = "shadow_shell";

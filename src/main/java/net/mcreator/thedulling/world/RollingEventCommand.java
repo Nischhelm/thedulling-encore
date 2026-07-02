@@ -23,7 +23,7 @@ public class RollingEventCommand {
    private static final int DAY_TICKS = 24000;
    private static final int MIN_GAP_TICKS = 48000;
    private static final int MAX_GAP_TICKS = 96000;
-   private static final ResourceLocation LOONBOON_ID = new ResourceLocation("thedulling", "loonboon");
+   private static final ResourceLocation LOONBOON_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "loonboon");
 
    @SubscribeEvent
    public static void onRegisterCommands(RegisterCommandsEvent event) {

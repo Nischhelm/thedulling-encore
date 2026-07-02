@@ -88,7 +88,7 @@ public final class DullingSpawnEventManager {
    }
 
    private static void playQuakeSound(ServerLevel level, BlockPos pos) {
-      SoundEvent evt = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "quake"));
+      SoundEvent evt = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "quake"));
       if (evt != null) {
          level.playSound(null, pos, evt, SoundSource.HOSTILE, 1.0F, 0.9F + level.getRandom().nextFloat() * 0.2F);
       }

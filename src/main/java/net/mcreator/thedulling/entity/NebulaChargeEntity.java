@@ -127,7 +127,7 @@ public class NebulaChargeEntity extends ThrowableProjectile {
       if (!super.canHitEntity(entity)) {
          return false;
       } else {
-         return entity == this.getOwner() ? false : !entity.getType().is(TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull")));
+         return entity == this.getOwner() ? false : !entity.getType().is(TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull")));
       }
    }
 
@@ -248,7 +248,7 @@ public class NebulaChargeEntity extends ThrowableProjectile {
    }
 
    private void playBoomSound(ServerLevel level, Vec3 center) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "nebulaboom"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "nebulaboom"));
       if (sound != null) {
          level.playSound(null, center.x, center.y, center.z, sound, SoundSource.HOSTILE, 1.0F, 1.0F);
       }

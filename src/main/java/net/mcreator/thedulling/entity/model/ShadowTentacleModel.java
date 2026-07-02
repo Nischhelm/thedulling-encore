@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class ShadowTentacleModel extends GeoModel<ShadowTentacleEntity> {
    public ResourceLocation getAnimationResource(ShadowTentacleEntity entity) {
-      return new ResourceLocation("thedulling", "animations/tentacle.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/tentacle.animation.json");
    }
 
    public ResourceLocation getModelResource(ShadowTentacleEntity entity) {
-      return new ResourceLocation("thedulling", "geo/tentacle.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/tentacle.geo.json");
    }
 
    public ResourceLocation getTextureResource(ShadowTentacleEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

@@ -226,7 +226,7 @@ public class DemigodDelayedMeleeGoal extends Goal {
                this.mob.getX(),
                this.mob.getY(),
                this.mob.getZ(),
-               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "demigodslam")),
+               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "demigodslam")),
                SoundSource.HOSTILE,
                2.0F,
                0.95F + this.mob.getRandom().nextFloat() * 0.1F

@@ -141,7 +141,7 @@ public class TreacheryItem extends SwordItem {
             player.getPersistentData().putBoolean("thedulling_treachery_leap_active", true);
             player.getPersistentData().putBoolean("thedulling_treachery_leap_left_ground", false);
             player.getPersistentData().putLong("thedulling_treachery_leap_start_tick", level.getGameTime());
-            SoundEvent gospel = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:gospel"));
+            SoundEvent gospel = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "gospel"));
             if (gospel != null) {
                level.playSound(null, player.blockPosition(), gospel, SoundSource.PLAYERS, 1.0F, 1.0F);
             }

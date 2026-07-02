@@ -58,7 +58,7 @@ public class GelbombEntity extends Monster implements GeoEntity {
    public String animationprocedure = "empty";
    private static final int FUSE_TICKS = 100;
    private static final int RADIUS = 4;
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft:dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private int fuseTicks = 0;
    private boolean detonated = false;
    String prevAnim = "empty";

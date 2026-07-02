@@ -8,7 +8,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.biome.Biome;
 
 public final class CoolOffWaterHooks {
-   public static final TagKey<Biome> COOL_OFF = TagKey.create(Registries.BIOME, new ResourceLocation("thedulling", "cool_off"));
+   public static final TagKey<Biome> COOL_OFF = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("thedulling", "cool_off"));
 
    private CoolOffWaterHooks() {
    }

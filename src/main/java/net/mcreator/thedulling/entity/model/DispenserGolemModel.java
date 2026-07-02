@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class DispenserGolemModel extends GeoModel<DispenserGolemEntity> {
    public ResourceLocation getAnimationResource(DispenserGolemEntity entity) {
-      return new ResourceLocation("thedulling", "animations/dispensergolem.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/dispensergolem.animation.json");
    }
 
    public ResourceLocation getModelResource(DispenserGolemEntity entity) {
-      return new ResourceLocation("thedulling", "geo/dispensergolem.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/dispensergolem.geo.json");
    }
 
    public ResourceLocation getTextureResource(DispenserGolemEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(DispenserGolemEntity animatable, long instanceId, AnimationState animationState) {

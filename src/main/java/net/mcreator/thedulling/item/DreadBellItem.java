@@ -29,7 +29,7 @@ public class DreadBellItem extends Item {
          return InteractionResultHolder.pass(stack);
       } else {
          if (!level.isClientSide && level instanceof ServerLevel serverLevel) {
-            SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "hexring"));
+            SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hexring"));
             if (sound != null) {
                float pitch = 0.6F + serverLevel.random.nextFloat() * 0.1F;
                serverLevel.playSound(null, player.blockPosition(), sound, SoundSource.PLAYERS, 1.5F, pitch);

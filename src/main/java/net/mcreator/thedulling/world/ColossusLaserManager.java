@@ -36,9 +36,9 @@ import net.minecraftforge.registries.ForgeRegistries;
    bus = Bus.FORGE
 )
 public class ColossusLaserManager {
-   private static final TagKey<EntityType<?>> ANGELIMMUNE_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "angelimmune"));
+   private static final TagKey<EntityType<?>> ANGELIMMUNE_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "angelimmune"));
    private static final ResourceKey<DamageType> ANGELIC_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "angelic_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "angelic_damage")
    );
    public static final int ORB_INTRO_TICKS = 5;
    public static final int ORB_OUTRO_TICKS = 5;
@@ -54,7 +54,7 @@ public class ColossusLaserManager {
       if (level != null && owner != null && lockedTargetPos != null && durationTicks > 0 && !(maxRange <= 0.0)) {
          ACTIVE.computeIfAbsent(level.dimension(), k -> new ArrayList<>())
             .add(new ColossusLaserManager.LaserInstance(owner.getUUID(), ownerOffset, lockedTargetPos, durationTicks, maxRange, level.getGameTime()));
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "energycharge"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "energycharge"));
          if (sound != null) {
             level.playSound(null, owner.blockPosition(), sound, SoundSource.HOSTILE, 4.0F, 1.45F + level.random.nextFloat() * 0.05F);
          }

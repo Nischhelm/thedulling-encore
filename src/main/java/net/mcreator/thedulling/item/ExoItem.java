@@ -50,7 +50,7 @@ public abstract class ExoItem extends ArmorItem {
          }
 
          public SoundEvent getEquipSound() {
-            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("item.armor.equip_elytra"));
+            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("item.armor.equip_elytra"));
          }
 
          public Ingredient getRepairIngredient() {

@@ -32,9 +32,9 @@ public final class AngelicBeamManager {
    public static final float DAMAGE_PER_PULSE = 5.0F;
    public static final float DEFAULT_RADIUS = 2.5F;
    private static final ResourceKey<DamageType> ANGELIC_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "angelic_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "angelic_damage")
    );
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "angelimmune"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "angelimmune"));
    private static final Map<ResourceKey<Level>, LinkedHashMap<UUID, AngelicBeamManager.ActiveBeam>> ACTIVE_BEAMS = new HashMap<>();
 
    private AngelicBeamManager() {
@@ -61,7 +61,7 @@ public final class AngelicBeamManager {
       radius = Math.max(0.05F, radius);
       AngelicBeamManager.ActiveBeam beam = new AngelicBeamManager.ActiveBeam(UUID.randomUUID(), level.dimension(), x, y, z, holdTicks, radius, 0);
       ACTIVE_BEAMS.computeIfAbsent(level.dimension(), k -> new LinkedHashMap<>()).put(beam.id, beam);
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "angelic_beam"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "angelic_beam"));
       if (sound != null) {
          float pitch = 0.95F + level.random.nextFloat() * 0.1F;
          level.playSound(null, BlockPos.containing(x, y, z), sound, SoundSource.HOSTILE, 2.0F, pitch);

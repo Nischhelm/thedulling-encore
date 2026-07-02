@@ -28,7 +28,7 @@ public class RadiationFieldEntity extends Entity {
    private static final EntityDataAccessor<Float> DATA_MAX_RADIUS = SynchedEntityData.defineId(RadiationFieldEntity.class, EntityDataSerializers.FLOAT);
    private static final EntityDataAccessor<Integer> DATA_LIFETIME_TICKS = SynchedEntityData.defineId(RadiationFieldEntity.class, EntityDataSerializers.INT);
    private static final int FADE_TICKS = 20;
-   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "stony"));
+   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "stony"));
 
    public RadiationFieldEntity(SpawnEntity packet, Level level) {
       this((EntityType<? extends RadiationFieldEntity>)ThedullingModEntities.RADIATION_FIELD.get(), level);

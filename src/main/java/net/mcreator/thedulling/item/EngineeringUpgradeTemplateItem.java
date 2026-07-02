@@ -12,17 +12,17 @@ import net.minecraft.world.level.Level;
 
 public class EngineeringUpgradeTemplateItem extends SmithingTemplateItem {
    private static final List<ResourceLocation> BASE_ICONS = List.of(
-      new ResourceLocation("minecraft", "item/empty_armor_slot_helmet"),
-      new ResourceLocation("minecraft", "item/empty_armor_slot_chestplate"),
-      new ResourceLocation("minecraft", "item/empty_armor_slot_leggings"),
-      new ResourceLocation("minecraft", "item/empty_armor_slot_boots"),
-      new ResourceLocation("minecraft", "item/empty_slot_sword"),
-      new ResourceLocation("minecraft", "item/empty_slot_pickaxe"),
-      new ResourceLocation("minecraft", "item/empty_slot_axe"),
-      new ResourceLocation("minecraft", "item/empty_slot_shovel"),
-      new ResourceLocation("minecraft", "item/empty_slot_hoe")
+      ResourceLocation.fromNamespaceAndPath("minecraft", "item/empty_armor_slot_helmet"),
+      ResourceLocation.fromNamespaceAndPath("minecraft", "item/empty_armor_slot_chestplate"),
+      ResourceLocation.fromNamespaceAndPath("minecraft", "item/empty_armor_slot_leggings"),
+      ResourceLocation.fromNamespaceAndPath("minecraft", "item/empty_armor_slot_boots"),
+      ResourceLocation.fromNamespaceAndPath("minecraft", "item/empty_slot_sword"),
+      ResourceLocation.fromNamespaceAndPath("minecraft", "item/empty_slot_pickaxe"),
+      ResourceLocation.fromNamespaceAndPath("minecraft", "item/empty_slot_axe"),
+      ResourceLocation.fromNamespaceAndPath("minecraft", "item/empty_slot_shovel"),
+      ResourceLocation.fromNamespaceAndPath("minecraft", "item/empty_slot_hoe")
    );
-   private static final List<ResourceLocation> ADDITIONAL_ICONS = List.of(new ResourceLocation("minecraft", "item/empty_slot_diamond"));
+   private static final List<ResourceLocation> ADDITIONAL_ICONS = List.of(ResourceLocation.fromNamespaceAndPath("minecraft", "item/empty_slot_diamond"));
    private static final Component BASE_SLOT_DESC = Component.literal("Add iron armor, weapon, or tool").withStyle(ChatFormatting.GRAY);
    private static final Component ADDITIONS_SLOT_DESC = Component.literal("Add Diamond").withStyle(ChatFormatting.GRAY);
    private static final Component APPLIES_TO_VALUE = Component.literal("Iron Equipment").withStyle(ChatFormatting.BLUE);

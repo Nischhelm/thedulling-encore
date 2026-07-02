@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class ShamblingLayer extends GeoRenderLayer<ShamblingEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/flattextglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/flattextglow.png");
 
    public ShamblingLayer(GeoRenderer<ShamblingEntity> entityRenderer) {
       super(entityRenderer);

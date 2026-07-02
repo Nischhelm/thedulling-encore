@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class GospelerModel extends GeoModel<GospelerEntity> {
    public ResourceLocation getAnimationResource(GospelerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/gospeler1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/gospeler1.animation.json");
    }
 
    public ResourceLocation getModelResource(GospelerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/gospeler1.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/gospeler1.geo.json");
    }
 
    public ResourceLocation getTextureResource(GospelerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(GospelerEntity animatable, long instanceId, AnimationState animationState) {

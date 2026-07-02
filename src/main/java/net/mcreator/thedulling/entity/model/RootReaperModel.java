@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class RootReaperModel extends GeoModel<RootReaperEntity> {
    public ResourceLocation getAnimationResource(RootReaperEntity entity) {
-      return new ResourceLocation("thedulling", "animations/rootreaper.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/rootreaper.animation.json");
    }
 
    public ResourceLocation getModelResource(RootReaperEntity entity) {
-      return new ResourceLocation("thedulling", "geo/rootreaper.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/rootreaper.geo.json");
    }
 
    public ResourceLocation getTextureResource(RootReaperEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(RootReaperEntity animatable, long instanceId, AnimationState animationState) {

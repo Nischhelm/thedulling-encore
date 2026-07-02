@@ -16,7 +16,7 @@ import software.bernie.geckolib.renderer.GeoItemRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class ArmCannonItemRenderer extends GeoItemRenderer<ArmCannonItem> {
-   private static final ResourceLocation OVERHEAT_OVERLAY = new ResourceLocation("thedulling", "textures/item/arm_cannon_overheat.png");
+   private static final ResourceLocation OVERHEAT_OVERLAY = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/item/arm_cannon_overheat.png");
    private ItemStack currentItemStack = ItemStack.EMPTY;
    private static final float SCALE_RECIPROCAL = 0.0625F;
    protected boolean renderArms = false;

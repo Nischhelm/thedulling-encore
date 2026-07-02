@@ -21,8 +21,8 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.levelgen.Heightmap.Types;
 
 public class BloodRainRenderer {
-   public static final ResourceLocation VANILLA_RAIN_TEXTURE = new ResourceLocation("minecraft", "textures/environment/rain.png");
-   public static final ResourceLocation CUSTOM_BLOOD_RAIN_TEXTURE = new ResourceLocation("thedulling", "textures/environment/blood_rain.png");
+   public static final ResourceLocation VANILLA_RAIN_TEXTURE = ResourceLocation.fromNamespaceAndPath("minecraft", "textures/environment/rain.png");
+   public static final ResourceLocation CUSTOM_BLOOD_RAIN_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/environment/blood_rain.png");
    public static boolean USE_CUSTOM_TEXTURE = false;
    public static int RADIUS = 10;
    public static int VERTICAL_RADIUS = 10;

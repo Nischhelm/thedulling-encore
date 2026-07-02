@@ -26,7 +26,7 @@ import net.minecraftforge.registries.ForgeRegistries;
    bus = Bus.FORGE
 )
 public final class TreacheryEvents {
-   private static final ResourceLocation EYE_PARTICLE_ID = new ResourceLocation("thedulling:eye");
+   private static final ResourceLocation EYE_PARTICLE_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "eye");
    private static final int LEAP_FAILSAFE_TICKS = 200;
 
    @SubscribeEvent
@@ -96,7 +96,7 @@ public final class TreacheryEvents {
    }
 
    private static void playModSound(ServerLevel level, BlockPos pos, String id, float volume, float pitch) {
-      SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation(id));
+      SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath(id));
       if (s != null) {
          level.playSound(null, pos, s, SoundSource.PLAYERS, volume, pitch);
       }

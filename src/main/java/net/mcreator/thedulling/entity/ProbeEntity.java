@@ -137,15 +137,15 @@ public class ProbeEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullmoan"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullmoan"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean isPushable() {
@@ -306,7 +306,7 @@ public class ProbeEntity extends Monster implements GeoEntity {
    private void emitSonarPing(ServerLevel level) {
       Vec3 origin = this.position().add(0.0, (double)this.getBbHeight() * 0.5, 0.0);
       VfxWaveManager.startPingWave(level, origin, 16.0, 60);
-      SoundEvent sonar = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "sonar"));
+      SoundEvent sonar = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "sonar"));
       if (sonar != null) {
          level.playSound(null, this.getX(), this.getY(0.5), this.getZ(), sonar, SoundSource.HOSTILE, 1.0F, 1.0F);
       }

@@ -970,7 +970,7 @@ public class LensOfLearningItem extends Item {
       private final Component display;
 
       private TraitInfo(String tagId, String displayName, int rgb) {
-         this.tag = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation(tagId));
+         this.tag = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath(tagId));
          this.display = Component.literal(displayName).withStyle(style -> style.withColor(TextColor.fromRgb(rgb)));
       }
    }

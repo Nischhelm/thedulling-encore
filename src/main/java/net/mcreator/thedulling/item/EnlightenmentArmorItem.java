@@ -43,7 +43,7 @@ public abstract class EnlightenmentArmorItem extends ArmorItem {
          }
 
          public SoundEvent getEquipSound() {
-            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.azalea_leaves.break"));
+            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.azalea_leaves.break"));
          }
 
          public Ingredient getRepairIngredient() {

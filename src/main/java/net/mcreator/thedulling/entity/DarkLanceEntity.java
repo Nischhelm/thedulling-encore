@@ -37,7 +37,7 @@ public class DarkLanceEntity extends Entity {
    private static final EntityDataAccessor<Boolean> IMPACTED = SynchedEntityData.defineId(DarkLanceEntity.class, EntityDataSerializers.BOOLEAN);
    private static final EntityDataAccessor<Integer> OUTRO_TICKS = SynchedEntityData.defineId(DarkLanceEntity.class, EntityDataSerializers.INT);
    private static final EntityDataAccessor<Integer> INDEX = SynchedEntityData.defineId(DarkLanceEntity.class, EntityDataSerializers.INT);
-   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "stony"));
+   private static final TagKey<EntityType<?>> STONY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "stony"));
    private static final double SCREEN_SHAKE_RANGE = 72.0;
    private UUID ownerId;
    private UUID targetId;

@@ -57,10 +57,10 @@ public final class DefenseWaveManager {
    public static final float BLAST_DAMAGE = 20.0F;
    private static final double FX_PACKET_RANGE = 160.0;
    private static final double FX_PACKET_RANGE_SQR = 25600.0;
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
-   private static final TagKey<Block> REPLACEABLE_BLOCK_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "replaceable"));
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
+   private static final TagKey<Block> REPLACEABLE_BLOCK_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("minecraft", "replaceable"));
    private static final ResourceKey<DamageType> ENERGYWAVE_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "energywave_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "energywave_damage")
    );
    private static final Map<ResourceKey<Level>, List<DefenseWaveManager.ActiveWave>> ACTIVE_BY_DIMENSION = new HashMap<>();
 
@@ -81,7 +81,7 @@ public final class DefenseWaveManager {
    }
 
    private static void playStartSound(ServerLevel level, Vec3 origin) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "defensewave"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "defensewave"));
       if (sound != null) {
          float pitch = 0.96F + level.random.nextFloat() * 0.1F;
          level.playSound(null, origin.x, origin.y, origin.z, sound, SoundSource.HOSTILE, 2.0F, pitch);

@@ -240,7 +240,7 @@ public class RodOfUltimatePowerItem extends Item {
          );
          vortex.setDeltaMovement(look.scale(0.38));
          level.addFreshEntity(vortex);
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "tormentcast"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "tormentcast"));
          if (sound != null) {
             float pitch = 0.95F + level.random.nextFloat() * 0.1F;
             level.playSound(null, player.getX(), player.getY(), player.getZ(), sound, SoundSource.PLAYERS, 1.0F, pitch);

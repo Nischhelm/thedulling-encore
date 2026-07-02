@@ -58,7 +58,7 @@ public class StainChainEntity extends Projectile {
    private static final String PDATA_LAST_SPAWN = "thedulling_chain_last_spawn";
    private static final String PDATA_PENDING_SPAWN = "thedulling_chain_pending_spawn";
    private static final ResourceKey<DamageType> CHAIN_DAMAGE_KEY = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "chain_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "chain_damage")
    );
    private static final EntityDataAccessor<Integer> OWNER_ID = SynchedEntityData.defineId(StainChainEntity.class, EntityDataSerializers.INT);
    private Vec3 fixedDir = Vec3.ZERO;

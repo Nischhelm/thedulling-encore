@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class GorelingModel extends GeoModel<GorelingEntity> {
    public ResourceLocation getAnimationResource(GorelingEntity entity) {
-      return new ResourceLocation("thedulling", "animations/goreling.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/goreling.animation.json");
    }
 
    public ResourceLocation getModelResource(GorelingEntity entity) {
-      return new ResourceLocation("thedulling", "geo/goreling.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/goreling.geo.json");
    }
 
    public ResourceLocation getTextureResource(GorelingEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(GorelingEntity animatable, long instanceId, AnimationState animationState) {

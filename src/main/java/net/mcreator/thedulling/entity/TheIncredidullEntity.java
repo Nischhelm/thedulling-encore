@@ -156,19 +156,19 @@ public class TheIncredidullEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:incredidull"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "incredidull"));
    }
 
    public void playStepSound(BlockPos pos, BlockState st) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public void addAdditionalSaveData(CompoundTag tag) {
@@ -195,7 +195,7 @@ public class TheIncredidullEntity extends Monster implements GeoEntity {
                   .playSound(
                      null,
                      this.blockPosition(),
-                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft:item.shield.block")),
+                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "item.shield.block")),
                      SoundSource.HOSTILE,
                      0.7F,
                      0.8F + this.random.nextFloat() * 0.4F
@@ -243,7 +243,7 @@ public class TheIncredidullEntity extends Monster implements GeoEntity {
             .playSound(
                null,
                this.blockPosition(),
-               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:church")),
+               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "church")),
                SoundSource.HOSTILE,
                1.0F,
                0.8F
@@ -353,7 +353,7 @@ public class TheIncredidullEntity extends Monster implements GeoEntity {
                .playSound(
                   null,
                   this.blockPosition(),
-                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft:entity.warden.emerge")),
+                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.warden.emerge")),
                   SoundSource.HOSTILE,
                   1.1F,
                   0.8F
@@ -401,7 +401,7 @@ public class TheIncredidullEntity extends Monster implements GeoEntity {
                .playSound(
                   null,
                   this.blockPosition(),
-                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft:block.enchantment_table.use")),
+                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "block.enchantment_table.use")),
                   SoundSource.HOSTILE,
                   1.0F,
                   1.0F
@@ -529,7 +529,7 @@ public class TheIncredidullEntity extends Monster implements GeoEntity {
                .playSound(
                   null,
                   this.blockPosition(),
-                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft:entity.player.attack.knockback")),
+                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.player.attack.knockback")),
                   SoundSource.HOSTILE,
                   0.9F,
                   0.9F
@@ -565,7 +565,7 @@ public class TheIncredidullEntity extends Monster implements GeoEntity {
                .playSound(
                   null,
                   this.blockPosition(),
-                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullshot")),
+                  (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullshot")),
                   SoundSource.HOSTILE,
                   1.0F,
                   1.0F
@@ -1007,7 +1007,7 @@ public class TheIncredidullEntity extends Monster implements GeoEntity {
                      level.playSound(
                         null,
                         boss.blockPosition(),
-                        (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("minecraft:entity.warden.angry")),
+                        (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.warden.angry")),
                         SoundSource.HOSTILE,
                         0.7F,
                         1.0F

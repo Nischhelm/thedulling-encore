@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class StalkerModel extends GeoModel<StalkerEntity> {
    public ResourceLocation getAnimationResource(StalkerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/stalker1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/stalker1.animation.json");
    }
 
    public ResourceLocation getModelResource(StalkerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/stalker1.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/stalker1.geo.json");
    }
 
    public ResourceLocation getTextureResource(StalkerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(StalkerEntity animatable, long instanceId, AnimationState animationState) {

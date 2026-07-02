@@ -31,7 +31,7 @@ import net.minecraftforge.common.ForgeMod;
 
 public class CosmicGoldShovelItem extends ShovelItem {
    private static final UUID BLOCK_REACH_UUID = UUID.fromString("1f5b3d8a-2c1d-4b5a-9d2c-6d2c1a5b8f33");
-   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "dullblock"));
+   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("minecraft", "dullblock"));
 
    public CosmicGoldShovelItem() {
       super(new Tier() {

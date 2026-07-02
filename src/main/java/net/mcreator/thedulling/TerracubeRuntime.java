@@ -24,7 +24,7 @@ public final class TerracubeRuntime {
    private static final String TAG_VEIN_FULL_COUNT = "thedulling_vein_full_count";
    private static final double VEIN_TOP_EXCLUSION_HALF_ANGLE_DEG = 60.0;
    private static final double VEIN_MAX_UP_DOT = Math.cos(Math.toRadians(60.0));
-   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "dullblock"));
+   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("minecraft", "dullblock"));
    private static final String TAG_VEIN_SEED = "thedulling_vein_seed";
    private static final double VEIN_AVG_ARC_SPACING_BLOCKS = 5.5;
    private static final double VEIN_JITTER_FRACTION = 0.35;

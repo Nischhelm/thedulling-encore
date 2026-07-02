@@ -432,14 +432,14 @@ public class DivineVoidEntity extends Monster implements GeoEntity {
    }
 
    private void playModSound(ServerLevel sl, String id, float volume, float pitch) {
-      SoundEvent se = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation(id));
+      SoundEvent se = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath(id));
       if (se != null) {
          sl.playSound(null, this.getX(), this.getY(), this.getZ(), se, SoundSource.MASTER, volume, pitch);
       }
    }
 
    private void emitEyeParticles(ServerLevel sl) {
-      ParticleType<?> pt = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling:eye"));
+      ParticleType<?> pt = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "eye"));
       if (pt instanceof SimpleParticleType spt) {
          for (ServerPlayer sp : sl.players()) {
             double x = sp.getX();

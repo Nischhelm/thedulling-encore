@@ -41,7 +41,7 @@ public class YvxshardLivingEntityIsHitWithItemProcedure {
                   _level.playSound(
                      null,
                      BlockPos.containing(x, y, z),
-                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.zombie_villager.cure")),
+                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.zombie_villager.cure")),
                      SoundSource.MASTER,
                      1.0F,
                      0.8F
@@ -51,7 +51,7 @@ public class YvxshardLivingEntityIsHitWithItemProcedure {
                      x,
                      y,
                      z,
-                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.zombie_villager.cure")),
+                     (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.zombie_villager.cure")),
                      SoundSource.MASTER,
                      1.0F,
                      0.8F,

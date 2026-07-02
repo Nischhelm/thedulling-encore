@@ -389,19 +389,19 @@ public class PraetorianEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dull_growl_guttural"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dull_growl_guttural"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullstomp")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstomp")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -617,7 +617,7 @@ public class PraetorianEntity extends Monster implements GeoEntity {
       this.bulwarkActive = true;
       this.bulwarkTicks = 120;
       this.playSound(
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.anvil.use")), 0.8F, 0.8F + this.getRandom().nextFloat() * 0.2F
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.anvil.use")), 0.8F, 0.8F + this.getRandom().nextFloat() * 0.2F
       );
       AABB box = this.getBoundingBox().inflate(8.0);
 
@@ -674,7 +674,7 @@ public class PraetorianEntity extends Monster implements GeoEntity {
       dir = dir.normalize();
       Vec3 particlePos = start.add(dir.scale(2.0));
       server.sendParticles((SimpleParticleType)ThedullingModParticleTypes.EFFECT.get(), particlePos.x, particlePos.y, particlePos.z, 1, 0.0, 0.0, 0.0, 0.0);
-      SoundEvent telegraph = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:telegraph"));
+      SoundEvent telegraph = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "telegraph"));
       if (telegraph != null) {
          server.playSound(null, particlePos.x, particlePos.y, particlePos.z, telegraph, SoundSource.HOSTILE, 1.0F, 0.92F + this.getRandom().nextFloat() * 0.16F);
       }
@@ -687,7 +687,7 @@ public class PraetorianEntity extends Monster implements GeoEntity {
          HitResult blockHit = this.level().clip(new ClipContext(start, rawEnd, Block.COLLIDER, Fluid.NONE, this));
          Vec3 end = blockHit.getType() == Type.MISS ? rawEnd : blockHit.getLocation();
          this.fireFixedLengthCurseBeam(server, end);
-         SoundEvent laser = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:laserpew"));
+         SoundEvent laser = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "laserpew"));
          if (laser != null) {
             server.playSound(null, this.getX(), this.getEyeY(), this.getZ(), laser, SoundSource.HOSTILE, 1.0F, 0.7F + this.getRandom().nextFloat() * 0.1F);
          }

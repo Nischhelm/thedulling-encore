@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class DeceiverModel extends GeoModel<DeceiverEntity> {
    public ResourceLocation getAnimationResource(DeceiverEntity entity) {
-      return new ResourceLocation("thedulling", "animations/deceiver.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/deceiver.animation.json");
    }
 
    public ResourceLocation getModelResource(DeceiverEntity entity) {
-      return new ResourceLocation("thedulling", "geo/deceiver.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/deceiver.geo.json");
    }
 
    public ResourceLocation getTextureResource(DeceiverEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(DeceiverEntity animatable, long instanceId, AnimationState animationState) {

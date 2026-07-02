@@ -47,11 +47,11 @@ public class TorturedSoulEntity extends AbstractArrow implements ItemSupplier {
    public static final ItemStack PROJECTILE_ITEM = new ItemStack((ItemLike)ThedullingModBlocks.YVXZBLOCK.get());
    private static final float BASE_SPEED = 0.35F;
    private static final int LIFETIME_TICKS = 300;
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final ResourceKey<DamageType> HERETIC_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "heretic_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "heretic_damage")
    );
-   private static final ResourceLocation SPLAT_SOUND_ID = new ResourceLocation("thedulling", "splat");
+   private static final ResourceLocation SPLAT_SOUND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "splat");
 
    public TorturedSoulEntity(SpawnEntity packet, Level world) {
       this((EntityType<? extends TorturedSoulEntity>)ThedullingModEntities.TORTURED_SOUL.get(), world);

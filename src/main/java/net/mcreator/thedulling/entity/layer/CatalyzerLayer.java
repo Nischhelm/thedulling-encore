@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class CatalyzerLayer extends GeoRenderLayer<CatalyzerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/catalyzerglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/catalyzerglow.png");
 
    public CatalyzerLayer(GeoRenderer<CatalyzerEntity> entityRenderer) {
       super(entityRenderer);

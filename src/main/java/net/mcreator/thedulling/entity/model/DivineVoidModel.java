@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class DivineVoidModel extends GeoModel<DivineVoidEntity> {
    public ResourceLocation getAnimationResource(DivineVoidEntity entity) {
-      return new ResourceLocation("thedulling", "animations/divinevoid.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/divinevoid.animation.json");
    }
 
    public ResourceLocation getModelResource(DivineVoidEntity entity) {
-      return new ResourceLocation("thedulling", "geo/divinevoid.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/divinevoid.geo.json");
    }
 
    public ResourceLocation getTextureResource(DivineVoidEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

@@ -55,16 +55,16 @@ public class ArmCannonItem extends Item implements GeoItem {
    private static final String TAG_CONSECUTIVE_SHOTS = "ArmCannonConsecutiveShots";
    private static final String TAG_LAST_OVERHEAT_DURATION = "ArmCannonLastOverheatDuration";
    private static final String TAG_HEAT_GLOW = "ArmCannonHeatGlow";
-   private static final ResourceLocation COOLING_ENCHANT_ID = new ResourceLocation("thedulling", "cooling");
-   private static final ResourceLocation BLAZING_ENCHANT_ID = new ResourceLocation("thedulling", "blazing");
-   private static final ResourceLocation MARKSMAN_ENCHANT_ID = new ResourceLocation("thedulling", "marksman");
-   private static final ResourceLocation OVERCLOCK_ENCHANT_ID = new ResourceLocation("thedulling", "overclock");
-   private static final ResourceLocation CURSED_BARREL_ENCHANT_ID = new ResourceLocation("thedulling", "cursed_barrel");
+   private static final ResourceLocation COOLING_ENCHANT_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "cooling");
+   private static final ResourceLocation BLAZING_ENCHANT_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "blazing");
+   private static final ResourceLocation MARKSMAN_ENCHANT_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "marksman");
+   private static final ResourceLocation OVERCLOCK_ENCHANT_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "overclock");
+   private static final ResourceLocation CURSED_BARREL_ENCHANT_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "cursed_barrel");
    private static final String TAG_TOTAL_SHOTS_FIRED = "ArmCannonTotalShotsFired";
-   private static final ResourceLocation BLASTING_ENCHANT_ID = new ResourceLocation("thedulling", "blasting");
+   private static final ResourceLocation BLASTING_ENCHANT_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "blasting");
    private static final String TAG_HEAT_DECAY_PROGRESS = "ArmCannonHeatDecayProgress";
-   private static final ResourceLocation EVERLASTING_ENCHANT_ID = new ResourceLocation("thedulling", "everlasting");
-   private static final ResourceLocation CONVALESCENCE_ENCHANT_ID = new ResourceLocation("thedulling", "convalescence");
+   private static final ResourceLocation EVERLASTING_ENCHANT_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "everlasting");
+   private static final ResourceLocation CONVALESCENCE_ENCHANT_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "convalescence");
    private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
    public String animationprocedure = "idle";
 
@@ -522,7 +522,7 @@ public class ArmCannonItem extends Item implements GeoItem {
       sphere.shoot(shotDirection);
       this.configurePlasmaSphere(sphere, stack, user);
       level.addFreshEntity(sphere);
-      SoundEvent laser = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:laserpew"));
+      SoundEvent laser = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "laserpew"));
       if (laser != null) {
          level.playSound(null, muzzle.x, muzzle.y, muzzle.z, laser, SoundSource.PLAYERS, this.getLaserVolume(stack, user), this.getLaserPitch(stack, user));
       }

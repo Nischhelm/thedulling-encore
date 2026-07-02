@@ -25,7 +25,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 import net.minecraft.world.phys.BlockHitResult;
 
 public class CapstoneBlock extends Block {
-   private static final ResourceKey<Level> LOST_INTERFOLD_DIM = ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling", "lost_interfold"));
+   private static final ResourceKey<Level> LOST_INTERFOLD_DIM = ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "lost_interfold"));
    private static final int SLOW_FALLING_TICKS = 400;
 
    public CapstoneBlock() {

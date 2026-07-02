@@ -54,7 +54,7 @@ public abstract class ThuliteItem extends ArmorItem {
          }
 
          public SoundEvent getEquipSound() {
-            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("item.armor.equip_iron"));
+            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("item.armor.equip_iron"));
          }
 
          public Ingredient getRepairIngredient() {

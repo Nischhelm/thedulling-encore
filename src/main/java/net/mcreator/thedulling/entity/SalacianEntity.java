@@ -277,15 +277,15 @@ public class SalacianEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:seagrowl"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "seagrowl"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    public boolean fireImmune() {
@@ -798,7 +798,7 @@ public class SalacianEntity extends Monster implements GeoEntity {
          this.dashDirection = dir.normalize();
          this.mob.beginManagedAttack(1, "float");
          this.mob.swing(InteractionHand.MAIN_HAND);
-         this.mob.playSalacianSound(new ResourceLocation("thedulling:rage_growl"), 1.25F, 0.9F, 0.2F);
+         this.mob.playSalacianSound(ResourceLocation.fromNamespaceAndPath("thedulling", "rage_growl"), 1.25F, 0.9F, 0.2F);
       }
 
       private void tickDashAttack(LivingEntity target) {
@@ -862,7 +862,7 @@ public class SalacianEntity extends Monster implements GeoEntity {
             int shotIndex = (this.castTick - 40) / 4;
             if (shotIndex >= 0 && shotIndex < this.activeOrbCount) {
                if (shotIndex == 0) {
-                  this.mob.playSalacianSound(new ResourceLocation("thedulling:electricity"), 1.65F, 1.2F, 0.2F);
+                  this.mob.playSalacianSound(ResourceLocation.fromNamespaceAndPath("thedulling", "electricity"), 1.65F, 1.2F, 0.2F);
                }
 
                this.fireLightningOrbFan(target, shotIndex);
@@ -933,7 +933,7 @@ public class SalacianEntity extends Monster implements GeoEntity {
       }
 
       private void applyBleeding(LivingEntity target) {
-         MobEffect bleeding = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("thedulling:bleeding"));
+         MobEffect bleeding = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "bleeding"));
          if (bleeding != null) {
             target.addEffect(new MobEffectInstance(bleeding, 400, 0, false, false, false));
          }
@@ -943,7 +943,7 @@ public class SalacianEntity extends Monster implements GeoEntity {
          if (this.mob.level() instanceof ServerLevel serverLevel) {
             if (this.castTick % 5 == 0) {
                if (!(this.mob.getRandom().nextFloat() > 0.75F)) {
-                  ParticleType<?> particle = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling:effect"));
+                  ParticleType<?> particle = (ParticleType<?>)ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "effect"));
                   if (particle instanceof SimpleParticleType simple) {
                      serverLevel.sendParticles(
                         simple,

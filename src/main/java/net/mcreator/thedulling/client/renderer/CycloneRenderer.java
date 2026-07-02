@@ -14,7 +14,7 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public class CycloneRenderer extends EntityRenderer<CycloneEntity> {
-   private static final ResourceLocation DUMMY_TEXTURE = new ResourceLocation("minecraft", "textures/misc/white.png");
+   private static final ResourceLocation DUMMY_TEXTURE = ResourceLocation.fromNamespaceAndPath("minecraft", "textures/misc/white.png");
 
    public CycloneRenderer(Context context) {
       super(context);

@@ -56,7 +56,7 @@ public class ArcaneEnergyEntity extends Monster implements GeoEntity {
    private static final double DRAG = 0.99;
    private static final int MAX_LIFETIME_TICKS = 200;
    private static final float HIT_DAMAGE = 4.0F;
-   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TYPES = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    public static final EntityDataAccessor<String> ANIMATION = SynchedEntityData.defineId(ArcaneEnergyEntity.class, EntityDataSerializers.STRING);
    public static final EntityDataAccessor<String> TEXTURE = SynchedEntityData.defineId(ArcaneEnergyEntity.class, EntityDataSerializers.STRING);
    public static final EntityDataAccessor<Optional<UUID>> TARGET_UUID = SynchedEntityData.defineId(

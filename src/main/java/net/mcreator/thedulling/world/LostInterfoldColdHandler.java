@@ -33,9 +33,9 @@ import net.minecraftforge.network.PacketDistributor;
    modid = "thedulling"
 )
 public class LostInterfoldColdHandler {
-   private static final ResourceLocation LOST_INTERFOLD_DIM = new ResourceLocation("thedulling", "lost_interfold");
-   private static final TagKey<Block> WARM_BLOCKS = TagKey.create(Registries.BLOCK, new ResourceLocation("thedulling", "warmblock"));
-   private static final TagKey<EntityType<?>> WARM_CREATURES = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "warmcreature"));
+   private static final ResourceLocation LOST_INTERFOLD_DIM = ResourceLocation.fromNamespaceAndPath("thedulling", "lost_interfold");
+   private static final TagKey<Block> WARM_BLOCKS = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("thedulling", "warmblock"));
+   private static final TagKey<EntityType<?>> WARM_CREATURES = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "warmcreature"));
    private static final int MAX_COLD = 20;
    private static final int WARM_CHECK_MOVING_TICKS = 10;
    private static final int WARM_CHECK_STILL_TICKS = 40;

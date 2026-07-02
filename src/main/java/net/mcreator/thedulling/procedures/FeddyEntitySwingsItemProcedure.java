@@ -15,14 +15,14 @@ public class FeddyEntitySwingsItemProcedure {
             _level.playSound(
                null,
                BlockPos.containing(x, y, z),
-               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:feddy")),
+               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "feddy")),
                SoundSource.NEUTRAL,
                10.0F,
                1.5F
             );
          } else {
             _level.playLocalSound(
-               x, y, z, (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:feddy")), SoundSource.NEUTRAL, 10.0F, 1.5F, false
+               x, y, z, (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "feddy")), SoundSource.NEUTRAL, 10.0F, 1.5F, false
             );
          }
       }

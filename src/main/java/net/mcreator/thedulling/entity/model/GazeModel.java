@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class GazeModel extends GeoModel<GazeEntity> {
    public ResourceLocation getAnimationResource(GazeEntity entity) {
-      return new ResourceLocation("thedulling", "animations/gaze.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/gaze.animation.json");
    }
 
    public ResourceLocation getModelResource(GazeEntity entity) {
-      return new ResourceLocation("thedulling", "geo/gaze.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/gaze.geo.json");
    }
 
    public ResourceLocation getTextureResource(GazeEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(GazeEntity animatable, long instanceId, AnimationState animationState) {

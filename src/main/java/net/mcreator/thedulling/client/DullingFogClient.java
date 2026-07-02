@@ -17,7 +17,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public final class DullingFogClient {
-   private static final ResourceLocation DIM_ID = new ResourceLocation("thedulling", "heart_of_the_dulling");
+   private static final ResourceLocation DIM_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "heart_of_the_dulling");
 
    private DullingFogClient() {
    }

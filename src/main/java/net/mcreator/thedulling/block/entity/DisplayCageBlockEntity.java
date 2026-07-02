@@ -98,7 +98,7 @@ public class DisplayCageBlockEntity extends BlockEntity {
          } else if (this.previewEntity != null && id.equals(this.previewEntityId) && !this.previewEntity.isRemoved()) {
             return this.previewEntity;
          } else {
-            EntityType<?> type = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(new ResourceLocation(id));
+            EntityType<?> type = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.fromNamespaceAndPath(id));
             if (type == null) {
                return null;
             } else if (type.create(this.level) instanceof LivingEntity living) {

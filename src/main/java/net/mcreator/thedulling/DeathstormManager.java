@@ -40,7 +40,7 @@ public class DeathstormManager {
       if (level != null && owner != null && settings != null) {
          DeathstormManager.Settings s = settings.copy().sanitize();
          ACTIVE.computeIfAbsent(level.dimension(), k -> new ArrayList<>()).add(new DeathstormManager.ActiveStorm(owner, s));
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "deathstorm"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "deathstorm"));
          if (sound != null) {
             level.playSound(null, owner.getX(), owner.getY(), owner.getZ(), sound, SoundSource.HOSTILE, 2.0F, 0.95F + level.random.nextFloat() * 0.1F);
          }

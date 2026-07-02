@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class DevastatorLayer extends GeoRenderLayer<DevastatorEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/devastatorglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/devastatorglow.png");
 
    public DevastatorLayer(GeoRenderer<DevastatorEntity> entityRenderer) {
       super(entityRenderer);

@@ -136,7 +136,7 @@ public final class KerAbsorbBeamAttackManager {
             if (this.tick <= 30) {
                this.ker.useSmugFlightAnim();
                if (this.tick == 1) {
-                  SoundEvent absorb = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:absorbing"));
+                  SoundEvent absorb = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "absorbing"));
                   if (absorb != null) {
                      this.level
                         .playSound(null, center.x, center.y, center.z, absorb, this.ker.getSoundSource(), 2.0F, 0.9F + this.level.random.nextFloat() * 0.2F);
@@ -162,7 +162,7 @@ public final class KerAbsorbBeamAttackManager {
                this.beamDir = dir.normalize();
                this.beamEnd = this.beamStart.add(this.beamDir.scale(42.0));
                KerAbsorbBeamAttackManager.sendShakeNearby(this.level, this.beamStart, 40, this.leader ? 1.55F : 1.15F);
-               SoundEvent beamSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:absorbingbeam"));
+               SoundEvent beamSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "absorbingbeam"));
                if (beamSound != null) {
                   this.level
                      .playSound(
@@ -193,7 +193,7 @@ public final class KerAbsorbBeamAttackManager {
 
             if (this.leader && this.tick == 50) {
                Vec3 secondCenter = this.ker.position().add(0.0, (double)this.ker.getBbHeight() * 0.5, 0.0);
-               SoundEvent absorb = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:absorbing"));
+               SoundEvent absorb = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "absorbing"));
                if (absorb != null) {
                   this.level
                      .playSound(
@@ -225,7 +225,7 @@ public final class KerAbsorbBeamAttackManager {
                this.beamDir2 = dirx.normalize();
                this.beamEnd2 = this.beamStart2.add(this.beamDir2.scale(42.0));
                KerAbsorbBeamAttackManager.sendShakeNearby(this.level, this.beamStart2, 40, 1.55F);
-               SoundEvent beamSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:absorbingbeam"));
+               SoundEvent beamSound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "absorbingbeam"));
                if (beamSound != null) {
                   this.level
                      .playSound(

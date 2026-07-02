@@ -7,8 +7,8 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraftforge.client.gui.overlay.IGuiOverlay;
 
 public final class ColdBarOverlay {
-   private static final ResourceLocation TEX = new ResourceLocation("thedulling", "textures/screens/cold_bar.png");
-   private static final ResourceLocation LOST_INTERFOLD_DIM = new ResourceLocation("thedulling", "lost_interfold");
+   private static final ResourceLocation TEX = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/screens/cold_bar.png");
+   private static final ResourceLocation LOST_INTERFOLD_DIM = ResourceLocation.fromNamespaceAndPath("thedulling", "lost_interfold");
    private static final int ICON_W = 9;
    private static final int ICON_H = 9;
    private static final int ROW_SPACING = 10;

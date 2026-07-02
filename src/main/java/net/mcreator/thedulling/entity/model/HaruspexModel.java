@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class HaruspexModel extends GeoModel<HaruspexEntity> {
    public ResourceLocation getAnimationResource(HaruspexEntity entity) {
-      return new ResourceLocation("thedulling", "animations/haruspex_carrier.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/haruspex_carrier.animation.json");
    }
 
    public ResourceLocation getModelResource(HaruspexEntity entity) {
-      return new ResourceLocation("thedulling", "geo/haruspex_carrier.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/haruspex_carrier.geo.json");
    }
 
    public ResourceLocation getTextureResource(HaruspexEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(HaruspexEntity animatable, long instanceId, AnimationState animationState) {

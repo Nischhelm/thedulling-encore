@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class SummonerModel extends GeoModel<SummonerEntity> {
    public ResourceLocation getAnimationResource(SummonerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/summoner.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/summoner.animation.json");
    }
 
    public ResourceLocation getModelResource(SummonerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/summoner.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/summoner.geo.json");
    }
 
    public ResourceLocation getTextureResource(SummonerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

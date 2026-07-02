@@ -27,7 +27,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class HeartNaturalSpawnCap {
-   private static final ResourceKey<Level> HEART_DIM = ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling", "heart_of_the_dulling"));
+   private static final ResourceKey<Level> HEART_DIM = ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "heart_of_the_dulling"));
    private static final int NATURAL_SPAWN_CAP = 50;
    private static final String NBT_NATURAL_HEART_SPAWN = "thedulling_heart_natural_spawn";
    private static final Set<UUID> LIVE_NATURAL_HEART_MOBS = new HashSet<>();

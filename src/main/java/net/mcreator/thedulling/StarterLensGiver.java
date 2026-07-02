@@ -23,7 +23,7 @@ public class StarterLensGiver {
       if (event.getEntity() instanceof ServerPlayer sp) {
          CompoundTag data = sp.getPersistentData();
          if (!data.getBoolean("thedulling_got_lens_of_learning")) {
-            Item lens = (Item)ForgeRegistries.ITEMS.getValue(new ResourceLocation("thedulling", "lens_of_learning"));
+            Item lens = (Item)ForgeRegistries.ITEMS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "lens_of_learning"));
             if (lens != null && lens != Items.AIR) {
                ItemStack stack = new ItemStack(lens);
                boolean added = sp.getInventory().add(stack);

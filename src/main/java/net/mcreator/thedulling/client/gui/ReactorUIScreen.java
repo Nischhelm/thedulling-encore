@@ -22,10 +22,10 @@ public class ReactorUIScreen extends AbstractContainerScreen<ReactorUIMenu> {
    private static final int REACTOR_W = 128;
    private static final int REACTOR_H = 128;
    private static final int INV_H = 96;
-   private static final ResourceLocation REACTOR_BG = new ResourceLocation("thedulling:textures/screens/reactorbackground.png");
-   private static final ResourceLocation ICON_ITEM = new ResourceLocation("thedulling:textures/screens/sacredswordui.png");
-   private static final ResourceLocation ICON_BOOK = new ResourceLocation("thedulling:textures/screens/ancientenchantedbookui.png");
-   private static final ResourceLocation CHEST_TEX = new ResourceLocation("minecraft:textures/gui/container/generic_54.png");
+   private static final ResourceLocation REACTOR_BG = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/screens/reactorbackground.png");
+   private static final ResourceLocation ICON_ITEM = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/screens/sacredswordui.png");
+   private static final ResourceLocation ICON_BOOK = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/screens/ancientenchantedbookui.png");
+   private static final ResourceLocation CHEST_TEX = ResourceLocation.fromNamespaceAndPath("minecraft", "textures/gui/container/generic_54.png");
 
    public ReactorUIScreen(ReactorUIMenu container, Inventory inventory, Component text) {
       super(container, inventory, text);

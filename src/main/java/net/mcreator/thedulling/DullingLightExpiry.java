@@ -25,7 +25,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
    bus = Bus.FORGE
 )
 public class DullingLightExpiry {
-   private static final ResourceKey<Level> HEART_DIM = ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling:heart_of_the_dulling"));
+   private static final ResourceKey<Level> HEART_DIM = ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "heart_of_the_dulling"));
    private static final int MIN_LIFETIME_TICKS = 3200;
    private static final int MAX_LIFETIME_TICKS = 5200;
    private static final int MAX_EXPIRE_PER_TICK = 64;

@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class GreatDevourerLayer extends GeoRenderLayer<GreatDevourerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/devourerglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/devourerglow.png");
 
    public GreatDevourerLayer(GeoRenderer<GreatDevourerEntity> entityRenderer) {
       super(entityRenderer);

@@ -260,7 +260,7 @@ public final class ApocalypseBeamManager {
    }
 
    private static void playStartSound(ServerLevel level, Vec3 pos) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "apocalypse"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "apocalypse"));
       if (sound != null) {
          level.playSound(null, pos.x, pos.y, pos.z, sound, SoundSource.HOSTILE, 2.0F, 1.0F);
       }

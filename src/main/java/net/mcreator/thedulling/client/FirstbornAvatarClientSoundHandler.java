@@ -30,7 +30,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 )
 public final class FirstbornAvatarClientSoundHandler {
    private static final Map<Integer, FirstbornAvatarClientSoundHandler.FirstbornWindSound> ACTIVE_SOUNDS = new HashMap<>();
-   private static final ResourceLocation FIRSTBORN_WIND_SOUND = new ResourceLocation("thedulling", "firstbornwind");
+   private static final ResourceLocation FIRSTBORN_WIND_SOUND = ResourceLocation.fromNamespaceAndPath("thedulling", "firstbornwind");
 
    private FirstbornAvatarClientSoundHandler() {
    }

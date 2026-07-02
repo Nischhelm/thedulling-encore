@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class TerraformerLayer extends GeoRenderLayer<TerraformerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/terraformerglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/terraformerglow.png");
 
    public TerraformerLayer(GeoRenderer<TerraformerEntity> entityRenderer) {
       super(entityRenderer);

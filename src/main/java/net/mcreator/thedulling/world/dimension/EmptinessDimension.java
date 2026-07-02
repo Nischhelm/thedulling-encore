@@ -29,7 +29,7 @@ public class EmptinessDimension {
                return true;
             }
          };
-         event.register(new ResourceLocation("thedulling", "emptiness"), customEffect);
+         event.register(ResourceLocation.fromNamespaceAndPath("thedulling", "emptiness"), customEffect);
       }
    }
 }

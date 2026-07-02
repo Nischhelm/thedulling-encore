@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class VillageEaterModel extends GeoModel<VillageEaterEntity> {
    public ResourceLocation getAnimationResource(VillageEaterEntity entity) {
-      return new ResourceLocation("thedulling", "animations/village_eater.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/village_eater.animation.json");
    }
 
    public ResourceLocation getModelResource(VillageEaterEntity entity) {
-      return new ResourceLocation("thedulling", "geo/village_eater.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/village_eater.geo.json");
    }
 
    public ResourceLocation getTextureResource(VillageEaterEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

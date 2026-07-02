@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class KaiserModel extends GeoModel<KaiserEntity> {
    public ResourceLocation getAnimationResource(KaiserEntity entity) {
-      return new ResourceLocation("thedulling", "animations/kaiserdancer.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/kaiserdancer.animation.json");
    }
 
    public ResourceLocation getModelResource(KaiserEntity entity) {
-      return new ResourceLocation("thedulling", "geo/kaiserdancer.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/kaiserdancer.geo.json");
    }
 
    public ResourceLocation getTextureResource(KaiserEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(KaiserEntity animatable, long instanceId, AnimationState animationState) {

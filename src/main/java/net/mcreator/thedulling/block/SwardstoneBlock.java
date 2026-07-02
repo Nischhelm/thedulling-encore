@@ -23,7 +23,7 @@ import net.minecraftforge.common.IPlantable;
 
 public class SwardstoneBlock extends Block {
    public static final BooleanProperty GLOWING = BooleanProperty.create("glowing");
-   private static final ResourceLocation DULL_ATTR_ID = new ResourceLocation("thedulling", "dull");
+   private static final ResourceLocation DULL_ATTR_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "dull");
 
    public SwardstoneBlock() {
       super(Properties.of().sound(SoundType.NYLIUM).strength(2.5F, 9.0F).requiresCorrectToolForDrops().speedFactor(1.0F));

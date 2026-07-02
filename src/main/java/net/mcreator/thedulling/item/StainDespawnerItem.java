@@ -21,8 +21,8 @@ import net.minecraft.world.level.Level;
 import net.minecraftforge.registries.ForgeRegistries;
 
 public class StainDespawnerItem extends Item {
-   private static final ResourceLocation STAIN_ID = new ResourceLocation("thedulling", "stain");
-   private static final ResourceLocation WARPMIND_ID = new ResourceLocation("thedulling", "warpmind");
+   private static final ResourceLocation STAIN_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "stain");
+   private static final ResourceLocation WARPMIND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "warpmind");
 
    public StainDespawnerItem() {
       super(new Properties().stacksTo(1).rarity(Rarity.COMMON));

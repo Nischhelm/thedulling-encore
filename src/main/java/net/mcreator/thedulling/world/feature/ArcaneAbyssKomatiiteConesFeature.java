@@ -17,7 +17,7 @@ import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 
 public class ArcaneAbyssKomatiiteConesFeature extends Feature<NoneFeatureConfiguration> {
-   private static final ResourceKey<Biome> ARCANE_ABYSS = ResourceKey.create(Registries.BIOME, new ResourceLocation("thedulling", "arcane_abyss"));
+   private static final ResourceKey<Biome> ARCANE_ABYSS = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("thedulling", "arcane_abyss"));
    private static final BlockState KOMATIITE = ((Block)ThedullingModBlocks.KOMATIITE.get()).defaultBlockState();
    private static final int LAYER_SPACING_MIN = 7;
    private static final int LAYER_SPACING_RANDOM = 7;

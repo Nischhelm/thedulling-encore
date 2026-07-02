@@ -107,7 +107,7 @@ public class HypernovaCoreEntity extends Projectile {
                this.getX(),
                this.getY(),
                this.getZ(),
-               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:energycharge")),
+               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "energycharge")),
                SoundSource.HOSTILE,
                6.0F,
                0.6F

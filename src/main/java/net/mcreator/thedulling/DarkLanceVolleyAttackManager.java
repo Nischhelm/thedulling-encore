@@ -174,7 +174,7 @@ public final class DarkLanceVolleyAttackManager {
       }
 
       private void playLanceCast(Vec3 pos, LivingEntity caster, int index) {
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:lancecast"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "lancecast"));
          if (sound != null) {
             this.level
                .playSound(

@@ -54,7 +54,7 @@ public class DullingPointsData extends SavedData {
          for (String dimStr : dimsTag.getAllKeys()) {
             ResourceLocation dimId;
             try {
-               dimId = new ResourceLocation(dimStr);
+               dimId = ResourceLocation.fromNamespaceAndPath(dimStr);
             } catch (Exception var7) {
                continue;
             }

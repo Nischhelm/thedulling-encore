@@ -35,7 +35,7 @@ public class CosmicGoldPickaxeItem extends PickaxeItem {
    private static final UUID BLOCK_REACH_UUID = UUID.fromString("8f2e4a4d-4c25-4c1b-9a8d-2c9d7b2a1c10");
    private static final int COSMIC_EFFECT_DURATION = 100;
    private static final int LOOK_THRESHOLD = 80;
-   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "dullblock"));
+   private static final TagKey<Block> DULLBLOCK_TAG = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("minecraft", "dullblock"));
 
    public CosmicGoldPickaxeItem() {
       super(new Tier() {

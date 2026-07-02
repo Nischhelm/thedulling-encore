@@ -76,7 +76,7 @@ public class RodOfGreaterHealingItem extends Item {
                player.getX(),
                player.getY(),
                player.getZ(),
-               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.amethyst_block.break")),
+               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.amethyst_block.break")),
                SoundSource.PLAYERS,
                1.0F,
                1.0F

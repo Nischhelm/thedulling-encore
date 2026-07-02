@@ -19,9 +19,9 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public final class ShadowTendrilRenderer {
-   private static final ResourceLocation WHITE_PIXEL = new ResourceLocation("thedulling", "textures/white.png");
+   private static final ResourceLocation WHITE_PIXEL = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/white.png");
    private static final TagKey<EntityType<?>> SHADOW_TENDRIL_HOSTS = TagKey.create(
-      Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "shadow_tendril_hosts")
+      Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "shadow_tendril_hosts")
    );
    private static final int TENDRIL_COUNT = 4;
    private static final int SEGMENTS = 14;

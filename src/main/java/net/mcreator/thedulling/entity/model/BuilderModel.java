@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class BuilderModel extends GeoModel<BuilderEntity> {
    public ResourceLocation getAnimationResource(BuilderEntity entity) {
-      return new ResourceLocation("thedulling", "animations/builder.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/builder.animation.json");
    }
 
    public ResourceLocation getModelResource(BuilderEntity entity) {
-      return new ResourceLocation("thedulling", "geo/builder.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/builder.geo.json");
    }
 
    public ResourceLocation getTextureResource(BuilderEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

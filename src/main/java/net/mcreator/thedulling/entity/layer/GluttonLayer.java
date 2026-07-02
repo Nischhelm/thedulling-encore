@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class GluttonLayer extends GeoRenderLayer<GluttonEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/gluttonglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/gluttonglow.png");
 
    public GluttonLayer(GeoRenderer<GluttonEntity> entityRenderer) {
       super(entityRenderer);

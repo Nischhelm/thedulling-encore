@@ -58,10 +58,10 @@ import net.minecraftforge.registries.ForgeRegistries;
 public class DeathBeamManager {
    private static final Map<ResourceKey<Level>, List<DeathBeamManager.BeamInstance>> ACTIVE = new HashMap<>();
    private static final ResourceKey<DamageType> PLASMA_DAMAGE_KEY = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "plasma_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "plasma_damage")
    );
-   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
-   private static final ResourceLocation ENERGY_CHARGE_SOUND_ID = new ResourceLocation("thedulling", "energycharge");
+   private static final TagKey<EntityType<?>> DULL_ENTITY_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
+   private static final ResourceLocation ENERGY_CHARGE_SOUND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "energycharge");
    private static final int MAX_WEAK_BLOCK_BREAKS_PER_PULSE = 8;
    private static final int BLOCK_BREAK_FLAME_PARTICLE_COUNT = 2;
    private static final int ENTITY_TRACK_INITIAL_DELAY_TICKS = 10;

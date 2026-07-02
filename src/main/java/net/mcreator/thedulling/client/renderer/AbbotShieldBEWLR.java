@@ -15,7 +15,7 @@ import net.minecraft.world.item.ItemStack;
 
 public class AbbotShieldBEWLR extends BlockEntityWithoutLevelRenderer {
    public static final AbbotShieldBEWLR INSTANCE = new AbbotShieldBEWLR();
-   private static final ResourceLocation ABBOT_SHIELD_TEXTURE = new ResourceLocation("thedulling", "textures/entities/abbot_shield.png");
+   private static final ResourceLocation ABBOT_SHIELD_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/abbot_shield.png");
    private final ShieldModel shieldModel = new ShieldModel(Minecraft.getInstance().getEntityModels().bakeLayer(ModelLayers.SHIELD));
 
    private AbbotShieldBEWLR() {

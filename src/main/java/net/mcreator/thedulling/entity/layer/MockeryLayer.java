@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class MockeryLayer extends GeoRenderLayer<MockeryEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/mockeryglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/mockeryglow.png");
 
    public MockeryLayer(GeoRenderer<MockeryEntity> entityRenderer) {
       super(entityRenderer);

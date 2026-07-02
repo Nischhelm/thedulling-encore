@@ -59,11 +59,11 @@ public class AlchemicalSwordItem extends SwordItem {
    private static final String KIND_IHEAL = "iheal";
    private static final int INSTANT_STACK_CAP = 100;
    private static final int INSTANT_BASE_HITS = 10;
-   private static final ResourceLocation EFFECT_MINING_FATIGUE = new ResourceLocation("minecraft", "mining_fatigue");
-   private static final ResourceLocation EFFECT_HERETIC = new ResourceLocation("thedulling", "heretic");
-   private static final ResourceLocation ENTITY_CURSEBRINGER = new ResourceLocation("thedulling", "cursebringer");
-   private static final ResourceLocation ENTITY_GUARDIAN = new ResourceLocation("minecraft", "guardian");
-   private static final ResourceLocation ENTITY_ELDER_GUARDIAN = new ResourceLocation("minecraft", "elder_guardian");
+   private static final ResourceLocation EFFECT_MINING_FATIGUE = ResourceLocation.fromNamespaceAndPath("minecraft", "mining_fatigue");
+   private static final ResourceLocation EFFECT_HERETIC = ResourceLocation.fromNamespaceAndPath("thedulling", "heretic");
+   private static final ResourceLocation ENTITY_CURSEBRINGER = ResourceLocation.fromNamespaceAndPath("thedulling", "cursebringer");
+   private static final ResourceLocation ENTITY_GUARDIAN = ResourceLocation.fromNamespaceAndPath("minecraft", "guardian");
+   private static final ResourceLocation ENTITY_ELDER_GUARDIAN = ResourceLocation.fromNamespaceAndPath("minecraft", "elder_guardian");
 
    public AlchemicalSwordItem() {
       super(new Tier() {
@@ -179,7 +179,7 @@ public class AlchemicalSwordItem extends SwordItem {
 
    private static Optional<MobEffect> getEffect(ItemStack sword) {
       String id = sword.getOrCreateTag().getString("alch_effect");
-      return id != null && !id.isEmpty() ? Optional.ofNullable((MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation(id))) : Optional.empty();
+      return id != null && !id.isEmpty() ? Optional.ofNullable((MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath(id))) : Optional.empty();
    }
 
    public UseAnim getUseAnimation(ItemStack stack) {

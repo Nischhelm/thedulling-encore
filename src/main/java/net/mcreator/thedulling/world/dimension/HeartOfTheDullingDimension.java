@@ -29,7 +29,7 @@ public class HeartOfTheDullingDimension {
                return false;
             }
          };
-         event.register(new ResourceLocation("thedulling:heart_of_the_dulling"), customEffect);
+         event.register(ResourceLocation.fromNamespaceAndPath("thedulling", "heart_of_the_dulling"), customEffect);
       }
    }
 }

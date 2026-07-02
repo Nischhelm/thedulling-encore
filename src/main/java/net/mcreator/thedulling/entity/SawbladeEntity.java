@@ -59,9 +59,9 @@ public class SawbladeEntity extends Monster implements GeoEntity {
    private static final double BOUNCE_BACK = 0.22;
    private static final int DIG_SOUND_INTERVAL = 5;
    private static final double DAMAGE_BOX_INFLATE = 0.1;
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private static final ResourceKey<DamageType> SAWBLADE_DAMAGE_KEY = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "sawblade_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "sawblade_damage")
    );
    public static final EntityDataAccessor<Boolean> SHOOT = SynchedEntityData.defineId(SawbladeEntity.class, EntityDataSerializers.BOOLEAN);
    public static final EntityDataAccessor<String> ANIMATION = SynchedEntityData.defineId(SawbladeEntity.class, EntityDataSerializers.STRING);

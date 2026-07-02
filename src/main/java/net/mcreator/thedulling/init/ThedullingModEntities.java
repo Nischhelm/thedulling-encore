@@ -1741,7 +1741,7 @@ public class ThedullingModEntities {
             .setTrackingRange(64)
             .setUpdateInterval(1)
             .sized(0.98F, 0.98F)
-            .build(new ResourceLocation("thedulling", "dullstone_boulder").toString())
+            .build(ResourceLocation.fromNamespaceAndPath("thedulling", "dullstone_boulder").toString())
    );
    public static final RegistryObject<EntityType<DarkEnergyProjectileEntity>> DARK_ENERGY_PROJECTILE = register(
       "dark_energy_projectile",

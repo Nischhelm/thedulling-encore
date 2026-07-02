@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class SkycallerLayer extends GeoRenderLayer<SkycallerEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/skycallerfinalglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/skycallerfinalglow.png");
 
    public SkycallerLayer(GeoRenderer<SkycallerEntity> entityRenderer) {
       super(entityRenderer);

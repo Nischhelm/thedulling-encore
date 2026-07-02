@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class ArmCannonItemModel extends GeoModel<ArmCannonItem> {
    public ResourceLocation getAnimationResource(ArmCannonItem animatable) {
-      return new ResourceLocation("thedulling", "animations/raygun1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/raygun1.animation.json");
    }
 
    public ResourceLocation getModelResource(ArmCannonItem animatable) {
-      return new ResourceLocation("thedulling", "geo/raygun1.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/raygun1.geo.json");
    }
 
    public ResourceLocation getTextureResource(ArmCannonItem animatable) {
-      return new ResourceLocation("thedulling", "textures/item/raygun.png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/item/raygun.png");
    }
 }

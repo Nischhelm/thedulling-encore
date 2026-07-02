@@ -15,7 +15,7 @@ import net.minecraftforge.registries.MissingMappingsEvent.Mapping;
    bus = Bus.FORGE
 )
 public class DullingMissingMappings {
-   private static final ResourceLocation OLD = new ResourceLocation("thedulling", "gorelick_menu_old");
+   private static final ResourceLocation OLD = ResourceLocation.fromNamespaceAndPath("thedulling", "gorelick_menu_old");
 
    @SubscribeEvent
    public static void onMissingMappings(MissingMappingsEvent event) {

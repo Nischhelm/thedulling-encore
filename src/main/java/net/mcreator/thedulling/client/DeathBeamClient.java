@@ -59,7 +59,7 @@ public class DeathBeamClient {
    private static final int BEAM_RADIAL_SEGMENTS = 18;
    private static final float[] CIRCLE_COS = new float[19];
    private static final float[] CIRCLE_SIN = new float[19];
-   private static final ResourceLocation BEAM_LOOP_SOUND_ID = new ResourceLocation("thedulling", "beam_loop");
+   private static final ResourceLocation BEAM_LOOP_SOUND_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "beam_loop");
    private static final RenderType DEATHBEAM_RENDER = RenderType.create(
       "thedulling:deathbeam_procedural",
       DefaultVertexFormat.POSITION_COLOR,

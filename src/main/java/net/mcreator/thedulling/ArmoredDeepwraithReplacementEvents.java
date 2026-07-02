@@ -29,8 +29,8 @@ import net.minecraftforge.registries.ForgeRegistries;
    bus = Bus.FORGE
 )
 public class ArmoredDeepwraithReplacementEvents {
-   private static final ResourceLocation ARMORED_DEEPWRAITH_ID = new ResourceLocation("thedulling", "armored_deepwraith");
-   private static final ResourceLocation DEEPWRAITH_ID = new ResourceLocation("thedulling", "deepwraith");
+   private static final ResourceLocation ARMORED_DEEPWRAITH_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "armored_deepwraith");
+   private static final ResourceLocation DEEPWRAITH_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "deepwraith");
    private static final int MAX_REPLACEMENTS_PER_TICK = 8;
    private static final int MAX_REQUEUE_ATTEMPTS = 40;
    private static final Queue<ArmoredDeepwraithReplacementEvents.PendingReplacement> PENDING = new ArrayDeque<>();

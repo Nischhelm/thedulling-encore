@@ -35,7 +35,7 @@ public final class WarbleClientSoundManager {
                }
             } else {
                stop(entityId);
-               SoundEvent se = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation(soundId));
+               SoundEvent se = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath(soundId));
                if (se != null) {
                   WarbleClientSoundManager.WarbleMovingRecordSound sound = new WarbleClientSoundManager.WarbleMovingRecordSound(
                      entityId, warble, se, SoundSource.RECORDS, 1.0F, 1.0F, end

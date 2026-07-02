@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class DeaconModel extends GeoModel<DeaconEntity> {
    public ResourceLocation getAnimationResource(DeaconEntity entity) {
-      return new ResourceLocation("thedulling", "animations/deacon.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/deacon.animation.json");
    }
 
    public ResourceLocation getModelResource(DeaconEntity entity) {
-      return new ResourceLocation("thedulling", "geo/deacon.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/deacon.geo.json");
    }
 
    public ResourceLocation getTextureResource(DeaconEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(DeaconEntity animatable, long instanceId, AnimationState animationState) {

@@ -32,7 +32,7 @@ import net.minecraft.world.level.levelgen.structure.Structure;
 
 public class EyeOfDevastationItem extends Item {
    private static final ResourceKey<Structure> DEVASTATOR_ARENA = ResourceKey.create(
-      Registries.STRUCTURE, new ResourceLocation("thedulling", "devastator_arena")
+      Registries.STRUCTURE, ResourceLocation.fromNamespaceAndPath("thedulling", "devastator_arena")
    );
    private static final int SEARCH_RADIUS_CHUNKS = 100;
 

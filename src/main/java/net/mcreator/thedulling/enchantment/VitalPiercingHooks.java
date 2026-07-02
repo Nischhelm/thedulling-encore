@@ -41,7 +41,7 @@ public final class VitalPiercingHooks {
          if (isVitalPiercing(arrow)) {
             if (hitResult != null) {
                if (hitResult.getEntity() instanceof LivingEntity living) {
-                  MobEffect bleeding = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("thedulling", "bleeding"));
+                  MobEffect bleeding = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "bleeding"));
                   if (bleeding != null) {
                      living.addEffect(new MobEffectInstance(bleeding, 200, 0, false, false, true));
                   }

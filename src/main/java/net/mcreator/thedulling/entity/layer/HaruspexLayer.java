@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class HaruspexLayer extends GeoRenderLayer<HaruspexEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/haruspexglow.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/haruspexglow.png");
 
    public HaruspexLayer(GeoRenderer<HaruspexEntity> entityRenderer) {
       super(entityRenderer);

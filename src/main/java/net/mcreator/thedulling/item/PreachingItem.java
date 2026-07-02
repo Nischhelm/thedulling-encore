@@ -42,7 +42,7 @@ public abstract class PreachingItem extends ArmorItem {
          }
 
          public SoundEvent getEquipSound() {
-            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("item.armor.equip_diamond"));
+            return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("item.armor.equip_diamond"));
          }
 
          public Ingredient getRepairIngredient() {

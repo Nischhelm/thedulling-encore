@@ -55,8 +55,8 @@ import net.minecraftforge.server.ServerLifecycleHooks;
    bus = Bus.FORGE
 )
 public final class DullingSpawnBrain {
-   private static final TagKey<EntityType<?>> DULL_ALLY = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
-   private static final ResourceLocation PERSECUTED_ID = new ResourceLocation("thedulling", "persecuted");
+   private static final TagKey<EntityType<?>> DULL_ALLY = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
+   private static final ResourceLocation PERSECUTED_ID = ResourceLocation.fromNamespaceAndPath("thedulling", "persecuted");
    private static final Map<ResourceLocation, Map<UUID, Long>> targetCooldownUntilByDim = new HashMap<>();
    private static final Map<EntityType<?>, DullingSpawnBrain.CapabilityInfo> capabilityCache = new HashMap<>();
    private static final int DESTROYER_WIN_RADIUS = 64;

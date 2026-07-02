@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class CatalyzerModel extends GeoModel<CatalyzerEntity> {
    public ResourceLocation getAnimationResource(CatalyzerEntity entity) {
-      return new ResourceLocation("thedulling", "animations/catalyzer.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/catalyzer.animation.json");
    }
 
    public ResourceLocation getModelResource(CatalyzerEntity entity) {
-      return new ResourceLocation("thedulling", "geo/catalyzer.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/catalyzer.geo.json");
    }
 
    public ResourceLocation getTextureResource(CatalyzerEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(CatalyzerEntity animatable, long instanceId, AnimationState animationState) {

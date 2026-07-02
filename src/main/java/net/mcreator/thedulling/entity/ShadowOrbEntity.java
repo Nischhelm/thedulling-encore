@@ -47,7 +47,7 @@ public class ShadowOrbEntity extends Entity {
    private static final EntityDataAccessor<Integer> DATA_EXPLOSION_TICKS = SynchedEntityData.defineId(ShadowOrbEntity.class, EntityDataSerializers.INT);
    private static final EntityDataAccessor<Float> DATA_EXPLOSION_RADIUS = SynchedEntityData.defineId(ShadowOrbEntity.class, EntityDataSerializers.FLOAT);
    private static final ResourceKey<DamageType> RICOCHET_DAMAGE_TYPE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "ricochet_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "ricochet_damage")
    );
    private int phaseTicks = 0;
    private float storedDamage = 0.0F;

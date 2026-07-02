@@ -62,7 +62,7 @@ public class KeresLeaderEntity extends KerEntity {
       if (this.level() instanceof ServerLevel level) {
          Vec3 var4 = this.position().add(0.0, (double)this.getBbHeight() * 0.5, 0.0);
          KeresLeaderSpawnVfxS2CPacket.sendToNearby(level, var4, 50, 1.0F, this.getRandom().nextLong(), 80.0);
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "leaderspawn"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "leaderspawn"));
          if (sound != null) {
             level.playSound(null, this.getX(), this.getY(), this.getZ(), sound, this.getSoundSource(), 3.0F, 1.0F);
          }

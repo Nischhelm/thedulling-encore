@@ -19,7 +19,7 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class AppleOfTruthItem extends Item {
-   private static final ResourceKey<Level> YVXZLIGHT_DIM = ResourceKey.create(Registries.DIMENSION, new ResourceLocation("thedulling", "yvxzlight"));
+   private static final ResourceKey<Level> YVXZLIGHT_DIM = ResourceKey.create(Registries.DIMENSION, ResourceLocation.fromNamespaceAndPath("thedulling", "yvxzlight"));
 
    public AppleOfTruthItem() {
       super(new Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC).food(new Builder().nutrition(10).saturationMod(1.0F).alwaysEat().build()));

@@ -8,15 +8,15 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class ColossusEyeModel extends GeoModel<ColossusEyeEntity> {
    public ResourceLocation getAnimationResource(ColossusEyeEntity entity) {
-      return new ResourceLocation("thedulling", "animations/colossuseye.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/colossuseye.animation.json");
    }
 
    public ResourceLocation getModelResource(ColossusEyeEntity entity) {
-      return new ResourceLocation("thedulling", "geo/colossuseye.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/colossuseye.geo.json");
    }
 
    public ResourceLocation getTextureResource(ColossusEyeEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(ColossusEyeEntity animatable, long instanceId, AnimationState<ColossusEyeEntity> animationState) {

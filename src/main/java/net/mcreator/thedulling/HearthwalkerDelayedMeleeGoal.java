@@ -184,7 +184,7 @@ public class HearthwalkerDelayedMeleeGoal extends Goal {
    private void doImpactFX() {
       if (!this.mob.level().isClientSide) {
          this.mob.level().playSound(null, this.mob.getX(), this.mob.getY(), this.mob.getZ(), SoundEvents.GENERIC_EXPLODE, SoundSource.HOSTILE, 1.65F, 0.55F);
-         SoundEvent stomp = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hearthwalkerstomp"));
+         SoundEvent stomp = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hearthwalkerstomp"));
          if (stomp != null) {
             this.mob
                .level()

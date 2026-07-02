@@ -12,7 +12,7 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import software.bernie.geckolib.renderer.layer.GeoRenderLayer;
 
 public class ColossusEyeLayer extends GeoRenderLayer<ColossusEyeEntity> {
-   private static final ResourceLocation LAYER = new ResourceLocation("thedulling", "textures/entities/colossuseye.png");
+   private static final ResourceLocation LAYER = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/colossuseye.png");
 
    public ColossusEyeLayer(GeoRenderer<ColossusEyeEntity> entityRenderer) {
       super(entityRenderer);

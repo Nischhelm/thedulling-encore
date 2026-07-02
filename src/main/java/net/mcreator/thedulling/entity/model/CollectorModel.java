@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class CollectorModel extends GeoModel<CollectorEntity> {
    public ResourceLocation getAnimationResource(CollectorEntity entity) {
-      return new ResourceLocation("thedulling", "animations/archiver.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/archiver.animation.json");
    }
 
    public ResourceLocation getModelResource(CollectorEntity entity) {
-      return new ResourceLocation("thedulling", "geo/archiver.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/archiver.geo.json");
    }
 
    public ResourceLocation getTextureResource(CollectorEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/collectorfinal.png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/collectorfinal.png");
    }
 }

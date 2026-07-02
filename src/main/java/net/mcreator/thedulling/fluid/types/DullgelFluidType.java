@@ -34,8 +34,8 @@ public class DullgelFluidType extends FluidType {
    public void initializeClient(Consumer<IClientFluidTypeExtensions> consumer) {
       consumer.accept(
          new IClientFluidTypeExtensions() {
-            private static final ResourceLocation STILL_TEXTURE = new ResourceLocation("thedulling:block/thegoop");
-            private static final ResourceLocation FLOWING_TEXTURE = new ResourceLocation("thedulling:block/thegoopflowing");
+            private static final ResourceLocation STILL_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "block/thegoop");
+            private static final ResourceLocation FLOWING_TEXTURE = ResourceLocation.fromNamespaceAndPath("thedulling", "block/thegoopflowing");
 
             public ResourceLocation getStillTexture() {
                return STILL_TEXTURE;

@@ -245,29 +245,29 @@ public class DestroyerEntity extends Monster implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:conformist"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "conformist"));
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:colossustep")), 0.15F, 1.0F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "colossustep")), 0.15F, 1.0F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullhit"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullhit"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullcrumble"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullcrumble"));
    }
 
    private SoundEvent getBurrowSound() {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hoarderburrow"));
-      return sound != null ? sound : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:mycofex_emerge"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hoarderburrow"));
+      return sound != null ? sound : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "mycofex_emerge"));
    }
 
    private SoundEvent getEmergeSound() {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:hoarderemerge"));
-      return sound != null ? sound : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:mycofex_emerge"));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "hoarderemerge"));
+      return sound != null ? sound : (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "mycofex_emerge"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -524,7 +524,7 @@ public class DestroyerEntity extends Monster implements GeoEntity {
          this.fireSingleRockDullshot(server, baseDir, 0.0);
          this.fireSingleRockDullshot(server, baseDir, 22.5);
          this.fireSingleRockDullshot(server, baseDir, 45.0);
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullshot"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullshot"));
          if (sound != null) {
             server.playSound(null, this.getX(), this.getEyeY(), this.getZ(), sound, SoundSource.HOSTILE, 1.35F, 0.58F + this.random.nextFloat() * 0.12F);
          }
@@ -674,14 +674,14 @@ public class DestroyerEntity extends Monster implements GeoEntity {
    }
 
    private void playTelegraphSound(ServerLevel server) {
-      SoundEvent telegraph = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:telegraph"));
+      SoundEvent telegraph = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "telegraph"));
       if (telegraph != null) {
          server.playSound(null, this.blockPosition(), telegraph, SoundSource.HOSTILE, 2.0F, 0.6F + this.random.nextFloat() * 0.1F);
       }
    }
 
    private void playDestroyerChargeSound(ServerLevel server) {
-      SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:destroyercharge"));
+      SoundEvent charge = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "destroyercharge"));
       if (charge != null) {
          server.playSound(null, this.blockPosition(), charge, SoundSource.HOSTILE, 2.2F, 0.9F + this.random.nextFloat() * 0.2F);
       }

@@ -36,7 +36,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 
 public final class FirstbornPhaseOneAttacks {
    private static final ResourceKey<DamageType> HERETIC_DAMAGE = ResourceKey.create(
-      Registries.DAMAGE_TYPE, new ResourceLocation("thedulling", "heretic_damage")
+      Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "heretic_damage")
    );
 
    private FirstbornPhaseOneAttacks() {
@@ -224,7 +224,7 @@ public final class FirstbornPhaseOneAttacks {
    }
 
    private static void playSound(ServerLevel level, Vec3 pos, String soundName, float volume, float pitch) {
-      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", soundName));
+      SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", soundName));
       if (sound != null) {
          level.playSound(null, pos.x, pos.y, pos.z, sound, SoundSource.HOSTILE, volume, pitch);
       }
@@ -591,7 +591,7 @@ public final class FirstbornPhaseOneAttacks {
                null, origin.x, origin.y, origin.z, SoundEvents.PHANTOM_DEATH, SoundSource.HOSTILE, 2.0F, 0.2F + firstborn.getRandom().nextFloat() * 0.1F
             );
             FirstbornPhaseOneAttacks.playSound(level, origin, "shadowexplosion", 2.0F, 0.9F + firstborn.getRandom().nextFloat() * 0.2F);
-            EntityType<?> type = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(new ResourceLocation("thedulling", "tortured_soul"));
+            EntityType<?> type = (EntityType<?>)ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "tortured_soul"));
             if (type == null) {
                return;
             }

@@ -6,14 +6,14 @@ import software.bernie.geckolib.model.GeoModel;
 
 public class DullwyrmBodyModel extends GeoModel<DullwyrmBodyEntity> {
    public ResourceLocation getAnimationResource(DullwyrmBodyEntity entity) {
-      return new ResourceLocation("thedulling", "animations/dullwyrm.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/dullwyrm.animation.json");
    }
 
    public ResourceLocation getModelResource(DullwyrmBodyEntity entity) {
-      return new ResourceLocation("thedulling", "geo/dullwyrm.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/dullwyrm.geo.json");
    }
 
    public ResourceLocation getTextureResource(DullwyrmBodyEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 }

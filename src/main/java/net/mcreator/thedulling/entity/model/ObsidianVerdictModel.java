@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class ObsidianVerdictModel extends GeoModel<ObsidianVerdictEntity> {
    public ResourceLocation getAnimationResource(ObsidianVerdictEntity entity) {
-      return new ResourceLocation("thedulling", "animations/obsidianverdict.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/obsidianverdict.animation.json");
    }
 
    public ResourceLocation getModelResource(ObsidianVerdictEntity entity) {
-      return new ResourceLocation("thedulling", "geo/obsidianverdict.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/obsidianverdict.geo.json");
    }
 
    public ResourceLocation getTextureResource(ObsidianVerdictEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(ObsidianVerdictEntity animatable, long instanceId, AnimationState animationState) {

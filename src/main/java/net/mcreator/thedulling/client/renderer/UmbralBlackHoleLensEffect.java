@@ -237,7 +237,7 @@ public final class UmbralBlackHoleLensEffect {
       @SubscribeEvent
       public static void registerShaders(RegisterShadersEvent event) throws IOException {
          event.registerShader(
-            new ShaderInstance(event.getResourceProvider(), new ResourceLocation("thedulling", "umbral_lens"), DefaultVertexFormat.POSITION_TEX),
+            new ShaderInstance(event.getResourceProvider(), ResourceLocation.fromNamespaceAndPath("thedulling", "umbral_lens"), DefaultVertexFormat.POSITION_TEX),
             shader -> UmbralBlackHoleLensEffect.lensShader = shader
          );
       }

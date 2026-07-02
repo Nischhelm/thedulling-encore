@@ -143,15 +143,15 @@ public class ThraggagerEntity extends PathfinderMob implements GeoEntity {
    }
 
    public SoundEvent getAmbientSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.villager.ambient"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.villager.ambient"));
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.villager.hurt"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.villager.hurt"));
    }
 
    public SoundEvent getDeathSound() {
-      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("entity.villager.death"));
+      return (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.villager.death"));
    }
 
    public boolean hurt(DamageSource source, float amount) {
@@ -407,7 +407,7 @@ public class ThraggagerEntity extends PathfinderMob implements GeoEntity {
          VfxWaveManager.startAirWave(serverLevel, origin, 11.0, 12);
          sendNearbyScreenShake(serverLevel, origin, 28.0, 8, 0.55F);
          serverLevel.explode(this, this.getX(), this.getY(0.35), this.getZ(), 3.0F, false, ExplosionInteraction.MOB);
-         SoundEvent takeoff = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "takeoff"));
+         SoundEvent takeoff = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "takeoff"));
          if (takeoff != null) {
             serverLevel.playSound(null, this.getX(), this.getY(), this.getZ(), takeoff, SoundSource.HOSTILE, 2.0F, 0.9F + this.getRandom().nextFloat() * 0.2F);
          }
@@ -472,7 +472,7 @@ public class ThraggagerEntity extends PathfinderMob implements GeoEntity {
 
    private void playFahhSound() {
       if (this.level() instanceof ServerLevel serverLevel) {
-         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "fahh"));
+         SoundEvent sound = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "fahh"));
          if (sound != null) {
             serverLevel.playSound(null, this.getX(), this.getY(), this.getZ(), sound, SoundSource.HOSTILE, 2.0F, 0.92F + this.getRandom().nextFloat() * 0.16F);
          }
@@ -564,7 +564,7 @@ public class ThraggagerEntity extends PathfinderMob implements GeoEntity {
    }
 
    private static void applyMobEffect(LivingEntity target, String effectName, int durationTicks, int amplifier) {
-      MobEffect effect = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("thedulling", effectName));
+      MobEffect effect = (MobEffect)ForgeRegistries.MOB_EFFECTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", effectName));
       if (effect != null) {
          target.addEffect(new MobEffectInstance(effect, durationTicks, amplifier, false, false, false));
       }
@@ -832,7 +832,7 @@ public class ThraggagerEntity extends PathfinderMob implements GeoEntity {
             Vec3 preImpactMotion = this.mob.getDeltaMovement();
             this.mob.doHurtTarget(target);
             ThraggagerEntity.applyFlightImpactEffects(target);
-            SoundEvent grandPunch = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling", "grandpunch"));
+            SoundEvent grandPunch = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "grandpunch"));
             if (grandPunch != null) {
                serverLevel.playSound(null, var6.x, var6.y, var6.z, grandPunch, SoundSource.HOSTILE, 2.0F, 0.9F + this.mob.getRandom().nextFloat() * 0.2F);
             }

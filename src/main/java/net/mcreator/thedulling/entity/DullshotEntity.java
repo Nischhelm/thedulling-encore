@@ -51,7 +51,7 @@ public class DullshotEntity extends AbstractArrow implements ItemSupplier {
    public static final EntityDataAccessor<String> VARIANT = SynchedEntityData.defineId(DullshotEntity.class, EntityDataSerializers.STRING);
    private static final String NBT_VARIANT = "DullshotVariant";
    private static final int MAX_LIFETIME_TICKS = 100;
-   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("minecraft", "dull"));
+   private static final TagKey<EntityType<?>> DULL_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("minecraft", "dull"));
    private double lockedSpeed = -1.0;
 
    public DullshotEntity(SpawnEntity packet, Level world) {
@@ -248,7 +248,7 @@ public class DullshotEntity extends AbstractArrow implements ItemSupplier {
    }
 
    private static SimpleParticleType getCustomSimpleParticle(String path) {
-      Object particle = ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("thedulling", path));
+      Object particle = ForgeRegistries.PARTICLE_TYPES.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", path));
       return particle instanceof SimpleParticleType ? (SimpleParticleType)particle : null;
    }
 
@@ -297,7 +297,7 @@ public class DullshotEntity extends AbstractArrow implements ItemSupplier {
          shooter.getX(),
          shooter.getY(),
          shooter.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullingshoot")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullingshoot")),
          SoundSource.PLAYERS,
          1.0F,
          1.0F / (rng.nextFloat() * 0.5F + 1.0F) + power / 2.0F
@@ -332,7 +332,7 @@ public class DullshotEntity extends AbstractArrow implements ItemSupplier {
          shooter.getX(),
          shooter.getY(),
          shooter.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("thedulling:dullshot")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("thedulling", "dullshot")),
          SoundSource.PLAYERS,
          1.0F,
          1.0F / (RandomSource.create().nextFloat() * 0.5F + 1.0F)

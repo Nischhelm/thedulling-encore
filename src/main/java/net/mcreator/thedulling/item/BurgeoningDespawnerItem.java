@@ -22,7 +22,7 @@ import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
 
 public class BurgeoningDespawnerItem extends Item {
-   private static final TagKey<EntityType<?>> BURGEONING_TAG = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("thedulling", "burgeoning"));
+   private static final TagKey<EntityType<?>> BURGEONING_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("thedulling", "burgeoning"));
 
    public BurgeoningDespawnerItem() {
       super(new Properties().stacksTo(1).rarity(Rarity.COMMON));

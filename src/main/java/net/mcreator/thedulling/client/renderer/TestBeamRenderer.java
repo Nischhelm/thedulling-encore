@@ -17,7 +17,7 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
 public class TestBeamRenderer extends EntityRenderer<TestBeamEntity> {
-   private static final ResourceLocation TEX = new ResourceLocation("thedulling", "textures/entities/test_beam.png");
+   private static final ResourceLocation TEX = ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/test_beam.png");
    private static final RenderType TYPE = RenderType.eyes(TEX);
 
    public TestBeamRenderer(Context ctx) {

@@ -47,7 +47,7 @@ public class ThedullingMod {
    public static final String MODID = "thedulling";
    private static final String PROTOCOL_VERSION = "1";
    public static final SimpleChannel PACKET_HANDLER = NetworkRegistry.newSimpleChannel(
-      new ResourceLocation("thedulling", "thedulling"), () -> "1", "1"::equals, "1"::equals
+      ResourceLocation.fromNamespaceAndPath("thedulling", "thedulling"), () -> "1", "1"::equals, "1"::equals
    );
    private static int messageID = 0;
    private static final Collection<SimpleEntry<Runnable, Integer>> workQueue = new ConcurrentLinkedQueue<>();

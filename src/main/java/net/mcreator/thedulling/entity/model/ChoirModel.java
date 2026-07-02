@@ -10,15 +10,15 @@ import software.bernie.geckolib.model.data.EntityModelData;
 
 public class ChoirModel extends GeoModel<ChoirEntity> {
    public ResourceLocation getAnimationResource(ChoirEntity entity) {
-      return new ResourceLocation("thedulling", "animations/choir1.animation.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "animations/choir1.animation.json");
    }
 
    public ResourceLocation getModelResource(ChoirEntity entity) {
-      return new ResourceLocation("thedulling", "geo/choir2.geo.json");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "geo/choir2.geo.json");
    }
 
    public ResourceLocation getTextureResource(ChoirEntity entity) {
-      return new ResourceLocation("thedulling", "textures/entities/" + entity.getTexture() + ".png");
+      return ResourceLocation.fromNamespaceAndPath("thedulling", "textures/entities/" + entity.getTexture() + ".png");
    }
 
    public void setCustomAnimations(ChoirEntity animatable, long instanceId, AnimationState animationState) {
