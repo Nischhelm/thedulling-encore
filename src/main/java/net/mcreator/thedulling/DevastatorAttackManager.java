@@ -900,7 +900,7 @@ public final class DevastatorAttackManager {
    }
 
    private static void playModSound(ServerLevel level, BlockPos pos, String id, float volume, float pitch) {
-      SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath(id));
+      SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse(id));
       if (s != null) {
          level.playSound(null, pos, s, SoundSource.HOSTILE, volume, pitch);
       }

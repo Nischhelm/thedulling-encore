@@ -617,7 +617,7 @@ public class PraetorianEntity extends Monster implements GeoEntity {
       this.bulwarkActive = true;
       this.bulwarkTicks = 120;
       this.playSound(
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("block.anvil.use")), 0.8F, 0.8F + this.getRandom().nextFloat() * 0.2F
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "block.anvil.use")), 0.8F, 0.8F + this.getRandom().nextFloat() * 0.2F
       );
       AABB box = this.getBoundingBox().inflate(8.0);
 

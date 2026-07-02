@@ -432,7 +432,7 @@ public class DivineVoidEntity extends Monster implements GeoEntity {
    }
 
    private void playModSound(ServerLevel sl, String id, float volume, float pitch) {
-      SoundEvent se = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath(id));
+      SoundEvent se = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse(id));
       if (se != null) {
          sl.playSound(null, this.getX(), this.getY(), this.getZ(), se, SoundSource.MASTER, volume, pitch);
       }

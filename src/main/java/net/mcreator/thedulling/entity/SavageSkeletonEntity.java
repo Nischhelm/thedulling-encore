@@ -171,7 +171,7 @@ public class SavageSkeletonEntity extends Monster implements GeoEntity {
    }
 
    public void playStepSound(BlockPos pos, BlockState blockIn) {
-      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.skeleton.step")), 0.15F, 0.8F);
+      this.playSound((SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.skeleton.step")), 0.15F, 0.8F);
    }
 
    public SoundEvent getHurtSound(DamageSource ds) {

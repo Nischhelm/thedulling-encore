@@ -80,7 +80,7 @@ public class ThoriumArrowProjectileEntity extends AbstractArrow implements ItemS
          shooter.getX(),
          shooter.getY(),
          shooter.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.arrow.shoot")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.arrow.shoot")),
          SoundSource.PLAYERS,
          1.0F,
          1.0F / (random.nextFloat() * 0.5F + 1.0F) + pullingPower / 2.0F
@@ -103,7 +103,7 @@ public class ThoriumArrowProjectileEntity extends AbstractArrow implements ItemS
          entity.getX(),
          entity.getY(),
          entity.getZ(),
-         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.arrow.shoot")),
+         (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.arrow.shoot")),
          SoundSource.PLAYERS,
          1.0F,
          1.0F / (random.nextFloat() * 0.5F + 1.0F) + power / 2.0F
@@ -129,7 +129,7 @@ public class ThoriumArrowProjectileEntity extends AbstractArrow implements ItemS
             shooter.getX(),
             shooter.getY(),
             shooter.getZ(),
-            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("entity.arrow.shoot")),
+            (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath("minecraft", "entity.arrow.shoot")),
             SoundSource.PLAYERS,
             1.0F,
             1.0F / (RandomSource.create().nextFloat() * 0.5F + 1.0F)

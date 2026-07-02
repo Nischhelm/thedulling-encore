@@ -22,7 +22,7 @@ public class GospelItemProperties {
    public static void onClientSetup(FMLClientSetupEvent event) {
       event.enqueueWork(
          () -> {
-            ItemProperties.register((Item)ThedullingModItems.GOSPEL.get(), ResourceLocation.fromNamespaceAndPath("pull"), (stack, level, entity, seed) -> {
+            ItemProperties.register((Item)ThedullingModItems.GOSPEL.get(), ResourceLocation.fromNamespaceAndPath("minecraft", "pull"), (stack, level, entity, seed) -> {
                if (entity == null) {
                   return 0.0F;
                } else {
@@ -31,12 +31,12 @@ public class GospelItemProperties {
             });
             ItemProperties.register(
                (Item)ThedullingModItems.GOSPEL.get(),
-               ResourceLocation.fromNamespaceAndPath("pulling"),
+               ResourceLocation.fromNamespaceAndPath("minecraft", "pulling"),
                (stack, level, entity, seed) -> entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1.0F : 0.0F
             );
             ItemProperties.register(
                (Item)ThedullingModItems.ABBOT_SHIELD.get(),
-               ResourceLocation.fromNamespaceAndPath("blocking"),
+               ResourceLocation.fromNamespaceAndPath("minecraft", "blocking"),
                (stack, level, entity, seed) -> entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1.0F : 0.0F
             );
          }

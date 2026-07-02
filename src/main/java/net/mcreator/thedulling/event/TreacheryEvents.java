@@ -96,7 +96,7 @@ public final class TreacheryEvents {
    }
 
    private static void playModSound(ServerLevel level, BlockPos pos, String id, float volume, float pitch) {
-      SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.fromNamespaceAndPath(id));
+      SoundEvent s = (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(ResourceLocation.parse(id));
       if (s != null) {
          level.playSound(null, pos, s, SoundSource.PLAYERS, volume, pitch);
       }
