@@ -21,7 +21,7 @@ public abstract class EntityRisingBlockCollisionMixin {
       cancellable = true
    )
    private void thedulling$collideWithRisingBlocks(Vec3 movement, CallbackInfoReturnable<Vec3> cir) {
-      Entity self = (Entity)this;
+      Entity self = (Entity)(Object)this;
       Level level = self.level();
       if (level != null && movement != null) {
          if (!(self instanceof RisingBlockEntity)) {

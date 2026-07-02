@@ -111,7 +111,7 @@ public class FishingHookDullgelMixin {
    )
    private boolean thedulling$fluidIsWaterInRetrieve(FluidState state, TagKey<Fluid> tag) {
       if (tag == FluidTags.WATER && thedulling$isDullgel(state)) {
-         FishingHook self = (FishingHook)this;
+         FishingHook self = (FishingHook)(Object)this;
          return thedulling$canDullgelFish(self);
       } else {
          return state.is(tag);
@@ -247,7 +247,7 @@ public class FishingHookDullgelMixin {
       require = 0
    )
    private ParticleOptions thedulling$swapClientParticlesCatchingFish(ParticleOptions original) {
-      FishingHook self = (FishingHook)this;
+      FishingHook self = (FishingHook)(Object)this;
       if (!thedulling$isBobberInDullgel(self)) {
          return original;
       } else if (original == ParticleTypes.SPLASH || original == ParticleTypes.BUBBLE) {
@@ -267,7 +267,7 @@ public class FishingHookDullgelMixin {
       require = 0
    )
    private float thedulling$viscousBobberSplashPitch(float originalPitch) {
-      FishingHook self = (FishingHook)this;
+      FishingHook self = (FishingHook)(Object)this;
       return thedulling$isBobberInDullgel(self) ? 0.1F : originalPitch;
    }
 
@@ -281,7 +281,7 @@ public class FishingHookDullgelMixin {
       require = 0
    )
    private float thedulling$viscousBobberSplashPitchPos(float originalPitch) {
-      FishingHook self = (FishingHook)this;
+      FishingHook self = (FishingHook)(Object)this;
       return thedulling$isBobberInDullgel(self) ? 0.1F : originalPitch;
    }
 
@@ -295,7 +295,7 @@ public class FishingHookDullgelMixin {
       require = 0
    )
    private ResourceLocation thedulling$swapLootTable(ResourceLocation original) {
-      FishingHook self = (FishingHook)this;
+      FishingHook self = (FishingHook)(Object)this;
       if (!thedulling$isBobberInDullgel(self)) {
          return original;
       } else if (original == null || !original.equals(VANILLA_FISHING_LOOT)) {
